@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-05-075203-0.mp4",
-  "caption": "Anthropic FlashProve: Cryptographic Verification for AI Models\n\nAnthropic has unveiled FlashProve, an open-source system that uses cryptography to verify the identity of AI models. It prevents model swapping and ensures trust through mathematical guarantees. Follow for more AI news.\n\n#ai #anthropic #flashprove #cryptography #infosec #tech #cybersecurity #llm",
-  "source_link": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-  "headline": "Anthropic Unveils FlashProve to Verify AI Model Identities",
-  "thumb": "renders/output/2026-11-05-075203-0.jpg",
-  "added": "2026-11-05 07:53",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1095717703235473",
-    "at": "2026-11-05 15:59"
-   }
-  },
-  "posted_at": "2026-11-05 15:59",
-  "fb_id": "1095717703235473"
- },
- {
   "video": "renders/output/2026-11-05-075604-1.mp4",
   "caption": "Spec Kit: The 147K Star Toolkit for AI Coding Agents\n\nLearn how Spec Kit is standardizing AI-driven development with over 147,000 stars on GitHub. This MIT-licensed toolkit helps coding agents follow structured processes for bug fixes and features. Follow for daily AI news.\n\n#ai #opensource #github #programming #coding #python #softwareengineering #speckit",
   "source_link": "https://github.com/github/spec-kit",
@@ -1206,9 +1186,18 @@
   "headline": "State AGs Block Character.AI from Auctioning 21 Million Private User Chats",
   "thumb": "renders/output/2026-11-28-024442-0.jpg",
   "added": "2026-11-28 02:48",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 802952246
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1847359846291257",
+    "at": "2026-11-28 16:38"
+   }
+  },
+  "posted_at": "2026-11-28 16:38",
+  "fb_id": "1847359846291257"
  },
  {
   "video": "renders/output/2026-11-28-025143-1.mp4",
