@@ -3775,7 +3775,15 @@
   "words": 122,
   "caption": "How to run the tiny 100% Assembly LLM engine: llm.asm\n\nLearn how to run llm.asm, a project featuring an LLM inference engine and OS written entirely in NASM assembly. No C, no dependencies, just pure performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #assembly #nasm #machinelearning #lowlevel #coding #aiquantum",
   "thumb": "renders/output/2026-11-28-025521-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-11-29 11:50",
+  "fb_id": "1578031117495550",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1578031117495550"
+   }
+  }
  },
  {
   "video": "renders/output/2026-11-29-011749-0.mp4",
