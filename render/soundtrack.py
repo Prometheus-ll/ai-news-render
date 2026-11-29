@@ -277,6 +277,13 @@ def scene_sfx(fx, sc, rng, first):
         for k in range(3):
             fx.put(pop(620 + 120 * k), S + .4 + k * (D / 5), .11)
         fx.put(chime(880, .6), S + D * .72, .12)
+    elif ty == 'appwalk':
+        for i in range(8):
+            fx.put(tick(1200 + 80 * (i % 2)), S + D * (.12 + i * .028), .08)
+        fx.put(click(), S + D * .46, .35); fx.put(whoosh(rng, .3), S + D * .54, .10)
+        cl = len(sc.get('cmd', '')) or 12
+        _typing(fx, S + D * .6, D * .2, cl, rng, .14)
+        fx.put(thump(), S + D * .84, .30); fx.put(click(), S + D * .84, .35); fx.put(chime(1318.5, .8), S + D * .9, .16)
     elif ty == 'flip':
         t0 = S + D * .34
         for i in range(4):

@@ -463,6 +463,7 @@ body{font-family:'PoppinsX','Poppins','Noto Sans',sans-serif;-webkit-font-smooth
 .rdrow .n{width:96px;height:96px;background:var(--acc);color:#0b1020;font-weight:900;font-size:52px;display:flex;align-items:center;justify-content:center;transform:skewX(-8deg);flex:none}
 .rdrow .t{flex:1;height:96px;background:#121417;color:#f4f1e8;font-weight:800;font-size:40px;display:flex;align-items:center;padding:0 30px;transform:skewX(-8deg);border-top:6px solid var(--plate);white-space:nowrap;overflow:hidden}
 .rdrow .k{width:96px;height:96px;flex:none;font-size:70px;font-weight:900;color:var(--plate);display:flex;align-items:center;justify-content:center;opacity:0}
+#aw #awmas svg{position:absolute;left:0;top:0;inset:auto;width:98px;height:90px}#aw #awcur{position:absolute;inset:auto;width:48px;height:48px}#aw #awcur path{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:round}#aw #awterm{text-align:left}
 </style></head>
 <body><div id="stage">
 <div id="brand"><span class="tile i" id="brandico"></span><span id="brandname"></span></div>
@@ -1643,7 +1644,71 @@ function sceneRundown(m,S,D){
 }
 const NOSTRAP=new Set(['hook','slam','appclutter','strikehook','thumb','cta','end','rundown','repohook']);
 function strapText(s){let x=s.strap||(s.value&&s.label?s.value+' '+s.label:'')||s.headline||s.title||s.text||(s.lines&&s.lines[0])||s.label||s.kicker||'';x=String(x).replace(/\s+/g,' ').trim();return x.length>34?x.slice(0,33).replace(/\s+\S*$/,'')+'…':x;}
-const BUILDERS={flip:sceneFlip,rundown:sceneRundown,thumb:sceneThumb,custom:sceneCustom,prompt:scenePrompt,stack:sceneStack,orbit:sceneOrbit,connect:sceneConnect,strikehook:sceneStrikeHook,breaking:sceneBreaking,person:scenePerson,profile:sceneProfile,claims:sceneClaims,watch:sceneWatch,funnel:sceneFunnel,chatdemo:sceneChatDemo,countchips:sceneCountChips,plug:scenePlug,dashboard:sceneDashboard,shift:sceneShift,poll:scenePoll,tasks:sceneTasks,network:sceneNetwork,wordmark:sceneWordmark,morph:sceneMorph,shapes:sceneShapes,bars:sceneBars,kinetic:sceneKinetic,command:sceneCommand,tabs:sceneTabs,mark:sceneMark,say:sceneSay,end:sceneSay,stat:sceneStat,icon:sceneIconFx,name:sceneName,code:sceneCode,phases:scenePhases,cycle:sceneCycle,stars:sceneStars,repohook:sceneRepoHook,reveal:sceneReveal,screenshot:sceneScreenshot,appclutter:sceneAppClutter,profile:sceneProfile,hubmap:sceneHubMap,roundup:sceneRoundup,hook:sceneHook,slam:sceneSlam,terminal:sceneTerminal,alert:sceneAlert,timeline:sceneTimeline,monitor:sceneMonitor,cta:sceneCTA,
+
+/* ===== appwalk: "living screencast" of a repo (pixel mascot inside a redrawn GitHub page) ===== */
+function mascotSVG(t,o){const px=7,K='#ff5c8a',Dk='#c93a66',rp=['....KKKKKK....','..KKKKKKKKKK..','.KKKKKKKKKKKK.','.KKKKKKKKKKKK.','.KKKKKKKKKKKK.','.KKKKKKKKKKKK.','.KKKKKKKKKKKK.','..KKKKKKKKKK..','..KKKKKKKKKK..','..KK......KK..',o.leg?'..KKK.....KK..':'..KK.....KKK..'];
+  let h='';rp.forEach((r,y)=>{for(let x=0;x<14;x++)if(r[x]==='K')h+=`<rect x="${x*px}" y="${y*px}" width="${px}" height="${px}" fill="${y>8?Dk:K}"/>`;});
+  const eye=cx=>{if(o.blink)return `<rect x="${cx*px}" y="${4*px}" width="${2*px}" height="${px}" fill="#111"/>`;
+    if(o.happy)return `<rect x="${cx*px}" y="${4*px}" width="${px}" height="${px}" fill="#111"/><rect x="${(cx+1)*px}" y="${3*px}" width="${px}" height="${px}" fill="#111"/><rect x="${(cx+2)*px}" y="${4*px}" width="${px}" height="${px}" fill="#111"/>`;
+    return `<rect x="${cx*px}" y="${3*px}" width="${2*px}" height="${2*px}" fill="#fff"/><rect x="${(cx+(o.look>0?1:0))*px}" y="${3.5*px}" width="${px}" height="${px}" fill="#111"/>`;};
+  h+=eye(3)+eye(9);return `<g transform="translate(0 ${(90*(1-o.sq)).toFixed(1)}) scale(1 ${o.sq.toFixed(3)})">${h}</g>`;}
+function sceneAppWalk(m,S,D){
+  const sc=moScene(m,S),c=mk(sc,`<div class="c" style="padding:0"><div class="fx mo"></div></div>`),fx=c.firstElementChild;
+  const R=window.MREPO||{},name=(R.name||'repo'),owner=(R.owner||'owner'),stars=R.stars?(R.stars>=1000?(R.stars/1000).toFixed(1)+'k':R.stars):'';
+  const cmd=String(m.cmd||'pip install '+name).slice(0,46),res=nofs(m.result)||'Up and running',
+    files=((m.files||[]).map(nofs).filter(Boolean).slice(0,4)).concat(['src','docs','tests','LICENSE']).slice(0,4);
+  const rowsT=['README.md'].concat(files).slice(0,5);
+  const st=H(`<div class="cyst" style="overflow:visible"><div id="aw" style="position:absolute;left:0;top:10px;width:940px;height:1000px;background:#0d1117;border-radius:26px;border:2px solid #30363d;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden;font-family:'DejaVu Sans',sans-serif;opacity:0">
+   <div style="height:64px;background:#161b22;display:flex;align-items:center;padding:0 24px;gap:10px;border-bottom:2px solid #30363d"><i style="width:16px;height:16px;border-radius:50%;background:#ff5f57"></i><i style="width:16px;height:16px;border-radius:50%;background:#febc2e"></i><i style="width:16px;height:16px;border-radius:50%;background:#28c840"></i><span style="margin-left:18px;color:#8b949e;font:600 22px 'DejaVu Sans Mono',monospace">github.com/${esc(owner)}/${esc(name)}</span></div>
+   <div style="position:absolute;left:30px;top:84px;color:#e6edf3;font-weight:800;font-size:40px;white-space:nowrap"><span style="color:#8b949e;font-weight:600">${esc(owner)} / </span>${esc(name)}</div>
+   <div style="position:absolute;left:30px;top:142px;color:#8b949e;font-size:24px">${stars?'★ '+stars+' stars · ':''}Public · MIT</div>
+   <div id="awcode" style="position:absolute;left:730px;top:92px;width:180px;height:58px;border-radius:12px;background:#238636;color:#fff;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 #196c2e">&lt;&gt; Code ▾</div>
+   ${rowsT.map((r,i)=>`<div class="awr" style="position:absolute;left:30px;right:30px;top:${290+i*76}px;height:68px;border:2px solid #30363d;border-radius:12px;background:#161b22;color:#e6edf3;font-size:28px;font-weight:600;display:flex;align-items:center;padding:0 24px;gap:16px"><span style="color:#8b949e">${i?'▸':'≡'}</span>${esc(r)}</div>`).join('')}
+   <div id="awpop" style="position:absolute;left:420px;top:164px;width:490px;height:150px;border-radius:16px;background:#1c2128;border:2px solid #444c56;padding:20px 24px;color:#8b949e;font-size:22px;opacity:0;z-index:6;box-shadow:0 20px 50px rgba(0,0,0,.5)">Clone<div style="margin-top:12px;color:#e6edf3;font:600 22px 'DejaVu Sans Mono',monospace;background:#0d1117;border-radius:10px;padding:14px 16px;white-space:nowrap;overflow:hidden">git clone github.com/${esc(owner)}/${esc(name)}</div></div>
+   <div id="awterm" style="position:absolute;left:0;right:0;top:710px;height:290px;background:#010409;border-top:2px solid #30363d;padding:26px 30px;font:600 30px/1.5 'DejaVu Sans Mono',monospace;color:#e6edf3;transform:translateY(300px)"><div id="awcmd"></div><div id="awout" style="color:#3fb950;margin-top:18px;opacity:0">✓ ${esc(res)}</div></div>
+   <div id="awmas" style="position:absolute;z-index:9"><svg width="98" height="90" style="overflow:visible"></svg></div>
+   <svg id="awcur" viewBox="0 0 24 24" style="position:absolute;width:48px;height:48px;z-index:10"><path d="M3 2l17 9-7 2-3 7z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg>
+   <div id="awfx"></div></div></div>`);fx.appendChild(st);
+  const aw=st.querySelector('#aw'),code=st.querySelector('#awcode'),pop=st.querySelector('#awpop'),term=st.querySelector('#awterm'),tc=st.querySelector('#awcmd'),to=st.querySelector('#awout'),mas=st.querySelector('#awmas'),ms=mas.firstElementChild,cur=st.querySelector('#awcur'),afx=st.querySelector('#awfx');
+  const rowTop=i=>290+i*76,mx=n=>60+n*(840-60);
+  const T=(f)=>S+D*f;
+  const ke=[[.0,.1],[.1,.34],[.34,.5],[.5,.82],[.82,.9]];
+  function mpos(t){const f=(t-S)/D;
+    if(f<.1){const u=clamp(f/.1);return{x:90,y:-200+(rowTop(0)+200)*E_OUT(u)-60*4*u*(1-u),walk:0}}
+    if(f<.34){const u=clamp((f-.1)/.24);return{x:90+(840-90)*u,y:rowTop(Math.min(4,Math.floor(u*5)))-0,walk:1}}
+    if(f<.52){const u=clamp((f-.34)/.18);return{x:840,y:rowTop(4)+(rowTop(0)-rowTop(4))*0,walk:0,jmp:u}}
+    const u=clamp((f-.8)/.1);if(f<.8)return{x:480,y:710,walk:0};
+    return{x:480+(120)*E_INOUT(u),y:620-0,walk:0}}
+  const CW=[[.0,520,900],[.3,520,900],[.45,820,125],[.5,820,125],[.62,700,780],[.84,820,900]];
+  updaters.push(t=>{const f=(t-S)/D;
+    aw.style.opacity=clamp((t-S)/.25);
+    // code button / popover
+    const clk1=f>.46&&f<.5;code.style.transform=clk1?'translateY(4px)':'none';
+    pop.style.opacity=clamp((f-.48)/.04)*(1-clamp((f-.56)/.04));
+    // terminal
+    const tu=E_OUT(clamp((f-.54)/.08));term.style.transform=`translateY(${(1-tu)*300}px)`;
+    const nch=Math.floor(clamp((f-.6)/.2)*cmd.length);tc.textContent=f>.58?'$ '+cmd.slice(0,nch)+(f<.82&&Math.floor(t*3)%2?'▌':''):'';
+    to.style.opacity=clamp((f-.88)/.05);
+    // mascot
+    let p;
+    if(f<.1){const u=clamp(f/.1);p={x:90,y:-200+(rowTop(0)+200)*E_OUT(u)-70*4*u*(1-u),walk:0};}
+    else if(f<.34){const u=clamp((f-.1)/.24),ri=Math.min(4,Math.floor(u*5));p={x:90+(840-90)*u,y:rowTop(0)+(rowTop(ri)-rowTop(0))*0+0,walk:1};p.y=rowTop(Math.min(4,Math.floor(u*5)))-0;p.y=rowTop(0);}
+    else if(f<.56){const u=clamp((f-.34)/.12);p={x:840-(840-640)*E_INOUT(u),y:rowTop(0)-0-60*4*u*(1-u)*(f<.46?1:0),walk:0};p.y=rowTop(0)-(f<.46?90*4*u*(1-u):0);p.x=840-120*E_INOUT(clamp((f-.34)/.12));}
+    else if(f<.82){const u=clamp((f-.56)/.1);p={x:720-(240)*E_INOUT(u),y:(1-0)*(rowTop(0)+(710-rowTop(0))*E_INOUT(u))-110*4*u*(1-u),walk:0};}
+    else{p={x:480+(220)*E_INOUT(clamp((f-.82)/.08)),y:710-110*4*clamp((f-.82)/.08)*(1-clamp((f-.82)/.08)),walk:0};}
+    const lnd=(f>.56&&f<.66)?(1-.18*Math.sin((f-.56)/.1*Math.PI)):1,sq=Math.min(lnd,(f<.1&&f>.07)?.85:1);
+    const happy=f>.9,blink=(t%2.6)<.1,look=f<.34?1:f<.56?-1:(Math.floor(t*2)%2?1:-1),leg=p.walk?Math.floor(t*8)%2:0;
+    mas.style.left=(Math.round(p.x/3.5)*3.5-49)+'px';mas.style.top=(Math.round(p.y/3.5)*3.5-90)+'px';
+    ms.innerHTML=mascotSVG(t,{sq:sq,look:look,blink:blink,happy:happy,leg:leg});
+    // cursor
+    let cx=520,cy=900;for(let i=0;i<CW.length-1;i++){const a=CW[i],b=CW[i+1];if(f>=a[0]&&f<b[0]){const u=E_INOUT((f-a[0])/(b[0]-a[0]));cx=a[1]+(b[1]-a[1])*u;cy=a[2]+(b[2]-a[2])*u;}}if(f>=CW[CW.length-1][0]){cx=CW[CW.length-1][1];cy=CW[CW.length-1][2];}
+    cur.style.left=cx+'px';cur.style.top=cy+'px';cur.style.opacity=f>.12?1:0;
+    // confetti
+    let h='';if(f>.88){const u=(f-.88)*D;for(let i=0;i<18;i++){const a=i*2.4,v=140+(i%5)*55;h+=`<div style="position:absolute;left:${700+Math.cos(a)*v*u}px;top:${720+Math.sin(a)*v*u*.6+330*u*u}px;width:12px;height:12px;background:${['#ffc84a','#22d3ee','#ff5c8a','#4d7cfe'][i%4]}"></div>`;}}afx.innerHTML=h;
+  });
+  return sc;
+}
+const BUILDERS={appwalk:sceneAppWalk,flip:sceneFlip,rundown:sceneRundown,thumb:sceneThumb,custom:sceneCustom,prompt:scenePrompt,stack:sceneStack,orbit:sceneOrbit,connect:sceneConnect,strikehook:sceneStrikeHook,breaking:sceneBreaking,person:scenePerson,profile:sceneProfile,claims:sceneClaims,watch:sceneWatch,funnel:sceneFunnel,chatdemo:sceneChatDemo,countchips:sceneCountChips,plug:scenePlug,dashboard:sceneDashboard,shift:sceneShift,poll:scenePoll,tasks:sceneTasks,network:sceneNetwork,wordmark:sceneWordmark,morph:sceneMorph,shapes:sceneShapes,bars:sceneBars,kinetic:sceneKinetic,command:sceneCommand,tabs:sceneTabs,mark:sceneMark,say:sceneSay,end:sceneSay,stat:sceneStat,icon:sceneIconFx,name:sceneName,code:sceneCode,phases:scenePhases,cycle:sceneCycle,stars:sceneStars,repohook:sceneRepoHook,reveal:sceneReveal,screenshot:sceneScreenshot,appclutter:sceneAppClutter,profile:sceneProfile,hubmap:sceneHubMap,roundup:sceneRoundup,hook:sceneHook,slam:sceneSlam,terminal:sceneTerminal,alert:sceneAlert,timeline:sceneTimeline,monitor:sceneMonitor,cta:sceneCTA,
   bignumber:sceneBigNumber,versus:sceneVersus,leaderboard:sceneBoard,chat:sceneChat,quote:sceneQuote,checklist:sceneChecklist};
 
 /* ================= themes ================= */
@@ -1670,7 +1735,7 @@ window.build=function(M){
   applyTheme(M.theme);TRANS='band';if(M.style==='focus')stage.classList.add('focus');
   document.getElementById('brandname').textContent=(M.brand&&M.brand.name||'AI QUANTUM').toUpperCase();
   document.getElementById('brandico').innerHTML='<img src="../assets/aq_logo.png" alt="">';
-  PLOGO=M.product_logo||'';RSHOT=M.repo_shot||'';RINFO=M.repo_info||null;{const pl=document.getElementById('plogo');if(PLOGO){document.getElementById('plimg').src=PLOGO;pl.style.display='block';}}
+  PLOGO=M.product_logo||'';RSHOT=M.repo_shot||'';RINFO=M.repo_info||null;window.MREPO=M.repo||{};{const pl=document.getElementById('plogo');if(PLOGO){document.getElementById('plimg').src=PLOGO;pl.style.display='block';}}
   document.getElementById('src').textContent=M.source?('SOURCE · '+M.source.toUpperCase()):'';
   CAPS=M.captions||[];
   STRAPS=M.scenes.map(s=>NOSTRAP.has(s.type)?'':strapText(s));

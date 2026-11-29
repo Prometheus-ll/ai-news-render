@@ -238,7 +238,7 @@ The story is a viral, MIT-licensed open-source project on GitHub: <<repo_name>> 
  1. WHAT it is and why it is going viral (hook first).
  2. HOW IT WORKS - the idea/architecture in plain words, using only the README below.
  3. HOW TO USE IT - the real install/run steps. Say it is free and MIT licensed.
-Scene order is FIXED for repo videos: scene 1 "repohook" (a glimpse of its GitHub page; narration starts "This GitHub repo ..."; ignore the opening-type variety rule), scene 2 "reveal" (announce the repo's name), then three more scenes, then cta. Scene choices: use "terminal" for the install/run commands (copy exact commands from the README, shorten only if needed, never invent one; if the README has \
+Scene order is FIXED for repo videos: scene 1 "repohook" (a glimpse of its GitHub page; narration starts "This GitHub repo ..."; ignore the opening-type variety rule), scene 2 "reveal" (announce the repo's name), then three more scenes, then cta. Scene choices: use "appwalk" (preferred, once) or "terminal" for the install/run commands (copy exact commands from the README, shorten only if needed, never invent one; if the README has \
 no commands, use "checklist" for key features instead), "timeline" or "hubmap" for how it works / the steps, plus "profile", "checklist", "bignumber" (only for the star count) as fits; "stack" (2-3 key features or steps as glass cards) is great for explaining. \
 Narration says "this open source project", never "article" or "report". Do not name any news outlet. Hashtags must include #opensource and #github.
 
@@ -278,7 +278,7 @@ HOOK_TYPES = ["hook", "slam", "appclutter", "strikehook"]
 REPO_HOOK = "repohook"
 MID_TYPES = ["terminal", "alert", "timeline", "monitor", "bignumber", "versus", "leaderboard", "chat", "quote", "checklist",
              "profile", "hubmap", "roundup", "reveal", "phases", "cycle", "stars",
-             "bars", "command", "tabs", "prompt", "stack", "orbit", "connect", "tasks", "network", "funnel", "chatdemo", "countchips", "plug", "dashboard", "shift", "poll", "flip", "breaking", "person", "profile", "claims", "watch"]
+             "bars", "command", "tabs", "prompt", "stack", "orbit", "connect", "tasks", "network", "funnel", "chatdemo", "countchips", "plug", "dashboard", "shift", "poll", "flip", "appwalk", "breaking", "person", "profile", "claims", "watch"]
 THEMES = ["indigo", "ember", "forest", "ocean", "neon", "signal", "mint", "paper"]
 TRANSITIONS = ["fade", "slide", "zoom", "wipe", "panel"]
 MODE_PATTERNS = ["alternate_light", "alternate_dark", "light_then_dark", "dark_then_light"]
@@ -363,6 +363,7 @@ chatdemo (a prompt is typed, the assistant answers with 1-2 result cards): {"typ
 countchips (a REAL number counts up, partner names pop in): {"type":"countchips","kicker":"2-3 words CAPS","number":"digits only, a figure from the story","suffix":"+ or % or x","label":"max 30 chars","chips":["2-4 REAL names, max 12 chars"],"foot":"max 56 chars","narration":"..."}
 plug (two things joined by one standard, three steps): {"type":"plug","kicker":"2-3 words CAPS","title":["1-2 lines, max 14 chars"],"left":"max 14 chars","right":"max 16 chars","badge":"max 8 chars, the standard's name","definition":"max 80 chars","steps":["up to 3 words, max 10 chars"],"narration":"..."}
 dashboard (an account card with 2-3 meters and a switch): {"type":"dashboard","kicker":"2-3 words CAPS","name":"max 20 chars","sub":"max 40 chars","meters":[{"label":"max 14 chars","value":0-100}  (2-3)],"tabs":["2-3 labels, max 10 chars"],"on":0-2,"narration":"..."}
+appwalk (GITHUB REPO VIDEOS ONLY, "living screencast": a pixel mascot walks around the repo's GitHub page, opens Code, then runs the install command in a terminal; BEST scene for explaining how to start using the repo): {"type":"appwalk","kicker":"2-3 words CAPS","cmd":"the EXACT install or run command from the README, max 46 chars","files":["2-4 real top-level files/folders named in the README, max 16 chars each"],"result":"max 28 chars: what the user gets once it runs","narration":"..."}
 flip (split-flap board, old value flips to new value; only for a real before/after number from the story): {"type":"flip","kicker":"2-3 words CAPS","title":"max 30 chars","old":"max 5 chars e.g. $15","new":"max 5 chars e.g. $3","note":"max 24 chars e.g. 5x cheaper","narration":"..."}
 OPTIONAL on ANY scene: "stamp":"ONE word max 10 chars, e.g. CONFIRMED / NEW / WATCH" - a verdict rubber stamp, at most ONE scene per video.
 shift (old multi-step way struck out, new one-step way): {"type":"shift","kicker":"2-3 words CAPS","title":"max 24 chars","before":["3-4 old steps, max 14 chars"],"ask":"max 10 chars","done":"max 10 chars","narration":"..."}
@@ -1153,12 +1154,17 @@ def _san_wordmark(x):
     return {"name": _nofs(x.get("name"), 20) or CHANNEL_NAME}
 
 
+def _san_appwalk(x):
+    fl = [re.sub(r"[^A-Za-z0-9._/\- ]", "", str(f)).strip()[:16] for f in (x.get("files") or []) if isinstance(f, (str, int))]
+    return {"kicker": _clip(x.get("kicker"), 28), "cmd": _nofs(x.get("cmd"), 46) or "", "files": [f for f in fl if f][:4], "result": _nofs(x.get("result"), 28) or "Up and running"}
+
+
 def _san_flip(x):
     return {"kicker": _clip(x.get("kicker"), 28), "title": _nofs(x.get("title"), 30) or "The number changed", "old": _nofs(x.get("old"), 5) or "$15",
             "new": _nofs(x.get("new"), 5) or "$3", "note": _nofs(x.get("note"), 24)}
 
 
-SANITIZERS = {"flip": _san_flip, "breaking": _san_breaking, "person": _san_person, "profile": _san_profile, "claims": _san_claims, "watch": _san_watch, "strikehook": _san_strikehook, "funnel": _san_funnel, "chatdemo": _san_chatdemo, "countchips": _san_countchips, "plug": _san_plug, "dashboard": _san_dashboard, "shift": _san_shift, "poll": _san_poll, "connect": _san_connect, "tasks": _san_tasks, "network": _san_network, "prompt": _san_prompt, "stack": _san_stack, "orbit": _san_orbit, "wordmark": _san_wordmark, "morph": _san_morph, "shapes": _san_shapes, "bars": _san_bars, "command": _san_command,
+SANITIZERS = {"appwalk": _san_appwalk, "flip": _san_flip, "breaking": _san_breaking, "person": _san_person, "profile": _san_profile, "claims": _san_claims, "watch": _san_watch, "strikehook": _san_strikehook, "funnel": _san_funnel, "chatdemo": _san_chatdemo, "countchips": _san_countchips, "plug": _san_plug, "dashboard": _san_dashboard, "shift": _san_shift, "poll": _san_poll, "connect": _san_connect, "tasks": _san_tasks, "network": _san_network, "prompt": _san_prompt, "stack": _san_stack, "orbit": _san_orbit, "wordmark": _san_wordmark, "morph": _san_morph, "shapes": _san_shapes, "bars": _san_bars, "command": _san_command,
               "tabs": _san_tabs, "mark": _san_mark, "hook": _san_hook, "slam": _san_slam, "terminal": _san_terminal, "alert": _san_alert, "timeline": _san_timeline,
               "monitor": _san_monitor, "bignumber": _san_bignumber, "versus": _san_versus, "leaderboard": _san_leaderboard,
               "chat": _san_chat, "quote": _san_quote, "checklist": _san_checklist, "cta": _san_cta,
@@ -1305,6 +1311,9 @@ def script_to_manifest(script, story=None, recent=None):
                 "theme": theme, "transition": transition, "scenes": scenes}
     if VIDEO_STYLE == "focus" and (story or {}).get("kind") != "tutorial":
         manifest["style"] = "focus"
+    if (story or {}).get("kind") == "repo" and (story or {}).get("repo"):
+        rp = story["repo"]
+        manifest["repo"] = {"name": rp.get("name", ""), "owner": rp.get("owner", ""), "stars": rp.get("stars", 0)}
     manifest["thumb"] = _san_thumb(script.get("thumb"), scenes, story)
     voice = " ".join(s["narration"] for s in scenes)
     record = {"ts": time.strftime("%Y-%m-%d %H:%M"), "pack": pack, "theme": theme, "transition": transition,

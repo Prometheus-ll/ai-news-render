@@ -97,3 +97,6 @@ Applied to every video, in the channel's own colours: slanted channel plate (top
 - **`flip` scene**: split-flap board, old value flips to new (`old`,`new`,`title`,`note`).
 - **`rundown` scene**: auto-inserted before the CTA when a video has 4+ story scenes; lists strap headlines and ticks them off.
 - Sound: plate slam at 0, flip clicks, stamp thump, rundown ticks (`render/soundtrack.py`).
+
+### `appwalk` (living screencast, GitHub repo videos)
+Pixel mascot inside a redrawn dark GitHub page (real owner/name/stars from `manifest.repo`): drops in, walks the file rows, cursor clicks Code, then the install command types in a terminal; mascot jumps onto the terminal, stomps Enter, confetti. Gemini fields: `cmd` (exact README command), `files`, `result`. Repo prompt now prefers it once per repo video.
