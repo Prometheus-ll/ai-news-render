@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 806647421
+ },
+ {
+  "video": "renders/output/2026-11-29-012718-2.mp4",
+  "caption": "How to speed up Google Antigravity with agy-fast\n\nLearn how to install agy-fast to cut your AI token usage by 31% and reduce latency. This open-source plugin optimizes tool calls for Google Antigravity. Follow for more daily AI tutorials!\n\n#tutorial #opensource #howto #antigravity #aiagent #coding #mcp #productivity",
+  "source_link": "https://github.com/INK-Q/agy-fast",
+  "headline": "agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),",
+  "thumb": "renders/output/2026-11-29-012718-2.jpg",
+  "added": "2026-11-29 01:29",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 806653406
  }
 ]

@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-15 00:01",
-  "pack": "Data Story",
-  "theme": "signal",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "bignumber",
-   "monitor",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Ap",
-  "link": "https://github.com/ag-ui-protocol/ag-ui",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-15 23:59",
   "pack": "Product Keynote",
   "theme": "mint",
@@ -927,5 +907,27 @@
    "hsanat-012699",
    "egawa-ai-design-092323"
   ]
+ },
+ {
+  "ts": "2026-11-29 01:27",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskto",
+  "link": "https://github.com/INK-Q/agy-fast"
  }
 ]
