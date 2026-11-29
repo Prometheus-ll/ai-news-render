@@ -3791,5 +3791,28 @@
   "caption": "OpenAI Sues Apple: The AI Hardware War Begins\n\nOpenAI has filed a major countersuit against Apple, accusing the tech giant of vendor intimidation and talent blockades. The legal battle marks a sharp turn in their relationship. Follow for more AI industry updates.\n\n#ai #openai #apple #techlaw #siri #chatgpt #tech #hardware #innovation",
   "thumb": "renders/output/2026-11-29-011749-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-11-29-012504-1.mp4",
+  "ts": "2026-11-29 01:26",
+  "kind": "repo",
+  "headline": "lastbook: Offline knowledge AI, maps and videos for survival and rebuilding",
+  "title": "This AI Works Even If the World Goes Dark",
+  "source_link": "https://github.com/Immortal-Protocols/lastbook",
+  "theme": "paper",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "custom",
+   "terminal",
+   "rundown",
+   "cta"
+  ],
+  "words": 97,
+  "caption": "This AI Works Even If the World Goes Dark\n\nLastbook is a trending open-source library that provides AI, maps, and survival guides entirely offline. This MIT-licensed project ensures critical knowledge is always available on your device. Follow for daily AI news.\n\n#ai #opensource #github #survival #offlineai #coding #privacy #lastbook",
+  "thumb": "renders/output/2026-11-29-012504-1.jpg",
+  "status": "queued"
  }
 ]

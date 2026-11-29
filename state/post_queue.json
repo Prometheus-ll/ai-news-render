@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 806635769
+ },
+ {
+  "video": "renders/output/2026-11-29-012504-1.mp4",
+  "caption": "This AI Works Even If the World Goes Dark\n\nLastbook is a trending open-source library that provides AI, maps, and survival guides entirely offline. This MIT-licensed project ensures critical knowledge is always available on your device. Follow for daily AI news.\n\n#ai #opensource #github #survival #offlineai #coding #privacy #lastbook",
+  "source_link": "https://github.com/Immortal-Protocols/lastbook",
+  "headline": "lastbook: Offline knowledge AI, maps and videos for survival and rebuilding",
+  "thumb": "renders/output/2026-11-29-012504-1.jpg",
+  "added": "2026-11-29 01:26",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 806647421
  }
 ]
