@@ -1295,7 +1295,7 @@ def script_to_manifest(script, story=None, recent=None):
                 sc["stamp"] = st.upper()
         scenes.append(sc)
     mids = [q for q in scenes if q["type"] not in ("hook", "slam", "appclutter", "strikehook", "cta", REPO_HOOK)]
-    if len(mids) >= 4:                                  # news-bulletin recap: the stories listed and ticked off, just before the CTA
+    if False and len(mids) >= 4:                                  # news-bulletin recap: the stories listed and ticked off, just before the CTA
         ci = max((i for i, q in enumerate(scenes) if q["type"] == "cta"), default=len(scenes))
         scenes.insert(ci, {"type": "rundown", "mode": "dark", "kicker": "", "narration": "So that's your rundown for today."})
     pr = script.get("product") if isinstance(script.get("product"), dict) else {}
