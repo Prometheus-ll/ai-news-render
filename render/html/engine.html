@@ -1708,7 +1708,50 @@ function sceneAppWalk(m,S,D){
   });
   return sc;
 }
-const BUILDERS={appwalk:sceneAppWalk,flip:sceneFlip,rundown:sceneRundown,thumb:sceneThumb,custom:sceneCustom,prompt:scenePrompt,stack:sceneStack,orbit:sceneOrbit,connect:sceneConnect,strikehook:sceneStrikeHook,breaking:sceneBreaking,person:scenePerson,profile:sceneProfile,claims:sceneClaims,watch:sceneWatch,funnel:sceneFunnel,chatdemo:sceneChatDemo,countchips:sceneCountChips,plug:scenePlug,dashboard:sceneDashboard,shift:sceneShift,poll:scenePoll,tasks:sceneTasks,network:sceneNetwork,wordmark:sceneWordmark,morph:sceneMorph,shapes:sceneShapes,bars:sceneBars,kinetic:sceneKinetic,command:sceneCommand,tabs:sceneTabs,mark:sceneMark,say:sceneSay,end:sceneSay,stat:sceneStat,icon:sceneIconFx,name:sceneName,code:sceneCode,phases:scenePhases,cycle:sceneCycle,stars:sceneStars,repohook:sceneRepoHook,reveal:sceneReveal,screenshot:sceneScreenshot,appclutter:sceneAppClutter,profile:sceneProfile,hubmap:sceneHubMap,roundup:sceneRoundup,hook:sceneHook,slam:sceneSlam,terminal:sceneTerminal,alert:sceneAlert,timeline:sceneTimeline,monitor:sceneMonitor,cta:sceneCTA,
+
+/* ===== board (Briefing Board) + casefile (Visual Investigation), from lemo-opuscar ===== */
+function sceneBoard(m,S,D){
+  const sc=moScene(m,S),c=mk(sc,`<div class="c" style="padding:0"><div class="fx mo"></div></div>`),fx=c.firstElementChild;
+  const cards=(m.cards||[]).slice(0,3),ev=(m.events||[]).slice(0,3),link=nofs(m.link)||'VS';
+  while(cards.length<3)cards.push({tag:'',title:'—',text:''});
+  const pos=[[260,10,420],[0,380,440],[500,380,440]];
+  const st=H(`<div class="cyst" style="overflow:visible"><div id="bd" style="position:absolute;inset:0;border-radius:26px;background:rgba(10,16,48,.55);border:3px solid color-mix(in srgb,var(--plate) 35%,transparent);background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:50px 50px"></div></div>`);fx.appendChild(st);
+  const bd=st.firstElementChild;
+  const el=cards.map((k,i)=>{const e=H(`<div style="position:absolute;left:${pos[i][0]+(i?20:0)}px;top:${pos[i][1]+30}px;width:${pos[i][2]-(i?20:0)}px;background:#f6f1e4;border-radius:12px;padding:26px 28px 24px;box-shadow:0 12px 0 rgba(0,0,0,.28);color:#14161c;opacity:0;text-align:left"><div style="position:absolute;left:50%;top:-14px;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:#ff4d4d;box-shadow:0 5px 0 rgba(0,0,0,.35)"></div><div style="font:800 20px sans-serif;letter-spacing:.14em;color:#c2410c">${esc(nofs(k.tag))}</div><div style="font:900 ${i?42:48}px/1.1 sans-serif;margin:8px 0">${esc(nofs(k.title))}</div><div style="font:500 26px/1.3 sans-serif;color:#3a3d48">${esc(nofs(k.text))}</div></div>`);st.appendChild(e);return e;});
+  const svg=H(`<svg viewBox="0 0 940 1060" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"></svg>`);st.appendChild(svg);
+  const vs=H(`<div style="position:absolute;left:440px;top:560px;width:80px;text-align:center;font:900 46px sans-serif;color:var(--plate);opacity:0;transform:rotate(-4deg)">${esc(link)}</div>`);st.appendChild(vs);
+  const tl=H(`<div style="position:absolute;left:30px;right:30px;top:930px;height:6px;border-radius:3px;background:rgba(255,255,255,.2);transform-origin:left;transform:scaleX(0)"></div>`);st.appendChild(tl);
+  const evs=ev.map((e,i)=>{const x=i*(940-60-200)/Math.max(1,ev.length-1)+30;const d=H(`<div style="position:absolute;left:${ev.length>1?x:370}px;top:870px;width:200px;text-align:center;color:#fff;font:800 28px sans-serif;opacity:0"><div style="width:30px;height:30px;border-radius:50%;background:var(--plate);margin:0 auto 52px;border:5px solid #10183f"></div>${esc(nofs(e.day))}<div style="margin-top:6px;font:600 23px sans-serif;color:var(--t2,#9aa5d8)">${esc(nofs(e.label))}</div></div>`);st.appendChild(d);return d;});
+  const A=[[.3,.42,'M450 280 C420 320 330 360 250 400'],[.42,.54,'M490 280 C520 320 610 360 700 400'],[.56,.66,'M440 560 C480 520 500 520 520 560']];
+  updaters.push(t=>{const f=(t-S)/D;
+    el.forEach((e,i)=>{const u=E_OUT(clamp((f-[.06,.22,.3][i])/.1));e.style.opacity=clamp(u*2);e.style.transform=`translateY(${(1-u)*-70}px) rotate(${(1-u)*-6}deg)`;
+      e.style.boxShadow=(f>.58&&f<.82&&i>0)?'0 0 0 8px var(--plate),0 12px 0 rgba(0,0,0,.28)':'0 12px 0 rgba(0,0,0,.28)';});
+    let h='';A.forEach(a=>{const u=clamp((f-a[0])/(a[1]-a[0]));if(u>0)h+=`<path d="${a[2]}" fill="none" stroke="var(--plate)" stroke-width="8" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1-u}" style="stroke:var(--plate)"/>`;});svg.innerHTML=h;
+    vs.style.opacity=clamp((f-.64)/.05);
+    tl.style.transform=`scaleX(${E_OUT(clamp((f-.7)/.1))})`;evs.forEach((d,i)=>{const u=E_OUT(clamp((f-(.72+i*.07))/.07));d.style.opacity=u;d.style.transform=`translateX(${(1-u)*-50}px)`;});
+  });
+  return sc;
+}
+function sceneCaseFile(m,S,D){
+  const sc=moScene(m,S),c=mk(sc,`<div class="c" style="padding:0"><div class="fx mo"></div></div>`),fx=c.firstElementChild;
+  const pp=(m.people||[]).slice(0,3),nt=(m.notes||[]).slice(0,3);while(pp.length<3)pp.push({name:'—',role:''});
+  const pos=[[340,50],[30,400],[650,400]];
+  const st=H(`<div class="cyst" style="overflow:visible"><div id="cf" style="position:absolute;inset:0;border-radius:26px;overflow:hidden;background:radial-gradient(circle at 30% 20%,#8a6238,#5a3d22 72%);background-image:radial-gradient(rgba(0,0,0,.18) 2px,transparent 3px),radial-gradient(circle at 30% 20%,#8a6238,#5a3d22 72%);background-size:22px 22px,100% 100%;border:4px solid #3a2a1a;box-shadow:inset 0 0 120px rgba(0,0,0,.5)"></div></div>`);fx.appendChild(st);
+  const cf=st.firstElementChild,cam=H(`<div style="position:absolute;inset:0;transform-origin:50% 40%"></div>`);cf.appendChild(cam);
+  const svg=H(`<svg viewBox="0 0 940 1060" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"></svg>`);cam.appendChild(svg);
+  const pols=pp.map((p,i)=>{const img=p.photo?`<img src="${p.photo}" style="width:100%;height:100%;object-fit:cover">`:'';const e=H(`<div style="position:absolute;left:${pos[i][0]}px;top:${pos[i][1]}px;width:260px;background:#fafafa;padding:14px 14px 70px;box-shadow:0 16px 30px rgba(0,0,0,.45);opacity:0"><div style="position:absolute;left:50%;top:-12px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#e11d2e;box-shadow:0 4px 0 rgba(0,0,0,.35)"></div><div class="cfph" style="height:230px;position:relative;overflow:hidden;background:linear-gradient(160deg,#27396e,#0e7490)">${img||'<div style="position:absolute;left:50%;top:44px;width:84px;height:84px;margin-left:-42px;border-radius:50%;background:rgba(255,255,255,.55)"></div><div style="position:absolute;left:50%;top:140px;width:170px;height:130px;margin-left:-85px;border-radius:85px 85px 0 0;background:rgba(255,255,255,.4)"></div>'}</div><div style="position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#222"><div style="font:800 28px sans-serif">${esc(nofs(p.name))}</div><div style="font:600 20px sans-serif;color:#666">${esc(nofs(p.role))}</div></div></div>`);cam.appendChild(e);return e;});
+  const notes=nt.map((x,i)=>{const e=H(`<div style="position:absolute;left:${[40,345,650][i]}px;top:${[800,860,800][i]}px;width:250px;padding:22px;background:#ffe27a;font:700 27px/1.25 sans-serif;color:#3a2f10;box-shadow:0 12px 24px rgba(0,0,0,.4);opacity:0;text-align:left">${esc(nofs(x))}</div>`);cam.appendChild(e);return [e,[-3,2,3][i]];});
+  const credits=[...new Set(pp.map(p=>p.credit).filter(Boolean))].join(' · ');if(credits){const cr=H(`<div class="cycr" style="left:0;right:0;bottom:14px;width:auto;position:absolute;color:#f4e8d0">${esc(credits)}</div>`);cf.appendChild(cr);}
+  const P=[[470,50],[160,400],[780,400]],ST=[[0,1,.34,.44],[0,2,.46,.56],[1,2,.58,.66]];
+  updaters.push(t=>{const f=(t-S)/D;
+    cam.style.transform=`scale(${1+.08*E_INOUT(clamp((f-.3)/.3))*(1-E_INOUT(clamp((f-.62)/.15)))})`;
+    pols.forEach((e,i)=>{const u=E_OUT(clamp((f-(.06+i*.08))/.1));e.style.opacity=clamp(u*2);e.style.transform=`scale(${1.5-.5*u}) rotate(${(1-u)*8}deg)`;});
+    let h='';ST.forEach(a=>{const u=clamp((f-a[2])/(a[3]-a[2]));if(u>0){const A=P[a[0]],B=P[a[1]];h+=`<path d="M${A[0]} ${A[1]} Q${(A[0]+B[0])/2} ${(A[1]+B[1])/2+60} ${B[0]} ${B[1]}" fill="none" stroke="#c81d2c" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1-u}" style="stroke:#c81d2c"/>`;}});svg.innerHTML=h;
+    notes.forEach((n,i)=>{const u=E_OUT(clamp((f-(.68+i*.08))/.08));n[0].style.opacity=clamp(u*2);n[0].style.transform=`rotate(${n[1]}deg) scale(${1.3-.3*u})`;});
+  });
+  return sc;
+}
+const BUILDERS={board:sceneBoard,casefile:sceneCaseFile,appwalk:sceneAppWalk,flip:sceneFlip,rundown:sceneRundown,thumb:sceneThumb,custom:sceneCustom,prompt:scenePrompt,stack:sceneStack,orbit:sceneOrbit,connect:sceneConnect,strikehook:sceneStrikeHook,breaking:sceneBreaking,person:scenePerson,profile:sceneProfile,claims:sceneClaims,watch:sceneWatch,funnel:sceneFunnel,chatdemo:sceneChatDemo,countchips:sceneCountChips,plug:scenePlug,dashboard:sceneDashboard,shift:sceneShift,poll:scenePoll,tasks:sceneTasks,network:sceneNetwork,wordmark:sceneWordmark,morph:sceneMorph,shapes:sceneShapes,bars:sceneBars,kinetic:sceneKinetic,command:sceneCommand,tabs:sceneTabs,mark:sceneMark,say:sceneSay,end:sceneSay,stat:sceneStat,icon:sceneIconFx,name:sceneName,code:sceneCode,phases:scenePhases,cycle:sceneCycle,stars:sceneStars,repohook:sceneRepoHook,reveal:sceneReveal,screenshot:sceneScreenshot,appclutter:sceneAppClutter,profile:sceneProfile,hubmap:sceneHubMap,roundup:sceneRoundup,hook:sceneHook,slam:sceneSlam,terminal:sceneTerminal,alert:sceneAlert,timeline:sceneTimeline,monitor:sceneMonitor,cta:sceneCTA,
   bignumber:sceneBigNumber,versus:sceneVersus,leaderboard:sceneBoard,chat:sceneChat,quote:sceneQuote,checklist:sceneChecklist};
 
 /* ================= themes ================= */

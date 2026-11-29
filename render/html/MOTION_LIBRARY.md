@@ -100,3 +100,7 @@ Applied to every video, in the channel's own colours: slanted channel plate (top
 
 ### `appwalk` (living screencast, GitHub repo videos)
 Pixel mascot inside a redrawn dark GitHub page (real owner/name/stars from `manifest.repo`): drops in, walks the file rows, cursor clicks Code, then the install command types in a terminal; mascot jumps onto the terminal, stomps Enter, confetti. Gemini fields: `cmd` (exact README command), `files`, `result`. Repo prompt now prefers it once per repo video.
+
+### `board` (Briefing Board) and `casefile` (Visual Investigation), news videos
+- `board`: grid board, 3 pinned paper cards (main actor + two sides), arrows draw between them, "VS"-style link, optional 2-3 step day timeline. Fields: `cards[3]{tag,title,text}`, `link`, `events[{day,label}]`.
+- `casefile`: cork board with 3 pinned polaroids (real open-licence Wikimedia photo when `photo_name` resolves, else silhouette), red strings, sticky notes, slow camera push. Fields: `people[3]{name,role,photo_name}`, `notes[3]`. Photo credits shown along the bottom.

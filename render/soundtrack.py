@@ -277,6 +277,12 @@ def scene_sfx(fx, sc, rng, first):
         for k in range(3):
             fx.put(pop(620 + 120 * k), S + .4 + k * (D / 5), .11)
         fx.put(chime(880, .6), S + D * .72, .12)
+    elif ty in ('board', 'casefile'):
+        for i in range(3):
+            fx.put(thump(), S + D * (.06 + i * (.08 if ty == 'casefile' else .12)) + .06, .26)
+        for k, tm in enumerate((.34, .46, .58) if ty == 'casefile' else (.3, .42, .56)):
+            fx.put(whoosh(rng, .3), S + D * tm, .10)
+        fx.put(chime(1174.7, .7), S + D * .7, .14)
     elif ty == 'appwalk':
         for i in range(8):
             fx.put(tick(1200 + 80 * (i % 2)), S + D * (.12 + i * .028), .08)

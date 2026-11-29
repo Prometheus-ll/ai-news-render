@@ -278,7 +278,7 @@ HOOK_TYPES = ["hook", "slam", "appclutter", "strikehook"]
 REPO_HOOK = "repohook"
 MID_TYPES = ["terminal", "alert", "timeline", "monitor", "bignumber", "versus", "leaderboard", "chat", "quote", "checklist",
              "profile", "hubmap", "roundup", "reveal", "phases", "cycle", "stars",
-             "bars", "command", "tabs", "prompt", "stack", "orbit", "connect", "tasks", "network", "funnel", "chatdemo", "countchips", "plug", "dashboard", "shift", "poll", "flip", "appwalk", "breaking", "person", "profile", "claims", "watch"]
+             "bars", "command", "tabs", "prompt", "stack", "orbit", "connect", "tasks", "network", "funnel", "chatdemo", "countchips", "plug", "dashboard", "shift", "poll", "flip", "appwalk", "board", "casefile", "breaking", "person", "profile", "claims", "watch"]
 THEMES = ["indigo", "ember", "forest", "ocean", "neon", "signal", "mint", "paper"]
 TRANSITIONS = ["fade", "slide", "zoom", "wipe", "panel"]
 MODE_PATTERNS = ["alternate_light", "alternate_dark", "light_then_dark", "dark_then_light"]
@@ -364,6 +364,8 @@ countchips (a REAL number counts up, partner names pop in): {"type":"countchips"
 plug (two things joined by one standard, three steps): {"type":"plug","kicker":"2-3 words CAPS","title":["1-2 lines, max 14 chars"],"left":"max 14 chars","right":"max 16 chars","badge":"max 8 chars, the standard's name","definition":"max 80 chars","steps":["up to 3 words, max 10 chars"],"narration":"..."}
 dashboard (an account card with 2-3 meters and a switch): {"type":"dashboard","kicker":"2-3 words CAPS","name":"max 20 chars","sub":"max 40 chars","meters":[{"label":"max 14 chars","value":0-100}  (2-3)],"tabs":["2-3 labels, max 10 chars"],"on":0-2,"narration":"..."}
 appwalk (GITHUB REPO VIDEOS ONLY, "living screencast": a pixel mascot walks around the repo's GitHub page, opens Code, then runs the install command in a terminal; BEST scene for explaining how to start using the repo): {"type":"appwalk","kicker":"2-3 words CAPS","cmd":"the EXACT install or run command from the README, max 46 chars","files":["2-4 real top-level files/folders named in the README, max 16 chars each"],"result":"max 28 chars: what the user gets once it runs","narration":"..."}
+board (NEWS ONLY, "briefing board": use when 2+ parties are involved or there is a short schedule; at most once): {"type":"board","kicker":"2-3 words CAPS","cards":[{"tag":"max 14 e.g. THE COMPANY","title":"max 16","text":"max 46, only what the story says"}, (EXACTLY 3: first = main actor, 2nd and 3rd = the two sides affected)],"link":"max 5 chars between cards 2 and 3, e.g. VS","events":[{"day":"max 9 e.g. MON","label":"max 16"} (2-3 dated steps the story states, or [])],"narration":"..."}
+casefile (NEWS ONLY, "visual investigation": use when the story is about how real named people or companies are connected; at most once): {"type":"casefile","kicker":"2-3 words CAPS","people":[{"name":"max 14","role":"max 20","photo_name":"exact English Wikipedia title of that real person, or empty"} (EXACTLY 3)],"notes":["3 sticky-note questions or facts the story states, max 34 chars each"],"narration":"..."}
 flip (split-flap board, old value flips to new value; only for a real before/after number from the story): {"type":"flip","kicker":"2-3 words CAPS","title":"max 30 chars","old":"max 5 chars e.g. $15","new":"max 5 chars e.g. $3","note":"max 24 chars e.g. 5x cheaper","narration":"..."}
 OPTIONAL on ANY scene: "stamp":"ONE word max 10 chars, e.g. CONFIRMED / NEW / WATCH" - a verdict rubber stamp, at most ONE scene per video.
 shift (old multi-step way struck out, new one-step way): {"type":"shift","kicker":"2-3 words CAPS","title":"max 24 chars","before":["3-4 old steps, max 14 chars"],"ask":"max 10 chars","done":"max 10 chars","narration":"..."}
@@ -1159,12 +1161,33 @@ def _san_appwalk(x):
     return {"kicker": _clip(x.get("kicker"), 28), "cmd": _nofs(x.get("cmd"), 46) or "", "files": [f for f in fl if f][:4], "result": _nofs(x.get("result"), 28) or "Up and running"}
 
 
+def _san_board(x):
+    cs = []
+    for c in (x.get("cards") or [])[:3]:
+        if isinstance(c, dict):
+            cs.append({"tag": _clip(c.get("tag"), 14).upper(), "title": _nofs(c.get("title"), 16) or "Player", "text": _clip(c.get("text"), 46)})
+    while len(cs) < 3:
+        cs.append({"tag": "", "title": "Others", "text": ""})
+    evs = [{"day": _nofs(e.get("day"), 9), "label": _clip(e.get("label"), 16)} for e in (x.get("events") or [])[:3] if isinstance(e, dict)]
+    return {"kicker": _clip(x.get("kicker"), 28), "cards": cs, "link": _nofs(x.get("link"), 5).upper() or "VS", "events": evs if len(evs) >= 2 else []}
+
+
+def _san_casefile(x):
+    ps = []
+    for p in (x.get("people") or [])[:3]:
+        if isinstance(p, dict):
+            ps.append({"name": _nofs(p.get("name"), 14) or "Unknown", "role": _clip(p.get("role"), 20), "photo_name": _nofs(p.get("photo_name"), 40)})
+    while len(ps) < 3:
+        ps.append({"name": "Unknown", "role": "", "photo_name": ""})
+    return {"kicker": _clip(x.get("kicker"), 28), "people": ps, "notes": [_clip(n, 34) for n in (x.get("notes") or [])[:3] if str(n).strip()]}
+
+
 def _san_flip(x):
     return {"kicker": _clip(x.get("kicker"), 28), "title": _nofs(x.get("title"), 30) or "The number changed", "old": _nofs(x.get("old"), 5) or "$15",
             "new": _nofs(x.get("new"), 5) or "$3", "note": _nofs(x.get("note"), 24)}
 
 
-SANITIZERS = {"appwalk": _san_appwalk, "flip": _san_flip, "breaking": _san_breaking, "person": _san_person, "profile": _san_profile, "claims": _san_claims, "watch": _san_watch, "strikehook": _san_strikehook, "funnel": _san_funnel, "chatdemo": _san_chatdemo, "countchips": _san_countchips, "plug": _san_plug, "dashboard": _san_dashboard, "shift": _san_shift, "poll": _san_poll, "connect": _san_connect, "tasks": _san_tasks, "network": _san_network, "prompt": _san_prompt, "stack": _san_stack, "orbit": _san_orbit, "wordmark": _san_wordmark, "morph": _san_morph, "shapes": _san_shapes, "bars": _san_bars, "command": _san_command,
+SANITIZERS = {"board": _san_board, "casefile": _san_casefile, "appwalk": _san_appwalk, "flip": _san_flip, "breaking": _san_breaking, "person": _san_person, "profile": _san_profile, "claims": _san_claims, "watch": _san_watch, "strikehook": _san_strikehook, "funnel": _san_funnel, "chatdemo": _san_chatdemo, "countchips": _san_countchips, "plug": _san_plug, "dashboard": _san_dashboard, "shift": _san_shift, "poll": _san_poll, "connect": _san_connect, "tasks": _san_tasks, "network": _san_network, "prompt": _san_prompt, "stack": _san_stack, "orbit": _san_orbit, "wordmark": _san_wordmark, "morph": _san_morph, "shapes": _san_shapes, "bars": _san_bars, "command": _san_command,
               "tabs": _san_tabs, "mark": _san_mark, "hook": _san_hook, "slam": _san_slam, "terminal": _san_terminal, "alert": _san_alert, "timeline": _san_timeline,
               "monitor": _san_monitor, "bignumber": _san_bignumber, "versus": _san_versus, "leaderboard": _san_leaderboard,
               "chat": _san_chat, "quote": _san_quote, "checklist": _san_checklist, "cta": _san_cta,
@@ -1550,6 +1573,11 @@ def process_story(i, story, recent_holder):
     try:  # real photos (open-licence Wikimedia Commons only) for person/profile scenes; no match = initial-letter avatar
         import webimages
         for sc_ in manifest["scenes"]:
+            if sc_.get("type") == "casefile":
+                for pe in sc_.get("people", []):
+                    nm = pe.pop("photo_name", "")
+                    if nm:
+                        pe["photo"], pe["credit"] = webimages.find_photo(nm)
             if sc_.get("type") in ("person", "profile"):
                 nm = sc_.pop("photo_name", "")
                 if nm:
