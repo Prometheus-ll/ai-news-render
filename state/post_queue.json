@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 802973663
+ },
+ {
+  "video": "renders/output/2026-11-29-011749-0.mp4",
+  "caption": "OpenAI Sues Apple: The AI Hardware War Begins\n\nOpenAI has filed a major countersuit against Apple, accusing the tech giant of vendor intimidation and talent blockades. The legal battle marks a sharp turn in their relationship. Follow for more AI industry updates.\n\n#ai #openai #apple #techlaw #siri #chatgpt #tech #hardware #innovation",
+  "source_link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
+  "thumb": "renders/output/2026-11-29-011749-0.jpg",
+  "added": "2026-11-29 01:22",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 806635769
  }
 ]

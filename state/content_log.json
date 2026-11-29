@@ -3768,5 +3768,28 @@
   "caption": "How to run the tiny 100% Assembly LLM engine: llm.asm\n\nLearn how to run llm.asm, a project featuring an LLM inference engine and OS written entirely in NASM assembly. No C, no dependencies, just pure performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #assembly #nasm #machinelearning #lowlevel #coding #aiquantum",
   "thumb": "renders/output/2026-11-28-025521-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-11-29-011749-0.mp4",
+  "ts": "2026-11-29 01:22",
+  "kind": "news",
+  "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
+  "title": "OpenAI Sues Apple: The AI Hardware War Begins",
+  "source_link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "theme": "mint",
+  "angle": "who wins",
+  "scenes": [
+   "slam",
+   "versus",
+   "profile",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 118,
+  "caption": "OpenAI Sues Apple: The AI Hardware War Begins\n\nOpenAI has filed a major countersuit against Apple, accusing the tech giant of vendor intimidation and talent blockades. The legal battle marks a sharp turn in their relationship. Follow for more AI industry updates.\n\n#ai #openai #apple #techlaw #siri #chatgpt #tech #hardware #innovation",
+  "thumb": "renders/output/2026-11-29-011749-0.jpg",
+  "status": "queued"
  }
 ]

@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-14 00:58",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "monitor",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 mar",
-  "link": "https://github.com/tradermonty/claude-trading-skills",
-  "motion_refs": [
-   "koushikde-937635",
-   "daniel-mac8-306214",
-   "wangyinrec-532344",
-   "koushikde-937635",
-   "wangyinrec-532344",
-   "daniel-mac8-306214"
-  ]
- },
- {
   "ts": "2026-11-14 23:56",
   "pack": "Terminal Ops",
   "theme": "forest",
@@ -928,5 +901,33 @@
   "kind": "tutorial",
   "headline": "llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-",
   "link": "https://github.com/alesha-pro/llm.asm"
+ },
+ {
+  "ts": "2026-11-29 01:16",
+  "pack": "Product Keynote",
+  "theme": "mint",
+  "transition": "zoom",
+  "angle": "who wins",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "versus",
+   "profile",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
+  "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "motion_refs": [
+   "ivysparkleai-543294",
+   "superalesha-970412",
+   "fanfulladev-063524",
+   "ivysparkleai-543294",
+   "fanfulladev-063524",
+   "superalesha-970412"
+  ]
  }
 ]
