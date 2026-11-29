@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-06-075321-0.mp4",
-  "caption": "Agility Robotics: The First Public Humanoid Company\n\nAgility Robotics is officially listing on the Nasdaq via a SPAC merger, raising $465 million. The company aims to scale its Digit robots for industrial use. Follow for daily AI news.\n\n#ai #robotics #agilityrobotics #humanoid #nasdaq #spac #tech #automation",
-  "source_link": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
-  "headline": "Agility Robotics Becomes First Pure Humanoid Robot Company to Go Public",
-  "thumb": "renders/output/2026-11-06-075321-0.jpg",
-  "added": "2026-11-06 07:56",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2148850692661522",
-    "at": "2026-11-06 15:32"
-   }
-  },
-  "posted_at": "2026-11-06 15:32",
-  "fb_id": "2148850692661522"
- },
- {
   "video": "renders/output/2026-11-06-080044-1.mp4",
   "caption": "Garry Tan's gstack: The 140k Star AI Software Factory\n\nDiscover gstack, the open-source engineering setup used by Garry Tan. It turns Claude Code into a full virtual team with 23 automated tools for building and shipping. Follow for daily AI news.\n\n#ai #opensource #github #coding #claude #programming #software #gstack",
   "source_link": "https://github.com/garrytan/gstack",
@@ -1206,9 +1186,18 @@
   "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
   "thumb": "renders/output/2026-11-29-011749-0.jpg",
   "added": "2026-11-29 01:22",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 806635769
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1822796902328657",
+    "at": "2026-11-29 16:44"
+   }
+  },
+  "posted_at": "2026-11-29 16:44",
+  "fb_id": "1822796902328657"
  },
  {
   "video": "renders/output/2026-11-29-012504-1.mp4",
