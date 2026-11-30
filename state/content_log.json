@@ -3885,5 +3885,27 @@
   "caption": "New York Imposes 5-Year Ban on AI-Powered Toys\n\nNew York has enacted a historic five-year ban on AI chatbot toys following safety reports. Governor Hochul cited risks to privacy and emotional development. Follow for more AI news.\n\n#ai #aitoys #newyork #technews #privacy #aisafety #parenting #techlaw",
   "thumb": "renders/output/2026-11-30-015754-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-11-30-020404-1.mp4",
+  "ts": "2026-11-30 02:06",
+  "kind": "repo",
+  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 market analysis, technical charti",
+  "title": "How to use Claude Trading Skills for smarter equity investing",
+  "source_link": "https://github.com/tradermonty/claude-trading-skills",
+  "theme": "indigo",
+  "angle": "3 steps",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "hubmap",
+   "appwalk",
+   "cta"
+  ],
+  "words": 117,
+  "caption": "How to use Claude Trading Skills for smarter equity investing\n\nLearn how to use Claude Trading Skills to automate your market analysis and risk management. This MIT-licensed repo is perfect for individual investors who want a disciplined trading process. Follow for daily AI news.\n\n#ai #trading #opensource #github #claude #investing #fintech #stockmarket",
+  "thumb": "renders/output/2026-11-30-020404-1.jpg",
+  "status": "queued"
  }
 ]

@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 810698489
+ },
+ {
+  "video": "renders/output/2026-11-30-020404-1.mp4",
+  "caption": "How to use Claude Trading Skills for smarter equity investing\n\nLearn how to use Claude Trading Skills to automate your market analysis and risk management. This MIT-licensed repo is perfect for individual investors who want a disciplined trading process. Follow for daily AI news.\n\n#ai #trading #opensource #github #claude #investing #fintech #stockmarket",
+  "source_link": "https://github.com/tradermonty/claude-trading-skills",
+  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 market analysis, technical charti",
+  "thumb": "renders/output/2026-11-30-020404-1.jpg",
+  "added": "2026-11-30 02:06",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 810713782
  }
 ]

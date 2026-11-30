@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-11-16 00:04",
-  "pack": "Editorial",
-  "theme": "paper",
-  "transition": "panel",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "terminal",
-   "custom",
-   "bars",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "ggml: Tensor library for machine learning",
-  "link": "https://github.com/ggml-org/ggml",
-  "motion_refs": [
-   "diamai-157697",
-   "songkeys-384673",
-   "adrianduta96-992248"
-  ]
- },
- {
   "ts": "2026-11-16 00:08",
   "pack": "Explainer",
   "theme": "ocean",
@@ -929,5 +905,25 @@
    "annacher-152174",
    "utsavchopra30-560359"
   ]
+ },
+ {
+  "ts": "2026-11-30 02:02",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "3 steps",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "hubmap",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 mar",
+  "link": "https://github.com/tradermonty/claude-trading-skills",
+  "motion_refs": []
  }
 ]
