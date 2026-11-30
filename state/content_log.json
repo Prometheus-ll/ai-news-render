@@ -3837,7 +3837,15 @@
   "words": 97,
   "caption": "This AI Works Even If the World Goes Dark\n\nLastbook is a trending open-source library that provides AI, maps, and survival guides entirely offline. This MIT-licensed project ensures critical knowledge is always available on your device. Follow for daily AI news.\n\n#ai #opensource #github #survival #offlineai #coding #privacy #lastbook",
   "thumb": "renders/output/2026-11-29-012504-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-11-30 13:20",
+  "fb_id": "1531097325526840",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1531097325526840"
+   }
+  }
  },
  {
   "video": "renders/output/2026-11-29-012718-2.mp4",

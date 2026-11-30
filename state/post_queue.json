@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-06-080044-1.mp4",
-  "caption": "Garry Tan's gstack: The 140k Star AI Software Factory\n\nDiscover gstack, the open-source engineering setup used by Garry Tan. It turns Claude Code into a full virtual team with 23 automated tools for building and shipping. Follow for daily AI news.\n\n#ai #opensource #github #coding #claude #programming #software #gstack",
-  "source_link": "https://github.com/garrytan/gstack",
-  "headline": "gstack: Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager",
-  "thumb": "renders/output/2026-11-06-080044-1.jpg",
-  "added": "2026-11-06 08:04",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1038067835988581",
-    "at": "2026-11-06 20:48"
-   }
-  },
-  "posted_at": "2026-11-06 20:48",
-  "fb_id": "1038067835988581"
- },
- {
   "video": "renders/output/2026-11-06-080525-2.mp4",
   "caption": "How to give AI agents professional skills for 3D and video\n\nLearn how to use Scenario Agent Skills to connect your AI agents to professional creative workflows. This open source tool enables production-ready image, video, and 3D generation. Follow AI Quantum for more daily open source tutorials.\n\n#tutorial #opensource #howto #aiagents #3dmodeling #gamedev #scenario #python",
   "source_link": "https://github.com/scenario-labs/skills",
@@ -1206,9 +1186,18 @@
   "headline": "lastbook: Offline knowledge AI, maps and videos for survival and rebuilding",
   "thumb": "renders/output/2026-11-29-012504-1.jpg",
   "added": "2026-11-29 01:26",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 806647421
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1531097325526840",
+    "at": "2026-11-30 13:20"
+   }
+  },
+  "posted_at": "2026-11-30 13:20",
+  "fb_id": "1531097325526840"
  },
  {
   "video": "renders/output/2026-11-29-012718-2.mp4",
