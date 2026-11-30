@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-06-080525-2.mp4",
-  "caption": "How to give AI agents professional skills for 3D and video\n\nLearn how to use Scenario Agent Skills to connect your AI agents to professional creative workflows. This open source tool enables production-ready image, video, and 3D generation. Follow AI Quantum for more daily open source tutorials.\n\n#tutorial #opensource #howto #aiagents #3dmodeling #gamedev #scenario #python",
-  "source_link": "https://github.com/scenario-labs/skills",
-  "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model,",
-  "thumb": "renders/output/2026-11-06-080525-2.jpg",
-  "added": "2026-11-06 08:07",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2195653144692149",
-    "at": "2026-11-07 09:53"
-   }
-  },
-  "posted_at": "2026-11-07 09:53",
-  "fb_id": "2195653144692149"
- },
- {
   "video": "renders/output/2026-11-07-070119-0.mp4",
   "caption": "US Voters Impose Strict Limits on AI Data Centers\n\nIn a historic midterm shift, voters approved nearly all ballot measures to restrict data center growth. This policy hurdle could slow the physical scaling of next-gen AI models. Follow for daily AI news.\n\n#ai #techpolitics #datacenters #bigtech #midterms #infrastructure #aiscaling #regulation",
   "source_link": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
@@ -1206,9 +1186,18 @@
   "headline": "agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),",
   "thumb": "renders/output/2026-11-29-012718-2.jpg",
   "added": "2026-11-29 01:29",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 806653406
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1163826692710644",
+    "at": "2026-11-30 13:27"
+   }
+  },
+  "posted_at": "2026-11-30 13:27",
+  "fb_id": "1163826692710644"
  },
  {
   "video": "renders/output/2026-11-30-015754-0.mp4",
