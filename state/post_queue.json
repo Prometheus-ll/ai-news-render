@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 810713782
+ },
+ {
+  "video": "renders/output/2026-11-30-020709-2.mp4",
+  "caption": "How to connect AI Agents to your frontend with AG-UI protocol\n\nLearn how to bridge AI agents and user interfaces using the open-source AG-UI protocol. This tutorial covers scaffolding a new app and setting up the backend server. Follow for more daily AI development tools!\n\n#tutorial #opensource #howto #aiagents #agui #typescript #python #coding",
+  "source_link": "https://github.com/ag-ui-protocol/ag-ui",
+  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+  "thumb": "renders/output/2026-11-30-020709-2.jpg",
+  "added": "2026-11-30 02:09",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 810721298
  }
 ]
