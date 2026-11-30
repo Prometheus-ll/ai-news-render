@@ -3863,5 +3863,27 @@
   "caption": "How to speed up Google Antigravity with agy-fast\n\nLearn how to install agy-fast to cut your AI token usage by 31% and reduce latency. This open-source plugin optimizes tool calls for Google Antigravity. Follow for more daily AI tutorials!\n\n#tutorial #opensource #howto #antigravity #aiagent #coding #mcp #productivity",
   "thumb": "renders/output/2026-11-29-012718-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-11-30-015754-0.mp4",
+  "ts": "2026-11-30 02:00",
+  "kind": "news",
+  "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
+  "title": "New York Imposes 5-Year Ban on AI-Powered Toys",
+  "source_link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+  "theme": "ocean",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "alert",
+   "quote",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 114,
+  "caption": "New York Imposes 5-Year Ban on AI-Powered Toys\n\nNew York has enacted a historic five-year ban on AI chatbot toys following safety reports. Governor Hochul cited risks to privacy and emotional development. Follow for more AI news.\n\n#ai #aitoys #newyork #technews #privacy #aisafety #parenting #techlaw",
+  "thumb": "renders/output/2026-11-30-015754-0.jpg",
+  "status": "queued"
  }
 ]

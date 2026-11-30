@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-15 23:59",
-  "pack": "Product Keynote",
-  "theme": "mint",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "appclutter",
-   "reveal",
-   "orbit",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "ElevenLabs Launches ElevenAI for Team Meeting Management",
-  "link": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-  "motion_refs": [
-   "michaelraspuzzi-740595",
-   "henkpoley-761980",
-   "jasondainter-028222",
-   "jasondainter-028222",
-   "michaelraspuzzi-740595",
-   "henkpoley-761980"
-  ]
- },
- {
   "ts": "2026-11-16 00:04",
   "pack": "Editorial",
   "theme": "paper",
@@ -929,5 +902,32 @@
   "kind": "tutorial",
   "headline": "agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskto",
   "link": "https://github.com/INK-Q/agy-fast"
+ },
+ {
+  "ts": "2026-11-30 01:56",
+  "pack": "Conversation",
+  "theme": "ocean",
+  "transition": "fade",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "alert",
+   "quote",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
+  "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+  "motion_refs": [
+   "songkeys-384673",
+   "annacher-152174",
+   "utsavchopra30-560359",
+   "songkeys-384673",
+   "annacher-152174",
+   "utsavchopra30-560359"
+  ]
  }
 ]

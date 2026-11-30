@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 806653406
+ },
+ {
+  "video": "renders/output/2026-11-30-015754-0.mp4",
+  "caption": "New York Imposes 5-Year Ban on AI-Powered Toys\n\nNew York has enacted a historic five-year ban on AI chatbot toys following safety reports. Governor Hochul cited risks to privacy and emotional development. Follow for more AI news.\n\n#ai #aitoys #newyork #technews #privacy #aisafety #parenting #techlaw",
+  "source_link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+  "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
+  "thumb": "renders/output/2026-11-30-015754-0.jpg",
+  "added": "2026-11-30 02:00",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 810698489
  }
 ]
