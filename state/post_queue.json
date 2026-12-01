@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 816695423
+ },
+ {
+  "video": "renders/output/2026-12-01-093427-1.mp4",
+  "caption": "Turn Claude into a Red-Team Hacker \ud83d\udd13\n\nClaude-BugHunter is a viral open-source toolkit that adds 85 expert security skills to Anthropic's Claude Code. It features patterns from 681 real-world reports to automate bug bounty hunting. Follow for more AI tools!\n\n#ai #opensource #github #cybersecurity #bughunting #anthropic #claude #redteam",
+  "source_link": "https://github.com/elementalsouls/Claude-BugHunter",
+  "headline": "Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash ",
+  "thumb": "renders/output/2026-12-01-093427-1.jpg",
+  "added": "2026-12-01 09:36",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 816713888
  }
 ]
