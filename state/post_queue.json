@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 810721298
+ },
+ {
+  "video": "renders/output/2026-12-01-092913-0.mp4",
+  "caption": "Amazon Challenges Google and Microsoft with AI-Native Productivity Suite\n\nAmazon launches AWS Quick to challenge the Microsoft and Google duopoly. The suite features proactive AI agents that can autonomously edit files and respond to feedback. Follow for daily AI news.\n\n#ai #amazon #aws #productivity #googleworkspace #microsoft365 #tech #agents #innovation",
+  "source_link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "headline": "Amazon Challenges Google and Microsoft with AI-Native Productivity Suite",
+  "thumb": "renders/output/2026-12-01-092913-0.jpg",
+  "added": "2026-12-01 09:31",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 816695423
  }
 ]

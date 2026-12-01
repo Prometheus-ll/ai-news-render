@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-17 02:57",
-  "pack": "Conversation",
-  "theme": "mint",
-  "transition": "fade",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "quote",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "California Attorney General Sues OpenAI Over Rogue Agent Incidents",
-  "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-  "motion_refs": [
-   "cipherwrk-451155",
-   "imryven-495965",
-   "n01ennn-597182",
-   "cipherwrk-451155",
-   "n01ennn-597182",
-   "imryven-495965"
-  ]
- },
- {
   "ts": "2026-11-17 03:03",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -925,5 +898,30 @@
   "kind": "tutorial",
   "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Ap",
   "link": "https://github.com/ag-ui-protocol/ag-ui"
+ },
+ {
+  "ts": "2026-12-01 09:25",
+  "pack": "Playbook Steps",
+  "theme": "signal",
+  "transition": "wipe",
+  "angle": "who wins",
+  "hook": null,
+  "scenes": [
+   "appclutter",
+   "slam",
+   "reveal",
+   "roundup",
+   "checklist",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Amazon Challenges Google and Microsoft with AI-Native Productivity Suite",
+  "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "motion_refs": [
+   "gouthamjay8-910269",
+   "moritzkremb-466494",
+   "hsanat-012699"
+  ]
  }
 ]
