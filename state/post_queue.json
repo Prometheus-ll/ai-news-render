@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-07-070119-0.mp4",
-  "caption": "US Voters Impose Strict Limits on AI Data Centers\n\nIn a historic midterm shift, voters approved nearly all ballot measures to restrict data center growth. This policy hurdle could slow the physical scaling of next-gen AI models. Follow for daily AI news.\n\n#ai #techpolitics #datacenters #bigtech #midterms #infrastructure #aiscaling #regulation",
-  "source_link": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
-  "headline": "Historic Midterm Vote Imposes Strict Limits on AI Data Center Expansion",
-  "thumb": "renders/output/2026-11-07-070119-0.jpg",
-  "added": "2026-11-07 07:04",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2223830341505367",
-    "at": "2026-11-07 14:34"
-   }
-  },
-  "posted_at": "2026-11-07 14:34",
-  "fb_id": "2223830341505367"
- },
- {
   "video": "renders/output/2026-11-07-070754-1.mp4",
   "caption": "Cloudflare's AI Security Auditor: security-audit-skill\n\nCloudflare has open-sourced their internal AI vulnerability discovery harness. This professional tool turns coding agents into multi-phase security auditors with independent verification. Follow for daily open-source AI news.\n\n#ai #opensource #github #security #coding #cloudflare #cybersecurity #webdev",
   "source_link": "https://github.com/cloudflare/security-audit-skill",
@@ -1206,9 +1186,18 @@
   "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
   "thumb": "renders/output/2026-11-30-015754-0.jpg",
   "added": "2026-11-30 02:00",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 810698489
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1687896139458175",
+    "at": "2026-12-01 04:13"
+   }
+  },
+  "posted_at": "2026-12-01 04:13",
+  "fb_id": "1687896139458175"
  },
  {
   "video": "renders/output/2026-11-30-020404-1.mp4",
