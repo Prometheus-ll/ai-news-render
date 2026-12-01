@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-17 03:11",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "example",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "ffmpeg-skill: Local video editor for coding agents: 42 FFmpeg tools with a machi",
-  "link": "https://github.com/kajisho5/ffmpeg-skill"
- },
- {
   "ts": "2026-11-18 02:27",
   "pack": "Playbook Steps",
   "theme": "signal",
@@ -930,5 +907,27 @@
    "deedydas-407965",
    "vignesh-rav-417649"
   ]
+ },
+ {
+  "ts": "2026-12-01 09:37",
+  "pack": "Explainer",
+  "theme": "indigo",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prom",
+  "link": "https://github.com/DeadInternetStudios/100x-engineer-skill"
  }
 ]

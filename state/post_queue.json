@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 816713888
+ },
+ {
+  "video": "renders/output/2026-12-01-093720-2.mp4",
+  "caption": "How to use 100x-engineer-skill for verified AI code\n\nStop struggling with AI code that almost works. Learn how to install 100x-engineer-skill to formally verify every line of code your agent writes. Follow for more open source tools!\n\n#tutorial #opensource #howto #cursorai #claudecode #softwareengineering #aiagents #coding",
+  "source_link": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+  "headline": "100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr",
+  "thumb": "renders/output/2026-12-01-093720-2.jpg",
+  "added": "2026-12-01 09:39",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 816722235
  }
 ]
