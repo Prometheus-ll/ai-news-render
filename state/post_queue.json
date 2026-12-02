@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-07-070754-1.mp4",
-  "caption": "Cloudflare's AI Security Auditor: security-audit-skill\n\nCloudflare has open-sourced their internal AI vulnerability discovery harness. This professional tool turns coding agents into multi-phase security auditors with independent verification. Follow for daily open-source AI news.\n\n#ai #opensource #github #security #coding #cloudflare #cybersecurity #webdev",
-  "source_link": "https://github.com/cloudflare/security-audit-skill",
-  "headline": "security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machin",
-  "thumb": "renders/output/2026-11-07-070754-1.jpg",
-  "added": "2026-11-07 07:09",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1653837292861608",
-    "at": "2026-11-07 19:20"
-   }
-  },
-  "posted_at": "2026-11-07 19:20",
-  "fb_id": "1653837292861608"
- },
- {
   "video": "renders/output/2026-11-07-071039-2.mp4",
   "caption": "How to install the free Day Trader skill for Claude\n\nLearn how to install this open-source Python toolkit to scan thousands of charts and track news with Claude. Step-by-step setup for algorithmic day trading. Follow AI Quantum for more AI tools.\n\n#tutorial #opensource #howto #daytrading #claudeai #python #algorithmictrading #stockmarket",
   "source_link": "https://github.com/Jakeschincariol/day-trader-skill",
@@ -1206,9 +1186,18 @@
   "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 market analysis, technical charti",
   "thumb": "renders/output/2026-11-30-020404-1.jpg",
   "added": "2026-11-30 02:06",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 810713782
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2261789917736855",
+    "at": "2026-12-02 05:25"
+   }
+  },
+  "posted_at": "2026-12-02 05:25",
+  "fb_id": "2261789917736855"
  },
  {
   "video": "renders/output/2026-11-30-020709-2.mp4",
