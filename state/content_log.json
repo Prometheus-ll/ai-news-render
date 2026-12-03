@@ -3995,7 +3995,15 @@
   "words": 99,
   "caption": "Amazon Challenges Google and Microsoft with AI-Native Productivity Suite\n\nAmazon launches AWS Quick to challenge the Microsoft and Google duopoly. The suite features proactive AI agents that can autonomously edit files and respond to feedback. Follow for daily AI news.\n\n#ai #amazon #aws #productivity #googleworkspace #microsoft365 #tech #agents #innovation",
   "thumb": "renders/output/2026-12-01-092913-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-03 09:50",
+  "fb_id": "1641034726982109",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1641034726982109"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-01-093427-1.mp4",
