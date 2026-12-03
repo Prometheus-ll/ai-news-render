@@ -4082,5 +4082,27 @@
   "caption": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing\n\nNvidia CEO Jensen Huang faced intense questioning over chip smuggling to China and undisclosed personal affairs. Lawmakers are investigating national security risks and export compliance failures.\n\n#ai #nvidia #jensenhuang #chips #china #tech #news #business #security",
   "thumb": "renders/output/2026-12-03-204023-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-03-205136-1.mp4",
+  "ts": "2026-12-03 20:54",
+  "kind": "repo",
+  "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit,",
+  "title": "Stop searching Google\u2014use this AI agent instead",
+  "source_link": "https://github.com/mvanhorn/last30days-skill",
+  "theme": "signal",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "bignumber",
+   "monitor",
+   "appwalk",
+   "cta"
+  ],
+  "words": 108,
+  "caption": "Stop searching Google\u2014use this AI agent instead\n\nDiscover last30days-skill, a viral open-source agentic search engine with over 80,000 stars. It bridges walled gardens like X, Reddit, and TikTok to give you real-time intelligence. Follow for more daily AI news.\n\n#ai #opensource #github #automation #search #coding #python #data #tech",
+  "thumb": "renders/output/2026-12-03-205136-1.jpg",
+  "status": "queued"
  }
 ]

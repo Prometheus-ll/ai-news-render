@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-18 02:33",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "custom",
-   "custom",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "superpowers: An agentic skills framework & software development methodology that",
-  "link": "https://github.com/obra/superpowers",
-  "motion_refs": [
-   "iammxfschr-955831",
-   "zigapoto-942208",
-   "nolkeeg-635633",
-   "iammxfschr-955831",
-   "nolkeeg-635633",
-   "zigapoto-942208"
-  ]
- },
- {
   "ts": "2026-11-18 02:40",
   "pack": "Explainer",
   "theme": "indigo",
@@ -933,5 +906,25 @@
    "ivysparkleai-543294",
    "cgclick-497325"
   ]
+ },
+ {
+  "ts": "2026-12-03 20:46",
+  "pack": "Data Story",
+  "theme": "signal",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "bignumber",
+   "monitor",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that resea",
+  "link": "https://github.com/mvanhorn/last30days-skill",
+  "motion_refs": []
  }
 ]
