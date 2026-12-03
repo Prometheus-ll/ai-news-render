@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-18 02:27",
-  "pack": "Playbook Steps",
-  "theme": "signal",
-  "transition": "wipe",
-  "angle": "proof",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "timeline",
-   "roundup",
-   "phases",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Isomorphic Labs Secures $5 Billion to Move AI-Discovered Drugs to Clinical Trial",
-  "link": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-18 02:33",
   "pack": "Alert Room",
   "theme": "neon",
@@ -929,5 +909,29 @@
   "kind": "tutorial",
   "headline": "100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prom",
   "link": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+ },
+ {
+  "ts": "2026-12-03 20:37",
+  "pack": "Terminal Ops",
+  "theme": "neon",
+  "transition": "wipe",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "terminal",
+   "checklist",
+   "custom",
+   "prompt",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
+  "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "motion_refs": [
+   "drrickio-009558",
+   "ivysparkleai-543294",
+   "cgclick-497325"
+  ]
  }
 ]

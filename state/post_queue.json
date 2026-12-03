@@ -1209,5 +1209,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 816722235
+ },
+ {
+  "video": "renders/output/2026-12-03-204023-0.mp4",
+  "caption": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing\n\nNvidia CEO Jensen Huang faced intense questioning over chip smuggling to China and undisclosed personal affairs. Lawmakers are investigating national security risks and export compliance failures.\n\n#ai #nvidia #jensenhuang #chips #china #tech #news #business #security",
+  "source_link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
+  "thumb": "renders/output/2026-12-03-204023-0.jpg",
+  "added": "2026-12-03 20:43",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 828960860
  }
 ]

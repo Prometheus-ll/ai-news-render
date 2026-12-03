@@ -4060,5 +4060,27 @@
   "caption": "How to use 100x-engineer-skill for verified AI code\n\nStop struggling with AI code that almost works. Learn how to install 100x-engineer-skill to formally verify every line of code your agent writes. Follow for more open source tools!\n\n#tutorial #opensource #howto #cursorai #claudecode #softwareengineering #aiagents #coding",
   "thumb": "renders/output/2026-12-01-093720-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-03-204023-0.mp4",
+  "ts": "2026-12-03 20:43",
+  "kind": "news",
+  "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
+  "title": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing",
+  "source_link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "theme": "neon",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "terminal",
+   "checklist",
+   "custom",
+   "prompt",
+   "cta"
+  ],
+  "words": 111,
+  "caption": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing\n\nNvidia CEO Jensen Huang faced intense questioning over chip smuggling to China and undisclosed personal affairs. Lawmakers are investigating national security risks and export compliance failures.\n\n#ai #nvidia #jensenhuang #chips #china #tech #news #business #security",
+  "thumb": "renders/output/2026-12-03-204023-0.jpg",
+  "status": "queued"
  }
 ]
