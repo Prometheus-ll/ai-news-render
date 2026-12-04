@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-09-075606-1.mp4",
-  "caption": "Hallmark: The Anti-AI Slop Design Skill for Coding Agents\n\nHallmark is a viral open-source project that prevents AI agents like Claude Code and Cursor from generating generic 'slop' designs. It enforces professional standards and real design logic across fifty unique themes.\n\n#ai #opensource #github #webdesign #programming #claudecode #cursor #javascript",
-  "source_link": "https://github.com/Nutlope/hallmark",
-  "headline": "hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-  "thumb": "renders/output/2026-11-09-075606-1.jpg",
-  "added": "2026-11-09 07:58",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1926354612136753",
-    "at": "2026-11-09 18:06"
-   }
-  },
-  "posted_at": "2026-11-09 18:06",
-  "fb_id": "1926354612136753"
- },
- {
   "video": "renders/output/2026-11-09-075842-2.mp4",
   "caption": "How to remove AI patterns from your writing with blader/humanizer\n\nLearn how to use this open-source tool to strip robotic signatures from your text. Install it as an agent skill to get human-sounding results every time. Follow for more daily AI tools.\n\n#tutorial #opensource #howto #aiwriting #claude #chatgpt #coding #github",
   "source_link": "https://github.com/blader/humanizer",
@@ -1206,9 +1186,18 @@
   "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
   "thumb": "renders/output/2026-12-03-204023-0.jpg",
   "added": "2026-12-03 20:43",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 828960860
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2354394102004411",
+    "at": "2026-12-04 13:54"
+   }
+  },
+  "posted_at": "2026-12-04 13:54",
+  "fb_id": "2354394102004411"
  },
  {
   "video": "renders/output/2026-12-03-205136-1.mp4",
