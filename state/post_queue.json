@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-09-075842-2.mp4",
-  "caption": "How to remove AI patterns from your writing with blader/humanizer\n\nLearn how to use this open-source tool to strip robotic signatures from your text. Install it as an agent skill to get human-sounding results every time. Follow for more daily AI tools.\n\n#tutorial #opensource #howto #aiwriting #claude #chatgpt #coding #github",
-  "source_link": "https://github.com/blader/humanizer",
-  "headline": "humanizer: Agent skill that removes signs of AI-generated writing from text",
-  "thumb": "renders/output/2026-11-09-075842-2.jpg",
-  "added": "2026-11-09 08:00",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1988047345225398",
-    "at": "2026-11-09 23:45"
-   }
-  },
-  "posted_at": "2026-11-09 23:45",
-  "fb_id": "1988047345225398"
- },
- {
   "video": "renders/output/2026-11-11-004520-0.mp4",
   "caption": "Anthropic Targets $1.4 Trillion in Historic IPO Filing\n\nAnthropic has officially filed for an IPO that could value the AI startup at $1.404 trillion. The filing reveals massive revenue growth and major investments from tech giants like Google and Nvidia. Follow for daily AI news.\n\n#ai #anthropic #claude #ipo #techinvesting #finance #startup #nasdaq #generativeai",
   "source_link": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
@@ -1206,8 +1186,17 @@
   "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit,",
   "thumb": "renders/output/2026-12-03-205136-1.jpg",
   "added": "2026-12-03 20:54",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 829002886
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1416746590258533",
+    "at": "2026-12-04 16:40"
+   }
+  },
+  "posted_at": "2026-12-04 16:40",
+  "fb_id": "1416746590258533"
  }
 ]
