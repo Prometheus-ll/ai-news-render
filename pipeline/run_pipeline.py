@@ -290,14 +290,14 @@ STATE_PATH = os.path.join(REPO_ROOT, "state", "recent.json")
 # One "style pack" per video: the explanation scenes come mostly from the pack's set, with its own theme family, transition and
 # light/dark rhythm. The signature parts (opening, reveal with logo, cta, thumbnail) stay the same in every pack.
 STYLE_PACKS = {
-    "Terminal Ops":     {"mid": ["terminal", "command", "prompt", "checklist", "phases"], "themes": ["neon", "forest"], "transition": "wipe", "mode": "alternate_dark"},
-    "Data Story":       {"mid": ["bignumber", "bars", "leaderboard", "versus", "monitor"], "themes": ["ocean", "signal"], "transition": "slide", "mode": "light_then_dark"},
-    "Editorial": {"mid": ["quote", "stack", "tabs", "alert", "bars"], "themes": ["ember", "paper"], "transition": "panel", "mode": "alternate_light"},
-    "Product Keynote":  {"mid": ["profile", "stack", "orbit", "tabs"], "themes": ["indigo", "mint"], "transition": "zoom", "mode": "dark_then_light"},
-    "Conversation":     {"mid": ["chat", "prompt", "quote", "versus", "command"], "themes": ["mint", "ocean"], "transition": "fade", "mode": "alternate_light"},
-    "Systems Map":      {"mid": ["hubmap", "orbit", "cycle", "timeline", "phases", "stack"], "themes": ["forest", "indigo"], "transition": "slide", "mode": "alternate_dark"},
-    "Playbook Steps":   {"mid": ["phases", "timeline", "checklist", "tabs", "roundup"], "themes": ["signal", "paper"], "transition": "wipe", "mode": "alternate_light"},
-    "Alert Room":       {"mid": ["alert", "monitor", "versus", "bignumber", "command"], "themes": ["ember", "neon"], "transition": "zoom", "mode": "dark_then_light"},
+    "Terminal Ops":     {"mid": ["board", "casefile", "appwalk", "terminal", "command", "prompt", "checklist", "phases"], "themes": ["neon", "forest"], "transition": "wipe", "mode": "alternate_dark"},
+    "Data Story":       {"mid": ["board", "casefile", "appwalk", "bignumber", "bars", "leaderboard", "versus", "monitor"], "themes": ["ocean", "signal"], "transition": "slide", "mode": "light_then_dark"},
+    "Editorial": {"mid": ["board", "casefile", "appwalk", "quote", "stack", "tabs", "alert", "bars"], "themes": ["ember", "paper"], "transition": "panel", "mode": "alternate_light"},
+    "Product Keynote":  {"mid": ["board", "casefile", "appwalk", "profile", "stack", "orbit", "tabs"], "themes": ["indigo", "mint"], "transition": "zoom", "mode": "dark_then_light"},
+    "Conversation":     {"mid": ["board", "casefile", "appwalk", "chat", "prompt", "quote", "versus", "command"], "themes": ["mint", "ocean"], "transition": "fade", "mode": "alternate_light"},
+    "Systems Map":      {"mid": ["board", "casefile", "appwalk", "hubmap", "orbit", "cycle", "timeline", "phases", "stack"], "themes": ["forest", "indigo"], "transition": "slide", "mode": "alternate_dark"},
+    "Playbook Steps":   {"mid": ["board", "casefile", "appwalk", "phases", "timeline", "checklist", "tabs", "roundup"], "themes": ["signal", "paper"], "transition": "wipe", "mode": "alternate_light"},
+    "Alert Room":       {"mid": ["board", "casefile", "appwalk", "alert", "monitor", "versus", "bignumber", "command"], "themes": ["ember", "neon"], "transition": "zoom", "mode": "dark_then_light"},
 }
 TUTORIAL_VIDEOS = int(os.environ.get("TUTORIAL_VIDEOS", "1"))   # how many "how to install and use it free" videos per run
 KINDS_WITH_REPO = ("repo", "tutorial")
@@ -401,13 +401,15 @@ NEWS_STRUCTURE = """Build the video as 6 scenes in this order:
 the ones that tell THIS story best (a funding story wants bignumber/leaderboard, a product launch wants chat/checklist/timeline, \
 a controversy wants versus/monitor/alert, a security story wants alert/terminal, a story about several products or agents wants roundup then profile, a platform/ecosystem story wants hubmap, an AI search tool wants command, a choice of modes/plans wants tabs, a real growth number wants bars, a chatbot/assistant story wants prompt, two or three named modes or models want stack, four related products wants orbit, etc.)
  connect, tasks, network, funnel, chatdemo, countchips, plug, dashboard, shift, poll, breaking, person, profile, claims and watch only when the story really names services, jobs or apps to show (never invent names). ON-SCREEN TEXT of bars, command, tabs, prompt, stack, orbit, connect, tasks and network never ends with a full stop.
+ ONE of scenes 2-5 MUST be "board" (when two or more parties are involved or there is a short schedule) or "casefile" (when the story is about how real named people or companies are connected); pick the one that fits, "board" if unsure. Never use both.
  NAME RULE: if the story is about ONE specific named tool, product, model or repo, scene 2 MUST be "reveal" - announce its real name right after the hook.
  6. "cta" (always last)"""
 
 REPO_STRUCTURE = """Build the video as 6 scenes in this order:
  1. "repohook" - the opening: a quick glimpse of the repo's real GitHub page. Its narration MUST start with "This GitHub repo".
  2. "reveal" - announces the repo's real name right after the opening.
- 3-5. THREE DIFFERENT scenes chosen from: terminal, timeline, hubmap, checklist, profile, phases, cycle, stars, command, tabs, prompt, stack, orbit, connect, tasks, network - the ones that best explain how it works and how to use it.
+ 3-4. TWO DIFFERENT scenes chosen from: timeline, hubmap, checklist, profile, phases, cycle, stars, command, tabs, prompt, stack, orbit, connect, tasks, network - the ones that best explain how it works.
+ 5. "appwalk" - REQUIRED: the living-screencast scene that shows how to start using the repo (real install/run command from the README).
  6. "cta" (always last)"""
 
 
@@ -1323,6 +1325,15 @@ def script_to_manifest(script, story=None, recent=None):
             if st:
                 sc["stamp"] = st.upper()
         scenes.append(sc)
+    if (story or {}).get("kind") == "repo" and not any(q["type"] == "appwalk" for q in scenes):
+        for q in scenes:
+            if q["type"] == "terminal":
+                c0 = ((q.get("lines") or [{}])[0].get("cmd") or "").strip()
+                if re.match(r"^(pip3?|npm|npx|pnpm|yarn|git|brew|docker|curl|uv|uvx|cargo|go|python3?|bun|deno)\b", c0):
+                    q.update({"type": "appwalk", "cmd": c0[:46], "files": [], "result": "Up and running"})
+                    for k in ("file", "tag", "lines", "banner", "note"):
+                        q.pop(k, None)
+                break
     mids = [q for q in scenes if q["type"] not in ("hook", "slam", "appclutter", "strikehook", "cta", REPO_HOOK)]
     if False and len(mids) >= 4:                                  # news-bulletin recap: the stories listed and ticked off, just before the CTA
         ci = max((i for i, q in enumerate(scenes) if q["type"] == "cta"), default=len(scenes))
