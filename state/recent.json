@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-18 02:40",
-  "pack": "Explainer",
-  "theme": "indigo",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "path",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "Claude-Cage: Cage\uff1a\u4e3a Claude \u7279\u5316\u7684\u8f7b\u91cf\u5316\u865a\u62df\u673a\uff0c\u5f7b\u5e95\u675c\u7edd\u7f51\u7edc\u6cc4\u9732\u3002\u591a\u5e73\u53f0\u9002\u914d\uff0c\u652f\u6301\u591a\u8d26\u53f7\u7ba1\u7406\u3001\u8fdc\u7a0b\u90e8\u7f72\u3001\u79fb\u52a8\u7aef\u64cd\u63a7\u3002",
-  "link": "https://github.com/Lee-xeo/Claude-Cage"
- },
- {
   "ts": "2026-11-19 01:54",
   "pack": "Terminal Ops",
   "theme": "forest",
@@ -926,5 +903,29 @@
   "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that resea",
   "link": "https://github.com/mvanhorn/last30days-skill",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-05 02:27",
+  "pack": "Product Keynote",
+  "theme": "mint",
+  "transition": "zoom",
+  "angle": "by the numbers",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "bignumber",
+   "orbit",
+   "custom",
+   "profile",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "TSMC Commits Additional $100 Billion to Arizona Chip Megasite",
+  "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "motion_refs": [
+   "diamai-157697",
+   "moritzkremb-466494",
+   "sab8a-475686"
+  ]
  }
 ]
