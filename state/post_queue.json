@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 834947006
+ },
+ {
+  "video": "renders/output/2026-12-05-024012-2.mp4",
+  "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
+  "source_link": "https://github.com/thesysdev/openui",
+  "headline": "openui: The Open Standard for Generative UI",
+  "thumb": "renders/output/2026-12-05-024012-2.jpg",
+  "added": "2026-12-05 02:42",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 834953427
  }
 ]

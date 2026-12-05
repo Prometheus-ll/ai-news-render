@@ -4173,5 +4173,30 @@
   "caption": "Skills for Real Engineers: Upgrade Your AI Agents\n\nTurn your AI coding agents into professional software engineers with this viral tool. It fixes failure modes like verbosity and lack of alignment using expert-level commands. Follow for daily AI breakthroughs.\n\n#ai #opensource #github #coding #softwareengineering #productivity #automation #mattpocock",
   "thumb": "renders/output/2026-12-05-023731-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-05-024012-2.mp4",
+  "ts": "2026-12-05 02:42",
+  "kind": "tutorial",
+  "headline": "openui: The Open Standard for Generative UI",
+  "title": "How to build Generative UI apps with OpenUI",
+  "source_link": "https://github.com/thesysdev/openui",
+  "theme": "neon",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 157,
+  "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
+  "thumb": "renders/output/2026-12-05-024012-2.jpg",
+  "status": "queued"
  }
 ]

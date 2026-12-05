@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-19 02:01",
-  "pack": "Data Story",
-  "theme": "signal",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "monitor",
-   "bignumber",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "awesome-mcp-servers: A collection of MCP servers.",
-  "link": "https://github.com/punkpeye/awesome-mcp-servers",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-19 02:11",
   "pack": "Explainer",
   "theme": "mint",
@@ -928,5 +908,27 @@
   "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
   "link": "https://github.com/mattpocock/skills",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-05 02:40",
+  "pack": "Explainer",
+  "theme": "neon",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "openui: The Open Standard for Generative UI",
+  "link": "https://github.com/thesysdev/openui"
  }
 ]
