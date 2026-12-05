@@ -4150,5 +4150,28 @@
   "caption": "TSMC Pours $100B More Into Arizona Megasite\n\nTSMC is expanding its U.S. footprint with a massive $100 billion investment in its Arizona chip campus. This move secures the hardware supply chain for the AI era. Follow for more.\n\n#ai #tsmc #semiconductors #arizona #tech #hardware #nvidia #apple #investing #manufacturing",
   "thumb": "renders/output/2026-12-05-023113-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-05-023731-1.mp4",
+  "ts": "2026-12-05 02:39",
+  "kind": "repo",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "title": "Skills for Real Engineers: Upgrade Your AI Agents",
+  "source_link": "https://github.com/mattpocock/skills",
+  "theme": "ember",
+  "angle": "what changes for you",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "quote",
+   "terminal",
+   "cta"
+  ],
+  "words": 101,
+  "caption": "Skills for Real Engineers: Upgrade Your AI Agents\n\nTurn your AI coding agents into professional software engineers with this viral tool. It fixes failure modes like verbosity and lack of alignment using expert-level commands. Follow for daily AI breakthroughs.\n\n#ai #opensource #github #coding #softwareengineering #productivity #automation #mattpocock",
+  "thumb": "renders/output/2026-12-05-023731-1.jpg",
+  "status": "queued"
  }
 ]

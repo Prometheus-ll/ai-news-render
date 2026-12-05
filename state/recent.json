@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-19 01:54",
-  "pack": "Terminal Ops",
-  "theme": "forest",
-  "transition": "wipe",
-  "angle": "by the numbers",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "terminal",
-   "checklist",
-   "phases",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Anthropic Targets $1.5 Trillion Valuation in Landmark IPO",
-  "link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-19 02:01",
   "pack": "Data Story",
   "theme": "signal",
@@ -927,5 +907,26 @@
    "moritzkremb-466494",
    "sab8a-475686"
   ]
+ },
+ {
+  "ts": "2026-12-05 02:35",
+  "pack": "Editorial",
+  "theme": "ember",
+  "transition": "panel",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "quote",
+   "terminal",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "link": "https://github.com/mattpocock/skills",
+  "motion_refs": []
  }
 ]

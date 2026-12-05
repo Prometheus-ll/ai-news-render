@@ -1209,5 +1209,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 834933237
+ },
+ {
+  "video": "renders/output/2026-12-05-023731-1.mp4",
+  "caption": "Skills for Real Engineers: Upgrade Your AI Agents\n\nTurn your AI coding agents into professional software engineers with this viral tool. It fixes failure modes like verbosity and lack of alignment using expert-level commands. Follow for daily AI breakthroughs.\n\n#ai #opensource #github #coding #softwareengineering #productivity #automation #mattpocock",
+  "source_link": "https://github.com/mattpocock/skills",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "thumb": "renders/output/2026-12-05-023731-1.jpg",
+  "added": "2026-12-05 02:39",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 834947006
  }
 ]
