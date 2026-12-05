@@ -4213,7 +4213,15 @@
   "words": 157,
   "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
   "thumb": "renders/output/2026-12-05-024012-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-05 16:50",
+  "fb_id": "1156831463943147",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1156831463943147"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-05-043510-0.mp4",
