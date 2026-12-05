@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-20 01:47",
-  "pack": "Product Keynote",
-  "theme": "indigo",
-  "transition": "zoom",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "person",
-   "orbit",
-   "tabs",
-   "profile",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Nvidia CEO Jensen Huang Resigns Amid National Security Scandal",
-  "link": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-20 01:55",
   "pack": "Editorial",
   "theme": "paper",
@@ -931,5 +911,25 @@
    "zigapoto-942208",
    "ivysparkleai-543294"
   ]
+ },
+ {
+  "ts": "2026-12-05 04:39",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "before vs after",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "hubmap",
+   "stack",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "awesome-design-md: A collection of DESIGN.md files analysis by popular brand des",
+  "link": "https://github.com/VoltAgent/awesome-design-md",
+  "motion_refs": []
  }
 ]

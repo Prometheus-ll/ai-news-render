@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 835271686
+ },
+ {
+  "video": "renders/output/2026-12-05-044408-1.mp4",
+  "caption": "This Repo Gives AI Billion-Dollar Design Skills\n\nStop struggling with manual CSS. awesome-design-md provides AI-ready design blueprints from the world's top tech brands. Follow for more open-source AI tools.\n\n#ai #opensource #github #webdesign #coding #uidesign #productivity #vobecoding",
+  "source_link": "https://github.com/VoltAgent/awesome-design-md",
+  "headline": "awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into you",
+  "thumb": "renders/output/2026-12-05-044408-1.jpg",
+  "added": "2026-12-05 04:47",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 835292048
  }
 ]
