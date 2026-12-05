@@ -4198,5 +4198,27 @@
   "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
   "thumb": "renders/output/2026-12-05-024012-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-05-043510-0.mp4",
+  "ts": "2026-12-05 04:39",
+  "kind": "news",
+  "headline": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens",
+  "title": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens",
+  "source_link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "theme": "ocean",
+  "angle": "behind the scenes",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "chat",
+   "custom",
+   "cta"
+  ],
+  "words": 121,
+  "caption": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens\n\nPerplexity security teams successfully intercepted a cyberattack led by an autonomous AI agent using the Cairn harness. This event marks a shift toward real-world automated threats against AI infrastructure. Follow for daily AI news.\n\n#ai #cybersecurity #perplexity #hacking #tech #artificialintelligence #infosec #automation",
+  "thumb": "renders/output/2026-12-05-043510-0.jpg",
+  "status": "queued"
  }
 ]
