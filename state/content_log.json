@@ -4243,7 +4243,15 @@
   "words": 121,
   "caption": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens\n\nPerplexity security teams successfully intercepted a cyberattack led by an autonomous AI agent using the Cairn harness. This event marks a shift toward real-world automated threats against AI infrastructure. Follow for daily AI news.\n\n#ai #cybersecurity #perplexity #hacking #tech #artificialintelligence #infosec #automation",
   "thumb": "renders/output/2026-12-05-043510-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-06 11:41",
+  "fb_id": "1863062854723877",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1863062854723877"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-05-044408-1.mp4",

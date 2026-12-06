@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-12-015712-0.mp4",
-  "caption": "New York Enforces Massive AI Safety Law for OpenAI and Anthropic\n\nNew York is now enforcing the RAISE Act, requiring frontier AI developers to disclose safety frameworks and report critical incidents. Failure to comply can result in fines up to 3 million dollars. Follow for daily AI news.\n\n#ai #aisafety #newyork #openai #anthropic #techregulation #techlaw #governance",
-  "source_link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-  "headline": "New York Enforces Sweeping AI Safety Law for Major Developers",
-  "thumb": "renders/output/2026-11-12-015712-0.jpg",
-  "added": "2026-11-12 02:00",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1611594890141372",
-    "at": "2026-11-12 10:52"
-   }
-  },
-  "posted_at": "2026-11-12 10:52",
-  "fb_id": "1611594890141372"
- },
- {
   "video": "renders/output/2026-11-12-020352-1.mp4",
   "caption": "Automate Global Stock Analysis for Free with This AI Tool\n\nThis LLM-powered system automates stock analysis across A-shares, US, and HK markets for free. Learn how to deploy your own AI-driven decision dashboard using GitHub Actions. Follow for daily AI news.\n\n#ai #stockmarket #opensource #github #python #trading #llm #quant #investment",
   "source_link": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -1206,9 +1186,18 @@
   "headline": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens",
   "thumb": "renders/output/2026-12-05-043510-0.jpg",
   "added": "2026-12-05 04:39",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 835271686
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1863062854723877",
+    "at": "2026-12-06 11:41"
+   }
+  },
+  "posted_at": "2026-12-06 11:41",
+  "fb_id": "1863062854723877"
  },
  {
   "video": "renders/output/2026-12-05-044408-1.mp4",
