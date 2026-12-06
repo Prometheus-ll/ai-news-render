@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 839048936
+ },
+ {
+  "video": "renders/output/2026-12-06-015013-1.mp4",
+  "caption": "Strata: The Open Source Engine for Local AI\n\nStrata is a viral open-source inference engine that lets you run powerful AI models on any consumer hardware. It supports Windows, Linux, and Mac with a simple one-click setup. Follow for more AI news.\n\n#ai #opensource #github #localai #nvidia #apple #programming #coding #tech",
+  "source_link": "https://github.com/Niko1221/Strata",
+  "headline": "Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference ",
+  "thumb": "renders/output/2026-12-06-015013-1.jpg",
+  "added": "2026-12-06 01:52",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 839058676
  }
 ]

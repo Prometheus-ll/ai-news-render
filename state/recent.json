@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-20 01:59",
-  "pack": "Explainer",
-  "theme": "signal",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "autoclip: AutoClip\uff5c\u4e00\u4e2a\u94fe\u63a5\uff0c\u4e00\u952e\u51fa\u7247\u3002\u5f00\u6e90 AI \u89c6\u9891\u526a\u8f91\u684c\u9762\u5de5\u5177\uff0c\u5c06\u64ad\u5ba2\u3001\u8bbf\u8c08\u3001\u8bfe\u7a0b\u7b49\u957f\u89c6\u9891\u81ea\u52a8\u526a\u6210\u77ed\u89c6\u9891\uff0c\u751f\u6210\u5b57\u5e55\u3001\u5c01\u9762\u548c\u53d1\u5e03\u6587\u6848\uff0c\u9002\u914d",
-  "link": "https://github.com/zhouxiaoka/autoclip"
- },
- {
   "ts": "2026-11-21 01:32",
   "pack": "Conversation",
   "theme": "mint",
@@ -927,5 +905,33 @@
   "headline": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music",
   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-06 01:48",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "Strata: Big AI models on any consumer hardware: one-click install for Windows / ",
+  "link": "https://github.com/Niko1221/Strata",
+  "motion_refs": [
+   "superalesha-970412",
+   "1littlecoder-378066",
+   "q970270495-497923",
+   "1littlecoder-378066",
+   "superalesha-970412",
+   "q970270495-497923"
+  ]
  }
 ]
