@@ -4311,5 +4311,30 @@
   "caption": "Strata: The Open Source Engine for Local AI\n\nStrata is a viral open-source inference engine that lets you run powerful AI models on any consumer hardware. It supports Windows, Linux, and Mac with a simple one-click setup. Follow for more AI news.\n\n#ai #opensource #github #localai #nvidia #apple #programming #coding #tech",
   "thumb": "renders/output/2026-12-06-015013-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-06-015249-2.mp4",
+  "ts": "2026-12-06 01:54",
+  "kind": "tutorial",
+  "headline": "llama.cpp: LLM inference in C/C++",
+  "title": "How to run local AI models for free with llama.cpp",
+  "source_link": "https://github.com/ggml-org/llama.cpp",
+  "theme": "mint",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 130,
+  "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
+  "thumb": "renders/output/2026-12-06-015249-2.jpg",
+  "status": "queued"
  }
 ]

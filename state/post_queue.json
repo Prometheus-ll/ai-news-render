@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 839058676
+ },
+ {
+  "video": "renders/output/2026-12-06-015249-2.mp4",
+  "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
+  "source_link": "https://github.com/ggml-org/llama.cpp",
+  "headline": "llama.cpp: LLM inference in C/C++",
+  "thumb": "renders/output/2026-12-06-015249-2.jpg",
+  "added": "2026-12-06 01:54",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 839064386
  }
 ]

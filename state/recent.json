@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-21 01:32",
-  "pack": "Conversation",
-  "theme": "mint",
-  "transition": "fade",
-  "angle": "proof",
-  "hook": null,
-  "scenes": [
-   "hook",
-   "reveal",
-   "prompt",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "AI and Human Mathematicians Claim Breakthrough Solutions to the 167-Year-Old Rie",
-  "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-  "motion_refs": [
-   "annacher-152174",
-   "thejohnnyhuy-282154",
-   "fleyta88-443662",
-   "annacher-152174",
-   "fleyta88-443662",
-   "thejohnnyhuy-282154"
-  ]
- },
- {
   "ts": "2026-11-21 01:37",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -933,5 +906,27 @@
    "superalesha-970412",
    "q970270495-497923"
   ]
+ },
+ {
+  "ts": "2026-12-06 01:52",
+  "pack": "Explainer",
+  "theme": "mint",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "llama.cpp: LLM inference in C/C++",
+  "link": "https://github.com/ggml-org/llama.cpp"
  }
 ]
