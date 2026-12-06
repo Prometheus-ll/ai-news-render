@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-11-20 01:55",
-  "pack": "Editorial",
-  "theme": "paper",
-  "transition": "panel",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "custom",
-   "tabs",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot,",
-  "link": "https://github.com/cathrynlavery/diagram-design",
-  "motion_refs": [
-   "diamai-157697",
-   "rashadmirza404-020971",
-   "ai9app-989009"
-  ]
- },
- {
   "ts": "2026-11-20 01:59",
   "pack": "Explainer",
   "theme": "signal",
@@ -930,6 +906,26 @@
   "kind": "repo",
   "headline": "awesome-design-md: A collection of DESIGN.md files analysis by popular brand des",
   "link": "https://github.com/VoltAgent/awesome-design-md",
+  "motion_refs": []
+ },
+ {
+  "ts": "2026-12-06 01:42",
+  "pack": "Playbook Steps",
+  "theme": "signal",
+  "transition": "wipe",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "appclutter",
+   "board",
+   "phases",
+   "checklist",
+   "watch",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music",
+  "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "motion_refs": []
  }
 ]

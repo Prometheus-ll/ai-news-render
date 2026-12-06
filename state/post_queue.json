@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 835292048
+ },
+ {
+  "video": "renders/output/2026-12-06-014613-0.mp4",
+  "caption": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music\n\nYouTube is shifting its policy to protect human artists from AI-generated content. Fully AI-made tracks will no longer receive a share of subscription revenue. Follow for more daily AI updates.\n\n#ai #youtube #musicindustry #ainews #creatoreconomy #artificalintelligence #tech #copyright",
+  "source_link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "headline": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music",
+  "thumb": "renders/output/2026-12-06-014613-0.jpg",
+  "added": "2026-12-06 01:48",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 839048936
  }
 ]
