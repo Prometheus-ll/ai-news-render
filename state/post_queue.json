@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-12-020548-2.mp4",
-  "caption": "How to audit your code for free with shadcn/improve\n\nLearn how to use shadcn/improve to audit your codebase and generate execution plans for AI agents. This open-source tool helps you save money by using smaller models for implementation. Follow for more daily AI tools!\n\n#tutorial #opensource #howto #shadcn #coding #aiagents #developer #webdev #softwareengineering",
-  "source_link": "https://github.com/shadcn/improve",
-  "headline": "improve: Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
-  "thumb": "renders/output/2026-11-12-020548-2.jpg",
-  "added": "2026-11-12 02:07",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2914093715656278",
-    "at": "2026-11-12 16:36"
-   }
-  },
-  "posted_at": "2026-11-12 16:36",
-  "fb_id": "2914093715656278"
- },
- {
   "video": "renders/output/2026-11-13-011000-0.mp4",
   "caption": "Jensen Huang Resigns from Nvidia Amidst Espionage and Leadership Crisis\n\nNvidia founder Jensen Huang has resigned following dual investigations into personal misconduct and espionage. CFO Colette Kress steps in as interim CEO of the AI chip giant.\n\n#ai #nvidia #jensenhuang #breakingnews #tech #chips #finance #business",
   "source_link": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
@@ -1206,9 +1186,18 @@
   "headline": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music",
   "thumb": "renders/output/2026-12-06-014613-0.jpg",
   "added": "2026-12-06 01:48",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 839048936
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "5151980888361807",
+    "at": "2026-12-06 16:49"
+   }
+  },
+  "posted_at": "2026-12-06 16:49",
+  "fb_id": "5151980888361807"
  },
  {
   "video": "renders/output/2026-12-06-015013-1.mp4",
