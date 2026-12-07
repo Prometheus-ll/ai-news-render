@@ -4334,7 +4334,15 @@
   "words": 110,
   "caption": "Strata: The Open Source Engine for Local AI\n\nStrata is a viral open-source inference engine that lets you run powerful AI models on any consumer hardware. It supports Windows, Linux, and Mac with a simple one-click setup. Follow for more AI news.\n\n#ai #opensource #github #localai #nvidia #apple #programming #coding #tech",
   "thumb": "renders/output/2026-12-06-015013-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-07 13:02",
+  "fb_id": "1719186203320331",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1719186203320331"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-06-015249-2.mp4",
