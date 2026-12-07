@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-13-011621-1.mp4",
-  "caption": "llama.cpp: Run LLMs on your laptop for free\n\nDiscover how llama.cpp allows you to run powerful AI models locally without expensive cloud costs. This MIT-licensed project enables high-performance inference on almost any hardware. Follow for daily AI news.\n\n#ai #opensource #github #llm #coding #developer #machinelearning #tech",
-  "source_link": "https://github.com/ggml-org/llama.cpp",
-  "headline": "llama.cpp: LLM inference in C/C++",
-  "thumb": "renders/output/2026-11-13-011621-1.jpg",
-  "added": "2026-11-13 01:19",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1485968906827888",
-    "at": "2026-11-13 10:53"
-   }
-  },
-  "posted_at": "2026-11-13 10:53",
-  "fb_id": "1485968906827888"
- },
- {
   "video": "renders/output/2026-11-14-005649-0.mp4",
   "caption": "OpenAI Launches ChatGPT Wallet: AI Agents Can Now Shop for You\n\nChatGPT can now complete purchases on your behalf with the new ChatGPT Wallet. This limited U.S. rollout allows AI agents to handle checkouts while you maintain biometric control. Follow for daily AI news.\n\n#ai #openai #chatgpt #fintech #ecommerce #aiagent #technews #automation",
   "source_link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
@@ -1206,9 +1186,18 @@
   "headline": "llama.cpp: LLM inference in C/C++",
   "thumb": "renders/output/2026-12-06-015249-2.jpg",
   "added": "2026-12-06 01:54",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 839064386
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "29178450721777060",
+    "at": "2026-12-07 13:09"
+   }
+  },
+  "posted_at": "2026-12-07 13:09",
+  "fb_id": "29178450721777060"
  },
  {
   "video": "renders/output/2026-12-07-015552-1.mp4",

@@ -4367,7 +4367,15 @@
   "words": 130,
   "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
   "thumb": "renders/output/2026-12-06-015249-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-07 13:09",
+  "fb_id": "29178450721777060",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "29178450721777060"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-07-015552-1.mp4",
