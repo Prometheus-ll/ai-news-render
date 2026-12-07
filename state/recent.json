@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-11-21 01:37",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "3 steps",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "hubmap",
-   "custom",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "agent_skills: Agent skills",
-  "link": "https://github.com/janestreet/agent_skills",
-  "motion_refs": [
-   "thilina-a-915273",
-   "n01ennn-597182",
-   "koushikde-937635"
-  ]
- },
- {
   "ts": "2026-11-21 01:43",
   "pack": "Explainer",
   "theme": "ember",
@@ -928,5 +904,32 @@
   "kind": "tutorial",
   "headline": "llama.cpp: LLM inference in C/C++",
   "link": "https://github.com/ggml-org/llama.cpp"
+ },
+ {
+  "ts": "2026-12-07 01:54",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "checklist",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "basalt: Local inference engine optimized for NVIDIA Blackwell",
+  "link": "https://github.com/jesdga95/basalt",
+  "motion_refs": [
+   "fractadev-861266",
+   "deedydas-252537",
+   "songkeys-384673",
+   "fractadev-861266",
+   "deedydas-252537",
+   "songkeys-384673"
+  ]
  }
 ]

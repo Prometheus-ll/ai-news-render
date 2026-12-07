@@ -4360,5 +4360,27 @@
   "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
   "thumb": "renders/output/2026-12-06-015249-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-07-015552-1.mp4",
+  "ts": "2026-12-07 01:58",
+  "kind": "repo",
+  "headline": "basalt: Local inference engine optimized for NVIDIA Blackwell",
+  "title": "Basalt: High-Performance Local Inference for NVIDIA Blackwell",
+  "source_link": "https://github.com/jesdga95/basalt",
+  "theme": "forest",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "checklist",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 114,
+  "caption": "Basalt: High-Performance Local Inference for NVIDIA Blackwell\n\nBasalt is a local inference engine optimized for the latest NVIDIA Blackwell GPUs. Run massive MoE models like DeepSeek and Qwen on your own hardware with MIT-licensed speed. Follow for daily AI news.\n\n#ai #opensource #github #nvidia #blackwell #llm #coding #tech #deepseek",
+  "thumb": "renders/output/2026-12-07-015552-1.jpg",
+  "status": "queued"
  }
 ]

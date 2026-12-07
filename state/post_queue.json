@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 839064386
+ },
+ {
+  "video": "renders/output/2026-12-07-015552-1.mp4",
+  "caption": "Basalt: High-Performance Local Inference for NVIDIA Blackwell\n\nBasalt is a local inference engine optimized for the latest NVIDIA Blackwell GPUs. Run massive MoE models like DeepSeek and Qwen on your own hardware with MIT-licensed speed. Follow for daily AI news.\n\n#ai #opensource #github #nvidia #blackwell #llm #coding #tech #deepseek",
+  "source_link": "https://github.com/jesdga95/basalt",
+  "headline": "basalt: Local inference engine optimized for NVIDIA Blackwell",
+  "thumb": "renders/output/2026-12-07-015552-1.jpg",
+  "added": "2026-12-07 01:58",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 843436952
  }
 ]
