@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-22 00:21",
-  "pack": "Playbook Steps",
-  "theme": "paper",
-  "transition": "wipe",
-  "angle": "by the numbers",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "timeline",
-   "checklist",
-   "roundup",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Anthropic Debuts on Nasdaq with Massive $105 Billion IPO",
-  "link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-22 00:26",
   "pack": "Alert Room",
   "theme": "neon",
@@ -935,5 +915,26 @@
    "ho-ba-761062",
    "kingokings-835071"
   ]
+ },
+ {
+  "ts": "2026-12-08 06:54",
+  "pack": "Product Keynote",
+  "theme": "indigo",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "orbit",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "icm-architect: Agent skill: design any process, idea, or problem into an ICM wor",
+  "link": "https://github.com/RinDig/icm-architect",
+  "motion_refs": []
  }
 ]

@@ -4428,5 +4428,28 @@
   "caption": "OpenAI and Anthropic Issue Rare Cryptography Warning\n\nOpenAI and Anthropic have released a joint statement regarding discovered cryptographic vulnerabilities. This research marks a major milestone in AI laboratories coordinating with national security agencies. Follow for daily AI news.\n\n#ai #openai #anthropic #cryptography #cybersecurity #nsa #tech #security #quantum",
   "thumb": "renders/output/2026-12-08-064901-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-08-065715-1.mp4",
+  "ts": "2026-12-08 07:00",
+  "kind": "repo",
+  "headline": "icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as ag",
+  "title": "icm-architect: The AI Skill that Replaces Code with Folder Structures",
+  "source_link": "https://github.com/RinDig/icm-architect",
+  "theme": "indigo",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "orbit",
+   "appwalk",
+   "cta"
+  ],
+  "words": 115,
+  "caption": "icm-architect: The AI Skill that Replaces Code with Folder Structures\n\nDiscover icm-architect, the open-source skill that turns folder hierarchies into autonomous agent logic. No more messy code\u2014just clean, structured workspaces for any AI project.\n\n#ai #opensource #github #automation #coding #python #llm #agentskills",
+  "thumb": "renders/output/2026-12-08-065715-1.jpg",
+  "status": "queued"
  }
 ]
