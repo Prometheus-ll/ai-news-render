@@ -4451,5 +4451,31 @@
   "caption": "icm-architect: The AI Skill that Replaces Code with Folder Structures\n\nDiscover icm-architect, the open-source skill that turns folder hierarchies into autonomous agent logic. No more messy code\u2014just clean, structured workspaces for any AI project.\n\n#ai #opensource #github #automation #coding #python #llm #agentskills",
   "thumb": "renders/output/2026-12-08-065715-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-08-070102-2.mp4",
+  "ts": "2026-12-08 07:03",
+  "kind": "tutorial",
+  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder,",
+  "title": "How to create professional diagrams with cathrynlavery/diagram-design",
+  "source_link": "https://github.com/cathrynlavery/diagram-design",
+  "theme": "neon",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 115,
+  "caption": "How to create professional diagrams with cathrynlavery/diagram-design\n\nLearn how to install and use this open-source tool for editorial-quality diagrams in your AI agent. Say goodbye to messy Mermaid charts with this 80k star repository. Follow for more daily AI news.\n\n#tutorial #opensource #howto #claudecode #cursor #aiagents #dataviz #github",
+  "thumb": "renders/output/2026-12-08-070102-2.jpg",
+  "status": "queued"
  }
 ]

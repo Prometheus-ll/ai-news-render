@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 849202209
+ },
+ {
+  "video": "renders/output/2026-12-08-070102-2.mp4",
+  "caption": "How to create professional diagrams with cathrynlavery/diagram-design\n\nLearn how to install and use this open-source tool for editorial-quality diagrams in your AI agent. Say goodbye to messy Mermaid charts with this 80k star repository. Follow for more daily AI news.\n\n#tutorial #opensource #howto #claudecode #cursor #aiagents #dataviz #github",
+  "source_link": "https://github.com/cathrynlavery/diagram-design",
+  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder,",
+  "thumb": "renders/output/2026-12-08-070102-2.jpg",
+  "added": "2026-12-08 07:03",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 849210016
  }
 ]

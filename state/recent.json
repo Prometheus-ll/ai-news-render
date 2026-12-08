@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-22 00:26",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "custom",
-   "custom",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "exact: Write an app once. It runs natively on the web, macOS, iOS, and Linux, an",
-  "link": "https://github.com/expo/exact",
-  "motion_refs": [
-   "archiveexplorer-560622",
-   "n01ennn-597182",
-   "annacher-152174",
-   "n01ennn-597182",
-   "archiveexplorer-560622",
-   "annacher-152174"
-  ]
- },
- {
   "ts": "2026-11-22 00:31",
   "pack": "Explainer",
   "theme": "forest",
@@ -936,5 +909,28 @@
   "headline": "icm-architect: Agent skill: design any process, idea, or problem into an ICM wor",
   "link": "https://github.com/RinDig/icm-architect",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-08 07:00",
+  "pack": "Explainer",
+  "theme": "neon",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot,",
+  "link": "https://github.com/cathrynlavery/diagram-design"
  }
 ]
