@@ -4406,5 +4406,27 @@
     "id": "1879581429730080"
    }
   }
+ },
+ {
+  "video": "renders/output/2026-12-08-064901-0.mp4",
+  "ts": "2026-12-08 06:53",
+  "kind": "news",
+  "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
+  "title": "OpenAI and Anthropic Issue Rare Cryptography Warning",
+  "source_link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "theme": "ocean",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "casefile",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 123,
+  "caption": "OpenAI and Anthropic Issue Rare Cryptography Warning\n\nOpenAI and Anthropic have released a joint statement regarding discovered cryptographic vulnerabilities. This research marks a major milestone in AI laboratories coordinating with national security agencies. Follow for daily AI news.\n\n#ai #openai #anthropic #cryptography #cybersecurity #nsa #tech #security #quantum",
+  "thumb": "renders/output/2026-12-08-064901-0.jpg",
+  "status": "queued"
  }
 ]

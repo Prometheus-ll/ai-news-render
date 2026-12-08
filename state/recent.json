@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-21 01:43",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "rust-anything: Rewrite your whole app in Rust, one piece at a time, checked agai",
-  "link": "https://github.com/erkamyaman/rust-anything"
- },
- {
   "ts": "2026-11-22 00:21",
   "pack": "Playbook Steps",
   "theme": "paper",
@@ -930,6 +907,33 @@
    "fractadev-861266",
    "deedydas-252537",
    "songkeys-384673"
+  ]
+ },
+ {
+  "ts": "2026-12-08 06:46",
+  "pack": "Data Story",
+  "theme": "ocean",
+  "transition": "slide",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "casefile",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
+  "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "motion_refs": [
+   "kingokings-835071",
+   "ho-ba-761062",
+   "fanfulladev-063524",
+   "fanfulladev-063524",
+   "ho-ba-761062",
+   "kingokings-835071"
   ]
  }
 ]
