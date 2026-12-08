@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-14-005942-1.mp4",
-  "caption": "Claude Trading Skills: The Viral MIT Toolkit for Investors\n\nDiscover Claude Trading Skills, an open-source toolkit that automates market analysis and risk management using AI. Learn how to optimize your trading workflows without expensive data APIs.\n\n#ai #opensource #github #trading #investing #python #claude #fintech",
-  "source_link": "https://github.com/tradermonty/claude-trading-skills",
-  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 market analysis, technical charti",
-  "thumb": "renders/output/2026-11-14-005942-1.jpg",
-  "added": "2026-11-14 01:02",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "3755120554637153",
-    "at": "2026-11-14 10:16"
-   }
-  },
-  "posted_at": "2026-11-14 10:16",
-  "fb_id": "3755120554637153"
- },
- {
   "video": "renders/output/2026-11-14-235758-0.mp4",
   "caption": "Google Search Upgraded with Gemini 4 Hydrogen for Multi-Step Reasoning\n\nGoogle has integrated Gemini 4 Hydrogen into Search to handle complex, multi-part queries with agentic reasoning. Follow for more AI news.\n\n#ai #google #gemini #search #tech #productivity #machinelearning #futuretech",
   "source_link": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
@@ -1206,9 +1186,18 @@
   "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
   "thumb": "renders/output/2026-12-08-064901-0.jpg",
   "added": "2026-12-08 06:53",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 849179773
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2586932041801675",
+    "at": "2026-12-08 14:10"
+   }
+  },
+  "posted_at": "2026-12-08 14:10",
+  "fb_id": "2586932041801675"
  },
  {
   "video": "renders/output/2026-12-08-065715-1.mp4",
