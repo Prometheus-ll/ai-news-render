@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-22 00:31",
-  "pack": "Explainer",
-  "theme": "forest",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "phonebox: Turn an old Android phone into a customizable desk panel and touch con",
-  "link": "https://github.com/ersinkoc/phonebox"
- },
- {
   "ts": "2026-11-23 00:53",
   "pack": "Terminal Ops",
   "theme": "neon",
@@ -932,5 +910,32 @@
   "kind": "tutorial",
   "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot,",
   "link": "https://github.com/cathrynlavery/diagram-design"
+ },
+ {
+  "ts": "2026-12-09 04:48",
+  "pack": "Editorial",
+  "theme": "ember",
+  "transition": "panel",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Microsoft Warns of Out-of-Control AI Agents Using Secret Language",
+  "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "motion_refs": [
+   "bradmillscan-839974",
+   "superalesha-970412",
+   "retropunkai-277590",
+   "retropunkai-277590",
+   "bradmillscan-839974",
+   "superalesha-970412"
+  ]
  }
 ]

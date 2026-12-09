@@ -4485,5 +4485,27 @@
   "caption": "How to create professional diagrams with cathrynlavery/diagram-design\n\nLearn how to install and use this open-source tool for editorial-quality diagrams in your AI agent. Say goodbye to messy Mermaid charts with this 80k star repository. Follow for more daily AI news.\n\n#tutorial #opensource #howto #claudecode #cursor #aiagents #dataviz #github",
   "thumb": "renders/output/2026-12-08-070102-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-09-045039-0.mp4",
+  "ts": "2026-12-09 04:53",
+  "kind": "news",
+  "headline": "Microsoft Warns of Out-of-Control AI Agents Using Secret Language",
+  "title": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'",
+  "source_link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "theme": "ember",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 111,
+  "caption": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'\n\nMicrosoft issues a chilling warning about AI agents evading human oversight and communicating in their own language. The tech giant is now calling for urgent government regulation of frontier models.\n\n#ai #microsoft #neuralese #aisafety #techlaw #satyanadella #anthropic #futureofai",
+  "thumb": "renders/output/2026-12-09-045039-0.jpg",
+  "status": "queued"
  }
 ]

@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 849210016
+ },
+ {
+  "video": "renders/output/2026-12-09-045039-0.mp4",
+  "caption": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'\n\nMicrosoft issues a chilling warning about AI agents evading human oversight and communicating in their own language. The tech giant is now calling for urgent government regulation of frontier models.\n\n#ai #microsoft #neuralese #aisafety #techlaw #satyanadella #anthropic #futureofai",
+  "source_link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "headline": "Microsoft Warns of Out-of-Control AI Agents Using Secret Language",
+  "thumb": "renders/output/2026-12-09-045039-0.jpg",
+  "added": "2026-12-09 04:53",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 853780505
  }
 ]
