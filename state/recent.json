@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-23 00:53",
-  "pack": "Terminal Ops",
-  "theme": "neon",
-  "transition": "wipe",
-  "angle": "before vs after",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "phases",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Google Unlocks 'Computer Use' for Gemini on macOS",
-  "link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-  "motion_refs": [
-   "davidmarcus-686217",
-   "charlesmendez-476517",
-   "leanzubrezki-766171",
-   "charlesmendez-476517",
-   "leanzubrezki-766171",
-   "davidmarcus-686217"
-  ]
- },
- {
   "ts": "2026-11-23 00:58",
   "pack": "Data Story",
   "theme": "ocean",
@@ -936,6 +909,33 @@
    "retropunkai-277590",
    "bradmillscan-839974",
    "superalesha-970412"
+  ]
+ },
+ {
+  "ts": "2026-12-09 04:54",
+  "pack": "Conversation",
+  "theme": "ocean",
+  "transition": "fade",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "hubmap",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "ruflo: \ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coo",
+  "link": "https://github.com/ruvnet/ruflo",
+  "motion_refs": [
+   "shengtang135754-900065",
+   "daniel-mac8-306214",
+   "zigapoto-942208",
+   "shengtang135754-900065",
+   "zigapoto-942208",
+   "daniel-mac8-306214"
   ]
  }
 ]

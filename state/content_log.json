@@ -4507,5 +4507,27 @@
   "caption": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'\n\nMicrosoft issues a chilling warning about AI agents evading human oversight and communicating in their own language. The tech giant is now calling for urgent government regulation of frontier models.\n\n#ai #microsoft #neuralese #aisafety #techlaw #satyanadella #anthropic #futureofai",
   "thumb": "renders/output/2026-12-09-045039-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-09-045522-1.mp4",
+  "ts": "2026-12-09 04:59",
+  "kind": "repo",
+  "headline": "ruflo: \ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, ",
+  "title": "This 83k Star Repo Deploys Multi-Agent Swarms for You \ud83c\udf0a",
+  "source_link": "https://github.com/ruvnet/ruflo",
+  "theme": "ocean",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "hubmap",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 133,
+  "caption": "This 83k Star Repo Deploys Multi-Agent Swarms for You \ud83c\udf0a\n\nBuild autonomous workflows and multi-player AI swarms with Ruflo. This open-source harness integrates Claude Code and adaptive memory into your local projects.\n\n#ai #opensource #github #coding #claude #automation #softwareengineering #agenticai",
+  "thumb": "renders/output/2026-12-09-045522-1.jpg",
+  "status": "queued"
  }
 ]
