@@ -4529,5 +4529,31 @@
   "caption": "This 83k Star Repo Deploys Multi-Agent Swarms for You \ud83c\udf0a\n\nBuild autonomous workflows and multi-player AI swarms with Ruflo. This open-source harness integrates Claude Code and adaptive memory into your local projects.\n\n#ai #opensource #github #coding #claude #automation #softwareengineering #agenticai",
   "thumb": "renders/output/2026-12-09-045522-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-09-050032-2.mp4",
+  "ts": "2026-12-09 05:02",
+  "kind": "tutorial",
+  "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "title": "How to learn AI engineering from scratch with this free open-source course",
+  "source_link": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "theme": "signal",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 122,
+  "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
+  "thumb": "renders/output/2026-12-09-050032-2.jpg",
+  "status": "queued"
  }
 ]

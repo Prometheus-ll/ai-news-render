@@ -1,30 +1,5 @@
 [
  {
-  "ts": "2026-11-23 00:58",
-  "pack": "Data Story",
-  "theme": "ocean",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "custom",
-   "bignumber",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "gputaskman: A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GP",
-  "link": "https://github.com/shanselman/gputaskman",
-  "motion_refs": [
-   "imryven-495965",
-   "zhu185178-255661",
-   "dale-vaz-879074"
-  ]
- },
- {
   "ts": "2026-11-23 01:03",
   "pack": "Explainer",
   "theme": "ember",
@@ -937,5 +912,28 @@
    "zigapoto-942208",
    "daniel-mac8-306214"
   ]
+ },
+ {
+  "ts": "2026-12-09 05:00",
+  "pack": "Explainer",
+  "theme": "signal",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it f",
+  "link": "https://github.com/rohitg00/ai-engineering-from-scratch"
  }
 ]

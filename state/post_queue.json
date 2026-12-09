@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 853796208
+ },
+ {
+  "video": "renders/output/2026-12-09-050032-2.mp4",
+  "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
+  "source_link": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "thumb": "renders/output/2026-12-09-050032-2.jpg",
+  "added": "2026-12-09 05:02",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 853804848
  }
 ]
