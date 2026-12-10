@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 859538518
+ },
+ {
+  "video": "renders/output/2026-12-10-090615-1.mp4",
+  "caption": "How to give your AI agents permanent memory with Agent Beacon\n\nLearn how to set up Agent Beacon to capture and reuse AI session history across different harnesses. This open-source tool works with Claude Code and Cursor to improve agent performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #coding #github #aiquantum #programming #developer #agentbeacon",
+  "source_link": "https://github.com/Asymptote-Labs/agent-beacon",
+  "headline": "agent-beacon: The cross-harness, self-improving memory layer for AI agents. Join our community: https://discor",
+  "thumb": "renders/output/2026-12-10-090615-1.jpg",
+  "added": "2026-12-10 09:08",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 859547410
  }
 ]

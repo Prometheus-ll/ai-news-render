@@ -4601,5 +4601,30 @@
   "caption": "Hindsight: The AI Agent Memory That Actually Learns\n\nHindsight is a viral MIT-licensed project that gives AI agents long-term learning capabilities. It outperforms RAG and knowledge graphs on major benchmarks.\n\n#ai #opensource #github #agenticai #python #machinelearning #coding #softwareengineering",
   "thumb": "renders/output/2026-12-10-090207-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-10-090615-1.mp4",
+  "ts": "2026-12-10 09:08",
+  "kind": "tutorial",
+  "headline": "agent-beacon: The cross-harness, self-improving memory layer for AI agents. Join our community: https://discor",
+  "title": "How to give your AI agents permanent memory with Agent Beacon",
+  "source_link": "https://github.com/Asymptote-Labs/agent-beacon",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 144,
+  "caption": "How to give your AI agents permanent memory with Agent Beacon\n\nLearn how to set up Agent Beacon to capture and reuse AI session history across different harnesses. This open-source tool works with Claude Code and Cursor to improve agent performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #coding #github #aiquantum #programming #developer #agentbeacon",
+  "thumb": "renders/output/2026-12-10-090615-1.jpg",
+  "status": "queued"
  }
 ]
