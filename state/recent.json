@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-23 01:03",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "yogurt: Private AI meeting notes that stay on your computer. No meeting bot. Fre",
-  "link": "https://github.com/FrigadeHQ/yogurt"
- },
- {
   "ts": "2026-11-24 04:49",
   "pack": "Product Keynote",
   "theme": "indigo",
@@ -935,5 +913,29 @@
   "kind": "tutorial",
   "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it f",
   "link": "https://github.com/rohitg00/ai-engineering-from-scratch"
+ },
+ {
+  "ts": "2026-12-10 08:59",
+  "pack": "Systems Map",
+  "theme": "forest",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "cycle",
+   "stack",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "hindsight: Hindsight: Agent Memory That Learns",
+  "link": "https://github.com/hindsightai/hindsight",
+  "motion_refs": [
+   "leanzubrezki-766171",
+   "aiaircle34052-950750",
+   "zigapoto-942208"
+  ]
  }
 ]

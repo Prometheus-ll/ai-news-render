@@ -4579,5 +4579,27 @@
   "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
   "thumb": "renders/output/2026-12-09-050032-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-10-090207-0.mp4",
+  "ts": "2026-12-10 09:05",
+  "kind": "repo",
+  "headline": "hindsight: Hindsight: Agent Memory That Learns",
+  "title": "Hindsight: The AI Agent Memory That Actually Learns",
+  "source_link": "https://github.com/hindsightai/hindsight",
+  "theme": "forest",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "cycle",
+   "stack",
+   "custom",
+   "cta"
+  ],
+  "words": 116,
+  "caption": "Hindsight: The AI Agent Memory That Actually Learns\n\nHindsight is a viral MIT-licensed project that gives AI agents long-term learning capabilities. It outperforms RAG and knowledge graphs on major benchmarks.\n\n#ai #opensource #github #agenticai #python #machinelearning #coding #softwareengineering",
+  "thumb": "renders/output/2026-12-10-090207-0.jpg",
+  "status": "queued"
  }
 ]
