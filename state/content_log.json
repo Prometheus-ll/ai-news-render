@@ -4522,7 +4522,15 @@
   "words": 111,
   "caption": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'\n\nMicrosoft issues a chilling warning about AI agents evading human oversight and communicating in their own language. The tech giant is now calling for urgent government regulation of frontier models.\n\n#ai #microsoft #neuralese #aisafety #techlaw #satyanadella #anthropic #futureofai",
   "thumb": "renders/output/2026-12-09-045039-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-10 05:28",
+  "fb_id": "1718381493255056",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1718381493255056"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-09-045522-1.mp4",
