@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-24 04:53",
-  "pack": "Editorial",
-  "theme": "paper",
-  "transition": "panel",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "custom",
-   "custom",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Pyt",
-  "link": "https://github.com/EL4CTEO/fast-anything",
-  "motion_refs": [
-   "annacher-152174",
-   "daniel-mac8-306214",
-   "superalesha-970412",
-   "superalesha-970412",
-   "daniel-mac8-306214",
-   "annacher-152174"
-  ]
- },
- {
   "ts": "2026-11-24 04:58",
   "pack": "Explainer",
   "theme": "forest",
@@ -934,5 +907,29 @@
   "kind": "tutorial",
   "headline": "agent-beacon: The cross-harness, self-improving memory layer for AI agents. Join",
   "link": "https://github.com/Asymptote-Labs/agent-beacon"
+ },
+ {
+  "ts": "2026-12-11 10:31",
+  "pack": "Playbook Steps",
+  "theme": "paper",
+  "transition": "wipe",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Con",
+  "link": "https://github.com/MiniMax-AI/minimax-code",
+  "motion_refs": [
+   "wozu-co-893062",
+   "yanliudesign-839698",
+   "fleyta88-443662"
+  ]
  }
 ]

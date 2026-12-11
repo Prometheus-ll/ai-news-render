@@ -4642,5 +4642,27 @@
   "caption": "How to give your AI agents permanent memory with Agent Beacon\n\nLearn how to set up Agent Beacon to capture and reuse AI session history across different harnesses. This open-source tool works with Claude Code and Cursor to improve agent performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #coding #github #aiquantum #programming #developer #agentbeacon",
   "thumb": "renders/output/2026-12-10-090615-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-11-103427-1.mp4",
+  "ts": "2026-12-11 10:36",
+  "kind": "repo",
+  "headline": "minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "title": "MiniMax Code: The MIT-Licensed Agentic Coding Harness",
+  "source_link": "https://github.com/MiniMax-AI/minimax-code",
+  "theme": "paper",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "words": 117,
+  "caption": "MiniMax Code: The MIT-Licensed Agentic Coding Harness\n\nMiniMax Code is a viral open-source project for building autonomous coding agents that minimize cost and memory usage. It features a local runtime, TUI, and multi-model support.\n\n#ai #opensource #github #minimax #coding #programming #software #dev #codingagent #typescript",
+  "thumb": "renders/output/2026-12-11-103427-1.jpg",
+  "status": "queued"
  }
 ]

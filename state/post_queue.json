@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 859547410
+ },
+ {
+  "video": "renders/output/2026-12-11-103427-1.mp4",
+  "caption": "MiniMax Code: The MIT-Licensed Agentic Coding Harness\n\nMiniMax Code is a viral open-source project for building autonomous coding agents that minimize cost and memory usage. It features a local runtime, TUI, and multi-model support.\n\n#ai #opensource #github #minimax #coding #programming #software #dev #codingagent #typescript",
+  "source_link": "https://github.com/MiniMax-AI/minimax-code",
+  "headline": "minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "thumb": "renders/output/2026-12-11-103427-1.jpg",
+  "added": "2026-12-11 10:36",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 864901896
  }
 ]
