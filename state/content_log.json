@@ -4586,7 +4586,15 @@
   "words": 122,
   "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
   "thumb": "renders/output/2026-12-09-050032-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-11 07:27",
+  "fb_id": "1732663658473778",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1732663658473778"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-10-090207-0.mp4",
