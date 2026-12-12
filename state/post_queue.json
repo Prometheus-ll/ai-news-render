@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 869655814
+ },
+ {
+  "video": "renders/output/2026-12-12-104024-1.mp4",
+  "caption": "Cloudflare's 85k-Star AI Security Auditor: security-audit-skill\n\nTransform your AI coding agent into a professional security auditor with this open-source skill from Cloudflare. It handles multi-phase audits and sandboxed reproduction automatically.\n\n#ai #cybersecurity #github #opensource #coding #cloudflare #devsecops #software",
+  "source_link": "https://github.com/cloudflare/security-audit-skill",
+  "headline": "security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machin",
+  "thumb": "renders/output/2026-12-12-104024-1.jpg",
+  "added": "2026-12-12 10:44",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 869677395
  }
 ]

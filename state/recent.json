@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-25 03:33",
-  "pack": "Conversation",
-  "theme": "ocean",
-  "transition": "fade",
-  "angle": "who wins",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "versus",
-   "quote",
-   "chat",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Amazon Acquires AI Startup Decart for $7.5B to Challenge Nvidia Dominance",
-  "link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-25 03:40",
   "pack": "Explainer",
   "theme": "signal",
@@ -932,6 +912,30 @@
    "wani-shola-459278",
    "nolkeeg-635633",
    "deedydas-407965"
+  ]
+ },
+ {
+  "ts": "2026-12-12 10:38",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "phases",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "security-audit-skill: A coding-agent skill for multi-phase security audits with ",
+  "link": "https://github.com/cloudflare/security-audit-skill",
+  "motion_refs": [
+   "x4b47x-034026",
+   "n01ennn-597182",
+   "groundcontrol-230877"
   ]
  }
 ]

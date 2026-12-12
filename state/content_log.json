@@ -4702,5 +4702,27 @@
   "caption": "Google Chrome Transforms into an Active AI Agent with Gemini Skills\n\nGoogle has updated Gemini in Chrome to automatically apply saved AI skills to your web tasks. This shift turns the browser into an active assistant that can automate workflows and understand context in real-time. Follow for daily AI news.\n\n#ai #google #chrome #gemini #automation #productivity #tech #future",
   "thumb": "renders/output/2026-12-12-103452-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-12-104024-1.mp4",
+  "ts": "2026-12-12 10:44",
+  "kind": "repo",
+  "headline": "security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machin",
+  "title": "Cloudflare's 85k-Star AI Security Auditor: security-audit-skill",
+  "source_link": "https://github.com/cloudflare/security-audit-skill",
+  "theme": "forest",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "phases",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "words": 110,
+  "caption": "Cloudflare's 85k-Star AI Security Auditor: security-audit-skill\n\nTransform your AI coding agent into a professional security auditor with this open-source skill from Cloudflare. It handles multi-phase audits and sandboxed reproduction automatically.\n\n#ai #cybersecurity #github #opensource #coding #cloudflare #devsecops #software",
+  "thumb": "renders/output/2026-12-12-104024-1.jpg",
+  "status": "queued"
  }
 ]
