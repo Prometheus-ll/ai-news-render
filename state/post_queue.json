@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-17-030755-1.mp4",
-  "caption": "Deep Research AI Agent for Social Trends\n\nThis viral open-source project researches any topic across Reddit, X, and YouTube to give you the real truth. It's MIT-licensed and works directly in your AI agent. Follow for daily AI news.\n\n#ai #opensource #github #deepresearch #automation #python #coding #aitools",
-  "source_link": "https://github.com/mvanhorn/last30days-skill",
-  "headline": "last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the ",
-  "thumb": "renders/output/2026-11-17-030755-1.jpg",
-  "added": "2026-11-17 03:10",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1159870386599929",
-    "at": "2026-11-17 11:40"
-   }
-  },
-  "posted_at": "2026-11-17 11:40",
-  "fb_id": "1159870386599929"
- },
- {
   "video": "renders/output/2026-11-17-031113-2.mp4",
   "caption": "How to give your AI agent local video editing skills\n\nLearn how to install and use ffmpeg-skill to let Claude Code or Cursor edit video files locally. No cloud or API keys required for this powerful open-source tool. Follow for daily AI tutorials!\n\n#tutorial #opensource #howto #ffmpeg #aiagents #python #claudecode #coding",
   "source_link": "https://github.com/kajisho5/ffmpeg-skill",
@@ -1206,9 +1186,18 @@
   "headline": "agent-beacon: The cross-harness, self-improving memory layer for AI agents. Join our community: https://discor",
   "thumb": "renders/output/2026-12-10-090615-1.jpg",
   "added": "2026-12-10 09:08",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 859547410
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1148599557958134",
+    "at": "2026-12-12 10:18"
+   }
+  },
+  "posted_at": "2026-12-12 10:18",
+  "fb_id": "1148599557958134"
  },
  {
   "video": "renders/output/2026-12-11-103427-1.mp4",

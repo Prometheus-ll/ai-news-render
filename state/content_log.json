@@ -4649,7 +4649,15 @@
   "words": 144,
   "caption": "How to give your AI agents permanent memory with Agent Beacon\n\nLearn how to set up Agent Beacon to capture and reuse AI session history across different harnesses. This open-source tool works with Claude Code and Cursor to improve agent performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #coding #github #aiquantum #programming #developer #agentbeacon",
   "thumb": "renders/output/2026-12-10-090615-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-12 10:18",
+  "fb_id": "1148599557958134",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1148599557958134"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-11-103427-1.mp4",
