@@ -4724,5 +4724,30 @@
   "caption": "Cloudflare's 85k-Star AI Security Auditor: security-audit-skill\n\nTransform your AI coding agent into a professional security auditor with this open-source skill from Cloudflare. It handles multi-phase audits and sandboxed reproduction automatically.\n\n#ai #cybersecurity #github #opensource #coding #cloudflare #devsecops #software",
   "thumb": "renders/output/2026-12-12-104024-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-12-104510-2.mp4",
+  "ts": "2026-12-12 10:48",
+  "kind": "tutorial",
+  "headline": "PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Op",
+  "title": "How to Run Private AI Agents Offline with PraisonAI",
+  "source_link": "https://github.com/MervinPraison/PraisonAI",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "example",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 157,
+  "caption": "How to Run Private AI Agents Offline with PraisonAI\n\nLearn how to set up PraisonAI to run secure, multi-agent workflows on your own computer. This open-source tool is perfect for regulated industries and privacy-conscious users. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #python #privateai #llm #praisonai",
+  "thumb": "renders/output/2026-12-12-104510-2.jpg",
+  "status": "queued"
  }
 ]

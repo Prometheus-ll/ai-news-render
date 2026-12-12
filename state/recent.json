@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-25 03:40",
-  "pack": "Explainer",
-  "theme": "signal",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "path",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "freebie-radar: \u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram",
-  "link": "https://github.com/ZiChuanLan/freebie-radar"
- },
- {
   "ts": "2026-11-26 02:52",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -937,5 +914,27 @@
    "n01ennn-597182",
    "groundcontrol-230877"
   ]
+ },
+ {
+  "ts": "2026-12-12 10:45",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "example",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "PraisonAI: Private AI agents for highly regulated teams, and for anyone who want",
+  "link": "https://github.com/MervinPraison/PraisonAI"
  }
 ]
