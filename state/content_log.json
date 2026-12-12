@@ -4616,7 +4616,15 @@
   "words": 116,
   "caption": "Hindsight: The AI Agent Memory That Actually Learns\n\nHindsight is a viral MIT-licensed project that gives AI agents long-term learning capabilities. It outperforms RAG and knowledge graphs on major benchmarks.\n\n#ai #opensource #github #agenticai #python #machinelearning #coding #softwareengineering",
   "thumb": "renders/output/2026-12-10-090207-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-12 07:22",
+  "fb_id": "1465182728617426",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1465182728617426"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-10-090615-1.mp4",
