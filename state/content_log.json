@@ -4679,7 +4679,15 @@
   "words": 117,
   "caption": "MiniMax Code: The MIT-Licensed Agentic Coding Harness\n\nMiniMax Code is a viral open-source project for building autonomous coding agents that minimize cost and memory usage. It features a local runtime, TUI, and multi-model support.\n\n#ai #opensource #github #minimax #coding #programming #software #dev #codingagent #typescript",
   "thumb": "renders/output/2026-12-11-103427-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-12 17:57",
+  "fb_id": "2503526416723563",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "2503526416723563"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-12-103452-0.mp4",
