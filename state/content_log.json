@@ -4680,5 +4680,27 @@
   "caption": "MiniMax Code: The MIT-Licensed Agentic Coding Harness\n\nMiniMax Code is a viral open-source project for building autonomous coding agents that minimize cost and memory usage. It features a local runtime, TUI, and multi-model support.\n\n#ai #opensource #github #minimax #coding #programming #software #dev #codingagent #typescript",
   "thumb": "renders/output/2026-12-11-103427-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-12-103452-0.mp4",
+  "ts": "2026-12-12 10:38",
+  "kind": "news",
+  "headline": "Google Chrome Integrates Automated AI Skills via Gemini",
+  "title": "Google Chrome Transforms into an Active AI Agent with Gemini Skills",
+  "source_link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "theme": "neon",
+  "angle": "what changes for you",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "alert",
+   "custom",
+   "cta"
+  ],
+  "words": 97,
+  "caption": "Google Chrome Transforms into an Active AI Agent with Gemini Skills\n\nGoogle has updated Gemini in Chrome to automatically apply saved AI skills to your web tasks. This shift turns the browser into an active assistant that can automate workflows and understand context in real-time. Follow for daily AI news.\n\n#ai #google #chrome #gemini #automation #productivity #tech #future",
+  "thumb": "renders/output/2026-12-12-103452-0.jpg",
+  "status": "queued"
  }
 ]

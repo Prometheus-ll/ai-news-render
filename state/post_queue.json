@@ -1209,5 +1209,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 864901896
+ },
+ {
+  "video": "renders/output/2026-12-12-103452-0.mp4",
+  "caption": "Google Chrome Transforms into an Active AI Agent with Gemini Skills\n\nGoogle has updated Gemini in Chrome to automatically apply saved AI skills to your web tasks. This shift turns the browser into an active assistant that can automate workflows and understand context in real-time. Follow for daily AI news.\n\n#ai #google #chrome #gemini #automation #productivity #tech #future",
+  "source_link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "headline": "Google Chrome Integrates Automated AI Skills via Gemini",
+  "thumb": "renders/output/2026-12-12-103452-0.jpg",
+  "added": "2026-12-12 10:38",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 869655814
  }
 ]

@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-24 04:58",
-  "pack": "Explainer",
-  "theme": "forest",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "abyssal-garden: A dreamy underwater world you can swim through in your browser: ",
-  "link": "https://github.com/Noniv/abyssal-garden"
- },
- {
   "ts": "2026-11-25 03:33",
   "pack": "Conversation",
   "theme": "ocean",
@@ -930,6 +908,30 @@
    "wozu-co-893062",
    "yanliudesign-839698",
    "fleyta88-443662"
+  ]
+ },
+ {
+  "ts": "2026-12-12 10:32",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "alert",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Google Chrome Integrates Automated AI Skills via Gemini",
+  "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "motion_refs": [
+   "wani-shola-459278",
+   "nolkeeg-635633",
+   "deedydas-407965"
   ]
  }
 ]
