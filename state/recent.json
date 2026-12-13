@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-11-26 03:03",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "path",
-   "step",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "inference-optimisation-skill: Agent skill for hill-climbing local LLM serving sp",
-  "link": "https://github.com/sybil-solutions/inference-optimisation-skill"
- },
- {
   "ts": "2026-11-27 02:54",
   "pack": "Alert Room",
   "theme": "ember",
@@ -938,5 +914,28 @@
    "imryven-495965",
    "yankis0x-174321"
   ]
+ },
+ {
+  "ts": "2026-12-13 08:48",
+  "pack": "Explainer",
+  "theme": "neon",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "Game-Anything: Game-Anything: Play Games. Learn Anything",
+  "link": "https://github.com/HKUDS/Game-Anything"
  }
 ]

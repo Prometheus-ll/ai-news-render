@@ -4810,5 +4810,31 @@
   "caption": "OpenBot: The Open Source Alternative to Closed AI Bots\n\nOpenBot is a self-hostable, production-ready alternative to closed AI ecosystems. It works with any model and gives you total control over your AI stack. Follow for more open-source tools.\n\n#ai #opensource #github #selfhosted #typescript #softwareengineering #coding #aitools #developers",
   "thumb": "renders/output/2026-12-13-084524-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-13-084842-2.mp4",
+  "ts": "2026-12-13 08:50",
+  "kind": "tutorial",
+  "headline": "Game-Anything: Game-Anything: Play Games. Learn Anything",
+  "title": "How to turn learning into games with Game-Anything",
+  "source_link": "https://github.com/HKUDS/Game-Anything",
+  "theme": "neon",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 147,
+  "caption": "How to turn learning into games with Game-Anything\n\nDiscover Game-Anything, an open-source tool that uses AI agents to transform any subject into an interactive learning game. Follow this quick guide to install the platform and start building educational games today. Follow for daily AI tools!\n\n#tutorial #opensource #howto #aiagents #edtech #gamedev #javascript #gameanything",
+  "thumb": "renders/output/2026-12-13-084842-2.jpg",
+  "status": "queued"
  }
 ]
