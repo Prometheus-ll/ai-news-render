@@ -4787,5 +4787,28 @@
   "caption": "OpenAI and Anthropic Insiders Push for New AI Safety Laws\n\nFormer researchers from OpenAI and Anthropic are briefing lawmakers to stop a catastrophic AI race. They are pushing for new laws like California\u2019s SB 27 to limit computing power and ensure human control. Follow for daily AI news.\n\n#ai #aisafety #openai #anthropic #tech #regulation #technology #future",
   "thumb": "renders/output/2026-12-13-084002-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-13-084524-1.mp4",
+  "ts": "2026-12-13 08:48",
+  "kind": "repo",
+  "headline": "OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plug",
+  "title": "OpenBot: The Open Source Alternative to Closed AI Bots",
+  "source_link": "https://github.com/CopilotKit/OpenBot",
+  "theme": "mint",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 117,
+  "caption": "OpenBot: The Open Source Alternative to Closed AI Bots\n\nOpenBot is a self-hostable, production-ready alternative to closed AI ecosystems. It works with any model and gives you total control over your AI stack. Follow for more open-source tools.\n\n#ai #opensource #github #selfhosted #typescript #softwareengineering #coding #aitools #developers",
+  "thumb": "renders/output/2026-12-13-084524-1.jpg",
+  "status": "queued"
  }
 ]
