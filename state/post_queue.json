@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 869689301
+ },
+ {
+  "video": "renders/output/2026-12-13-084002-0.mp4",
+  "caption": "OpenAI and Anthropic Insiders Push for New AI Safety Laws\n\nFormer researchers from OpenAI and Anthropic are briefing lawmakers to stop a catastrophic AI race. They are pushing for new laws like California\u2019s SB 27 to limit computing power and ensure human control. Follow for daily AI news.\n\n#ai #aisafety #openai #anthropic #tech #regulation #technology #future",
+  "source_link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "headline": "Former OpenAI and Anthropic Insiders Push for Strict New AI Safety Laws",
+  "thumb": "renders/output/2026-12-13-084002-0.jpg",
+  "added": "2026-12-13 08:43",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 873788730
  }
 ]

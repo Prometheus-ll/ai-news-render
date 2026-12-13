@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-11-26 02:52",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "appclutter",
-   "slam",
-   "reveal",
-   "hubmap",
-   "orbit",
-   "timeline",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Meta Integrates Muse AI Agent into Instagram DMs and Walmart Shopping",
-  "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-26 02:58",
   "pack": "Playbook Steps",
   "theme": "paper",
@@ -936,5 +915,25 @@
   "kind": "tutorial",
   "headline": "PraisonAI: Private AI agents for highly regulated teams, and for anyone who want",
   "link": "https://github.com/MervinPraison/PraisonAI"
+ },
+ {
+  "ts": "2026-12-13 08:36",
+  "pack": "Data Story",
+  "theme": "ocean",
+  "transition": "slide",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "casefile",
+   "bignumber",
+   "monitor",
+   "watch",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Former OpenAI and Anthropic Insiders Push for Strict New AI Safety Laws",
+  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "motion_refs": []
  }
 ]
