@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-18-023721-1.mp4",
-  "caption": "obra/superpowers: The Agentic Skills Framework for Coding\n\nSuperpowers is an agentic skills framework that revolutionizes how coding agents build software. It implements a subagent-driven development methodology that ensures high-quality code. Follow for daily AI news and open source tools.\n\n#ai #coding #opensource #github #softwareengineering #agents #claude #developer",
-  "source_link": "https://github.com/obra/superpowers",
-  "headline": "superpowers: An agentic skills framework & software development methodology that works.",
-  "thumb": "renders/output/2026-11-18-023721-1.jpg",
-  "added": "2026-11-18 02:39",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "4783981065151515",
-    "at": "2026-11-18 11:33"
-   }
-  },
-  "posted_at": "2026-11-18 11:33",
-  "fb_id": "4783981065151515"
- },
- {
   "video": "renders/output/2026-11-18-024015-2.mp4",
   "caption": "How to use Claude-Cage for secure isolated AI browsing\n\nLearn how to set up Claude-Cage to prevent network leaks and account bans. This guide shows you how to install the open-source VM tool for a private Claude experience.\n\n#tutorial #opensource #howto #claudeai #privacy #virtualmachine #anthropic #aimodels",
   "source_link": "https://github.com/Lee-xeo/Claude-Cage",
@@ -1206,9 +1186,18 @@
   "headline": "security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machin",
   "thumb": "renders/output/2026-12-12-104024-1.jpg",
   "added": "2026-12-12 10:44",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 869677395
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1476129838043421",
+    "at": "2026-12-13 17:22"
+   }
+  },
+  "posted_at": "2026-12-13 17:22",
+  "fb_id": "1476129838043421"
  },
  {
   "video": "renders/output/2026-12-12-104510-2.mp4",

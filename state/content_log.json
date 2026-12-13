@@ -4739,7 +4739,15 @@
   "words": 110,
   "caption": "Cloudflare's 85k-Star AI Security Auditor: security-audit-skill\n\nTransform your AI coding agent into a professional security auditor with this open-source skill from Cloudflare. It handles multi-phase audits and sandboxed reproduction automatically.\n\n#ai #cybersecurity #github #opensource #coding #cloudflare #devsecops #software",
   "thumb": "renders/output/2026-12-12-104024-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-13 17:22",
+  "fb_id": "1476129838043421",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1476129838043421"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-12-104510-2.mp4",
