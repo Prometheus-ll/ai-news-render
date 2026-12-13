@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-18-024015-2.mp4",
-  "caption": "How to use Claude-Cage for secure isolated AI browsing\n\nLearn how to set up Claude-Cage to prevent network leaks and account bans. This guide shows you how to install the open-source VM tool for a private Claude experience.\n\n#tutorial #opensource #howto #claudeai #privacy #virtualmachine #anthropic #aimodels",
-  "source_link": "https://github.com/Lee-xeo/Claude-Cage",
-  "headline": "Claude-Cage: Cage\uff1a\u4e3a Claude \u7279\u5316\u7684\u8f7b\u91cf\u5316\u865a\u62df\u673a\uff0c\u5f7b\u5e95\u675c\u7edd\u7f51\u7edc\u6cc4\u9732\u3002\u591a\u5e73\u53f0\u9002\u914d\uff0c\u652f\u6301\u591a\u8d26\u53f7\u7ba1\u7406\u3001\u8fdc\u7a0b\u90e8\u7f72\u3001\u79fb\u52a8\u7aef\u64cd\u63a7\u3002",
-  "thumb": "renders/output/2026-11-18-024015-2.jpg",
-  "added": "2026-11-18 02:42",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2593608174417253",
-    "at": "2026-11-18 16:58"
-   }
-  },
-  "posted_at": "2026-11-18 16:58",
-  "fb_id": "2593608174417253"
- },
- {
   "video": "renders/output/2026-11-19-015822-0.mp4",
   "caption": "Anthropic Hits $1.5 Trillion Valuation in Historic IPO\n\nAnthropic officially moves to go public with a record-shattering $1.5 trillion valuation. This landmark IPO for the Claude creator signals massive market confidence in foundational AI models. Follow AI Quantum for more.\n\n#ai #anthropic #claude #ipo #nasdaq #finance #tech #investing",
   "source_link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
@@ -1206,9 +1186,18 @@
   "headline": "PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Op",
   "thumb": "renders/output/2026-12-12-104510-2.jpg",
   "added": "2026-12-12 10:48",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 869689301
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1470345344680615",
+    "at": "2026-12-13 17:30"
+   }
+  },
+  "posted_at": "2026-12-13 17:30",
+  "fb_id": "1470345344680615"
  },
  {
   "video": "renders/output/2026-12-13-084002-0.mp4",
