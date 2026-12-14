@@ -1208,7 +1208,15 @@
   "added": "2026-12-13 08:43",
   "status": "pending",
   "attempts": 0,
-  "asset_id": 873788730
+  "asset_id": 873788730,
+  "platforms": {
+   "facebook": {
+    "status": "pending",
+    "attempts": 2,
+    "error": "Facebook upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
+  "error": "facebook: Facebook upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  {
   "video": "renders/output/2026-12-13-084524-1.mp4",
