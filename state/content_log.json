@@ -4905,5 +4905,30 @@
   "caption": "Ponytail: The AI Plugin for Lazy Senior Developers\n\nDiscover Ponytail, the open-source GitHub repo that makes AI agents write 53% less code. Optimize your development with browser-native features and MIT-licensed efficiency.\n\n#ai #github #opensource #coding #softwaredevelopment #claudecode #javascript #programming",
   "thumb": "renders/output/2026-12-14-090646-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-14-091007-2.mp4",
+  "ts": "2026-12-14 09:12",
+  "kind": "tutorial",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
+  "title": "How to use llmfit to find the best models for your PC",
+  "source_link": "https://github.com/AlexsJones/llmfit",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 136,
+  "caption": "How to use llmfit to find the best models for your PC\n\nStop guessing if your hardware can handle an LLM. Learn how to use llmfit to automatically detect your specs and recommend the perfect models. Follow for daily open-source AI tools!\n\n#tutorial #opensource #howto #llm #ai #localai #rust #github",
+  "thumb": "renders/output/2026-12-14-091007-2.jpg",
+  "status": "queued"
  }
 ]

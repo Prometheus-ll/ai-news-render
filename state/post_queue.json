@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 878779922
+ },
+ {
+  "video": "renders/output/2026-12-14-091007-2.mp4",
+  "caption": "How to use llmfit to find the best models for your PC\n\nStop guessing if your hardware can handle an LLM. Learn how to use llmfit to automatically detect your specs and recommend the perfect models. Follow for daily open-source AI tools!\n\n#tutorial #opensource #howto #llm #ai #localai #rust #github",
+  "source_link": "https://github.com/AlexsJones/llmfit",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
+  "thumb": "renders/output/2026-12-14-091007-2.jpg",
+  "added": "2026-12-14 09:12",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 878789577
  }
 ]

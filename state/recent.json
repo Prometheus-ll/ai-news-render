@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-28 02:42",
-  "pack": "Terminal Ops",
-  "theme": "forest",
-  "transition": "wipe",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "hook",
-   "slam",
-   "reveal",
-   "terminal",
-   "phases",
-   "checklist",
-   "rundown",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "State AGs Block Character.AI from Auctioning 21 Million Private User Chats",
-  "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-28 02:48",
   "pack": "Data Story",
   "theme": "signal",
@@ -944,5 +922,27 @@
    "x4b47x-034026",
    "koushikde-937635"
   ]
+ },
+ {
+  "ts": "2026-12-14 09:10",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your ha",
+  "link": "https://github.com/AlexsJones/llmfit"
  }
 ]
