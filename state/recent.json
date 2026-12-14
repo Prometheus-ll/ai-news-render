@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-27 03:00",
-  "pack": "Explainer",
-  "theme": "forest",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "mdldm-maitian: \u9ea6\u7530\uff1a\u81ea\u5a92\u4f53\u591a\u5e73\u53f0\u53d1\u5e03\u4e2d\u63a7\u4e0e\u6570\u636e\u76d1\u63a7\uff08B\u7ad9/\u6296\u97f3/\u5c0f\u7ea2\u4e66/\u89c6\u9891\u53f7/YouTube/X\uff09\uff0c\u98de\u4e66\u5361\u7247\u901a\u77e5 + \u6570\u636e\u5927\u5c4f",
-  "link": "https://github.com/CzzzzzzJ/mdldm-maitian"
- },
- {
   "ts": "2026-11-28 02:42",
   "pack": "Terminal Ops",
   "theme": "forest",
@@ -940,6 +918,31 @@
    "andrewmichaelsa-385936",
    "ldataengineer-823010",
    "michaelraspuzzi-740595"
+  ]
+ },
+ {
+  "ts": "2026-12-14 09:04",
+  "pack": "Conversation",
+  "theme": "ocean",
+  "transition": "fade",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "prompt",
+   "checklist",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "ponytail: Makes your AI agent think like the laziest senior dev in the room. The",
+  "link": "https://github.com/DietrichGebert/ponytail",
+  "motion_refs": [
+   "ai9app-989009",
+   "x4b47x-034026",
+   "koushikde-937635"
   ]
  }
 ]

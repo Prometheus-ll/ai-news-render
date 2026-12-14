@@ -4882,5 +4882,28 @@
   "caption": "The U.S. Plan to 'Nationalize' Frontier AI\n\nU.S. officials are weighing 'soft nationalization' strategies for frontier AI labs to prevent foreign espionage. This move could classify advanced models as national security secrets, similar to nuclear technology. Follow for daily AI news.\n\n#ai #nationalsecurity #siliconvalley #techpolitics #frontierai #cybersecurity #usgovernment #ainews",
   "thumb": "renders/output/2026-12-14-090235-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-14-090646-1.mp4",
+  "ts": "2026-12-14 09:09",
+  "kind": "repo",
+  "headline": "ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev",
+  "title": "Ponytail: The AI Plugin for Lazy Senior Developers",
+  "source_link": "https://github.com/DietrichGebert/ponytail",
+  "theme": "ocean",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "prompt",
+   "checklist",
+   "custom",
+   "cta"
+  ],
+  "words": 97,
+  "caption": "Ponytail: The AI Plugin for Lazy Senior Developers\n\nDiscover Ponytail, the open-source GitHub repo that makes AI agents write 53% less code. Optimize your development with browser-native features and MIT-licensed efficiency.\n\n#ai #github #opensource #coding #softwaredevelopment #claudecode #javascript #programming",
+  "thumb": "renders/output/2026-12-14-090646-1.jpg",
+  "status": "queued"
  }
 ]

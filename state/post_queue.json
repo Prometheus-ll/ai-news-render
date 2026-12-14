@@ -1231,5 +1231,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 878760135
+ },
+ {
+  "video": "renders/output/2026-12-14-090646-1.mp4",
+  "caption": "Ponytail: The AI Plugin for Lazy Senior Developers\n\nDiscover Ponytail, the open-source GitHub repo that makes AI agents write 53% less code. Optimize your development with browser-native features and MIT-licensed efficiency.\n\n#ai #github #opensource #coding #softwaredevelopment #claudecode #javascript #programming",
+  "source_link": "https://github.com/DietrichGebert/ponytail",
+  "headline": "ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev",
+  "thumb": "renders/output/2026-12-14-090646-1.jpg",
+  "added": "2026-12-14 09:09",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 878779922
  }
 ]
