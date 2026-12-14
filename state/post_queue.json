@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-19-015822-0.mp4",
-  "caption": "Anthropic Hits $1.5 Trillion Valuation in Historic IPO\n\nAnthropic officially moves to go public with a record-shattering $1.5 trillion valuation. This landmark IPO for the Claude creator signals massive market confidence in foundational AI models. Follow AI Quantum for more.\n\n#ai #anthropic #claude #ipo #nasdaq #finance #tech #investing",
-  "source_link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-  "headline": "Anthropic Targets $1.5 Trillion Valuation in Landmark IPO",
-  "thumb": "renders/output/2026-11-19-015822-0.jpg",
-  "added": "2026-11-19 02:00",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2750066022088787",
-    "at": "2026-11-19 11:25"
-   }
-  },
-  "posted_at": "2026-11-19 11:25",
-  "fb_id": "2750066022088787"
- },
- {
   "video": "renders/output/2026-11-19-020351-1.mp4",
   "caption": "Unlocking AI Agents with awesome-mcp-servers\n\nDiscover the massive collection of MCP servers that give your AI models real-world powers like designing in Figma or auditing Kubernetes. This MIT-licensed repository has nearly 100k stars. Follow for daily AI news.\n\n#ai #opensource #github #mcp #programming #agents #llm #developer",
   "source_link": "https://github.com/punkpeye/awesome-mcp-servers",
@@ -1206,17 +1186,18 @@
   "headline": "Former OpenAI and Anthropic Insiders Push for Strict New AI Safety Laws",
   "thumb": "renders/output/2026-12-13-084002-0.jpg",
   "added": "2026-12-13 08:43",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 873788730,
   "platforms": {
    "facebook": {
-    "status": "pending",
+    "status": "posted",
     "attempts": 2,
-    "error": "Facebook upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "1185179334093169",
+    "at": "2026-12-14 07:11"
    }
   },
-  "error": "facebook: Facebook upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "posted_at": "2026-12-14 07:11",
+  "fb_id": "1185179334093169"
  },
  {
   "video": "renders/output/2026-12-13-084524-1.mp4",

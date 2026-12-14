@@ -4802,13 +4802,13 @@
   "words": 115,
   "caption": "OpenAI and Anthropic Insiders Push for New AI Safety Laws\n\nFormer researchers from OpenAI and Anthropic are briefing lawmakers to stop a catastrophic AI race. They are pushing for new laws like California\u2019s SB 27 to limit computing power and ensure human control. Follow for daily AI news.\n\n#ai #aisafety #openai #anthropic #tech #regulation #technology #future",
   "thumb": "renders/output/2026-12-13-084002-0.jpg",
-  "status": "pending",
-  "posted_at": null,
-  "fb_id": null,
+  "status": "posted",
+  "posted_at": "2026-12-14 07:11",
+  "fb_id": "1185179334093169",
   "platforms": {
    "facebook": {
-    "status": "pending",
-    "id": null
+    "status": "posted",
+    "id": "1185179334093169"
    }
   }
  },
