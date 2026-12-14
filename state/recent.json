@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-27 02:54",
-  "pack": "Alert Room",
-  "theme": "ember",
-  "transition": "zoom",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "alert",
-   "bignumber",
-   "monitor",
-   "versus",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Nvidia Halts AI Chip Shipments to Southeast Asia Over China Concerns",
-  "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-27 03:00",
   "pack": "Explainer",
   "theme": "forest",
@@ -937,5 +917,29 @@
   "kind": "tutorial",
   "headline": "Game-Anything: Game-Anything: Play Games. Learn Anything",
   "link": "https://github.com/HKUDS/Game-Anything"
+ },
+ {
+  "ts": "2026-12-14 09:00",
+  "pack": "Editorial",
+  "theme": "paper",
+  "transition": "panel",
+  "angle": "the big question",
+  "hook": null,
+  "scenes": [
+   "hook",
+   "casefile",
+   "alert",
+   "custom",
+   "tabs",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "U.S. Explores 'Soft Nationalization' of Frontier AI Development",
+  "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "motion_refs": [
+   "andrewmichaelsa-385936",
+   "ldataengineer-823010",
+   "michaelraspuzzi-740595"
+  ]
  }
 ]

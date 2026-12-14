@@ -4860,5 +4860,27 @@
   "caption": "How to turn learning into games with Game-Anything\n\nDiscover Game-Anything, an open-source tool that uses AI agents to transform any subject into an interactive learning game. Follow this quick guide to install the platform and start building educational games today. Follow for daily AI tools!\n\n#tutorial #opensource #howto #aiagents #edtech #gamedev #javascript #gameanything",
   "thumb": "renders/output/2026-12-13-084842-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-14-090235-0.mp4",
+  "ts": "2026-12-14 09:04",
+  "kind": "news",
+  "headline": "U.S. Explores 'Soft Nationalization' of Frontier AI Development",
+  "title": "The U.S. Plan to 'Nationalize' Frontier AI",
+  "source_link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "theme": "paper",
+  "angle": "the big question",
+  "scenes": [
+   "hook",
+   "casefile",
+   "alert",
+   "custom",
+   "tabs",
+   "cta"
+  ],
+  "words": 114,
+  "caption": "The U.S. Plan to 'Nationalize' Frontier AI\n\nU.S. officials are weighing 'soft nationalization' strategies for frontier AI labs to prevent foreign espionage. This move could classify advanced models as national security secrets, similar to nuclear technology. Follow for daily AI news.\n\n#ai #nationalsecurity #siliconvalley #techpolitics #frontierai #cybersecurity #usgovernment #ainews",
+  "thumb": "renders/output/2026-12-14-090235-0.jpg",
+  "status": "queued"
  }
 ]

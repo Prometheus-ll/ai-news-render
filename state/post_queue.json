@@ -1220,5 +1220,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 873807486
+ },
+ {
+  "video": "renders/output/2026-12-14-090235-0.mp4",
+  "caption": "The U.S. Plan to 'Nationalize' Frontier AI\n\nU.S. officials are weighing 'soft nationalization' strategies for frontier AI labs to prevent foreign espionage. This move could classify advanced models as national security secrets, similar to nuclear technology. Follow for daily AI news.\n\n#ai #nationalsecurity #siliconvalley #techpolitics #frontierai #cybersecurity #usgovernment #ainews",
+  "source_link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "headline": "U.S. Explores 'Soft Nationalization' of Frontier AI Development",
+  "thumb": "renders/output/2026-12-14-090235-0.jpg",
+  "added": "2026-12-14 09:04",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 878760135
  }
 ]
