@@ -1,33 +1,5 @@
 [
  {
-  "ts": "2026-11-29 01:16",
-  "pack": "Product Keynote",
-  "theme": "mint",
-  "transition": "zoom",
-  "angle": "who wins",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "versus",
-   "profile",
-   "stack",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
-  "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-  "motion_refs": [
-   "ivysparkleai-543294",
-   "superalesha-970412",
-   "fanfulladev-063524",
-   "ivysparkleai-543294",
-   "fanfulladev-063524",
-   "superalesha-970412"
-  ]
- },
- {
   "ts": "2026-11-29 01:23",
   "pack": "Editorial",
   "theme": "paper",
@@ -947,5 +919,27 @@
   "headline": "superpowers: An agentic skills framework & software development methodology that",
   "link": "https://github.com/obra/superpowers",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-15 15:10",
+  "pack": "Explainer",
+  "theme": "forest",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "Kronos: Kronos: A Foundation Model for the Language of Financial Markets",
+  "link": "https://github.com/shiyu-coder/Kronos"
  }
 ]
