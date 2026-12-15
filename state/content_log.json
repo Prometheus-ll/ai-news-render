@@ -4946,5 +4946,27 @@
   "caption": "How to use llmfit to find the best models for your PC\n\nStop guessing if your hardware can handle an LLM. Learn how to use llmfit to automatically detect your specs and recommend the perfect models. Follow for daily open-source AI tools!\n\n#tutorial #opensource #howto #llm #ai #localai #rust #github",
   "thumb": "renders/output/2026-12-14-091007-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-15-150201-0.mp4",
+  "ts": "2026-12-15 15:05",
+  "kind": "news",
+  "headline": "OpenAI Launches 'Skydive' for High-Speed Voice Control of Computers",
+  "title": "OpenAI Launches Skydive: High-Speed Voice Control For Your PC",
+  "source_link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "theme": "indigo",
+  "angle": "before vs after",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 107,
+  "caption": "OpenAI Launches Skydive: High-Speed Voice Control For Your PC\n\nOpenAI just released Skydive, an agentic voice tool that can control your entire desktop environment. It operates 17x faster than previous models but requires significant compute. Follow for daily AI news.\n\n#ai #openai #skydive #chatgpt #tech #automation #productivity #voiceai #future",
+  "thumb": "renders/output/2026-12-15-150201-0.jpg",
+  "status": "queued"
  }
 ]

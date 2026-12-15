@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-28 02:48",
-  "pack": "Data Story",
-  "theme": "signal",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "terminal",
-   "bignumber",
-   "monitor",
-   "rundown",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "obsidian-skills: Teach your agent to use Obsidian and open formats including Mar",
-  "link": "https://github.com/obsidianmd/obsidian-skills",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-28 02:55",
   "pack": "Explainer",
   "theme": "neon",
@@ -944,5 +922,32 @@
   "kind": "tutorial",
   "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your ha",
   "link": "https://github.com/AlexsJones/llmfit"
+ },
+ {
+  "ts": "2026-12-15 15:00",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "before vs after",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI Launches 'Skydive' for High-Speed Voice Control of Computers",
+  "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "motion_refs": [
+   "nummanali-340931",
+   "imryven-495965",
+   "abderrahmen-g-899031",
+   "imryven-495965",
+   "nummanali-340931",
+   "abderrahmen-g-899031"
+  ]
  }
 ]
