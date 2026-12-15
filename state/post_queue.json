@@ -1242,5 +1242,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 885670752
+ },
+ {
+  "video": "renders/output/2026-12-15-150805-1.mp4",
+  "caption": "Superpowers: The MIT-Licensed Software Methodology for AI Agents\n\nDiscover obra/superpowers, a trending open-source framework that brings professional software development methodology to AI coding agents. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #agenticai #developers #claude",
+  "source_link": "https://github.com/obra/superpowers",
+  "headline": "superpowers: An agentic skills framework & software development methodology that works.",
+  "thumb": "renders/output/2026-12-15-150805-1.jpg",
+  "added": "2026-12-15 15:09",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 885689972
  }
 ]

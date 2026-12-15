@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-28 02:55",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-",
-  "link": "https://github.com/alesha-pro/llm.asm"
- },
- {
   "ts": "2026-11-29 01:16",
   "pack": "Product Keynote",
   "theme": "mint",
@@ -949,5 +927,25 @@
    "nummanali-340931",
    "abderrahmen-g-899031"
   ]
+ },
+ {
+  "ts": "2026-12-15 15:05",
+  "pack": "Playbook Steps",
+  "theme": "paper",
+  "transition": "wipe",
+  "angle": "3 steps",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "phases",
+   "cycle",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "superpowers: An agentic skills framework & software development methodology that",
+  "link": "https://github.com/obra/superpowers",
+  "motion_refs": []
  }
 ]

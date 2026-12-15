@@ -4968,5 +4968,27 @@
   "caption": "OpenAI Launches Skydive: High-Speed Voice Control For Your PC\n\nOpenAI just released Skydive, an agentic voice tool that can control your entire desktop environment. It operates 17x faster than previous models but requires significant compute. Follow for daily AI news.\n\n#ai #openai #skydive #chatgpt #tech #automation #productivity #voiceai #future",
   "thumb": "renders/output/2026-12-15-150201-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-15-150805-1.mp4",
+  "ts": "2026-12-15 15:09",
+  "kind": "repo",
+  "headline": "superpowers: An agentic skills framework & software development methodology that works.",
+  "title": "Superpowers: The MIT-Licensed Software Methodology for AI Agents",
+  "source_link": "https://github.com/obra/superpowers",
+  "theme": "paper",
+  "angle": "3 steps",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "phases",
+   "cycle",
+   "appwalk",
+   "cta"
+  ],
+  "words": 101,
+  "caption": "Superpowers: The MIT-Licensed Software Methodology for AI Agents\n\nDiscover obra/superpowers, a trending open-source framework that brings professional software development methodology to AI coding agents. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #agenticai #developers #claude",
+  "thumb": "renders/output/2026-12-15-150805-1.jpg",
+  "status": "queued"
  }
 ]
