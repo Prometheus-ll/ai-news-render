@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-19-020351-1.mp4",
-  "caption": "Unlocking AI Agents with awesome-mcp-servers\n\nDiscover the massive collection of MCP servers that give your AI models real-world powers like designing in Figma or auditing Kubernetes. This MIT-licensed repository has nearly 100k stars. Follow for daily AI news.\n\n#ai #opensource #github #mcp #programming #agents #llm #developer",
-  "source_link": "https://github.com/punkpeye/awesome-mcp-servers",
-  "headline": "awesome-mcp-servers: A collection of MCP servers.",
-  "thumb": "renders/output/2026-11-19-020351-1.jpg",
-  "added": "2026-11-19 02:06",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2530642310756835",
-    "at": "2026-11-19 11:32"
-   }
-  },
-  "posted_at": "2026-11-19 11:32",
-  "fb_id": "2530642310756835"
- },
- {
   "video": "renders/output/2026-11-19-021202-2.mp4",
   "caption": "How to run AI Agents in the background with Agent Autoloop\n\nLearn how to automate your CLI agents like Claude Code and Codex using Agent Autoloop. Stay productive while your AI works silently in the background. Follow for more AI tools!\n\n#tutorial #opensource #howto #aiagents #automation #claudecode #github #coding #tech",
   "source_link": "https://github.com/KKKKhazix/agent-autoloop",
@@ -1206,9 +1186,18 @@
   "headline": "OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plug",
   "thumb": "renders/output/2026-12-13-084524-1.jpg",
   "added": "2026-12-13 08:48",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 873801108
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1481760056820248",
+    "at": "2026-12-15 04:03"
+   }
+  },
+  "posted_at": "2026-12-15 04:03",
+  "fb_id": "1481760056820248"
  },
  {
   "video": "renders/output/2026-12-13-084842-2.mp4",

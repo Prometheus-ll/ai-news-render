@@ -4833,7 +4833,15 @@
   "words": 117,
   "caption": "OpenBot: The Open Source Alternative to Closed AI Bots\n\nOpenBot is a self-hostable, production-ready alternative to closed AI ecosystems. It works with any model and gives you total control over your AI stack. Follow for more open-source tools.\n\n#ai #opensource #github #selfhosted #typescript #softwareengineering #coding #aitools #developers",
   "thumb": "renders/output/2026-12-13-084524-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-15 04:03",
+  "fb_id": "1481760056820248",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1481760056820248"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-13-084842-2.mp4",
