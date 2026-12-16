@@ -1264,5 +1264,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 889642678
+ },
+ {
+  "video": "renders/output/2026-12-16-091953-1.mp4",
+  "caption": "Orca: The Open Source Agent IDE for Claude and Grok\n\nOrca lets you run a fleet of AI agents using your own subscriptions like Claude Code and Grok. Orchestrate parallel worktrees across desktop, mobile, and remote servers for free.\n\n#ai #opensource #github #developer #claude #automation #coding #aiagents",
+  "source_link": "https://github.com/stablyai/orca",
+  "headline": "orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Avail",
+  "thumb": "renders/output/2026-12-16-091953-1.jpg",
+  "added": "2026-12-16 09:22",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 889657105
  }
 ]

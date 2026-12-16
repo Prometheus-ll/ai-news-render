@@ -5045,5 +5045,27 @@
   "caption": "Nvidia Challenges OpenAI with New Open Decision Model\n\nNvidia has launched its first open-weight reasoning model to compete with closed systems. The 8B model is designed to power high-speed AI agents. Follow for daily AI news.\n\n#ai #nvidia #opensource #aiagents #machinelearning #tech #computing #software",
   "thumb": "renders/output/2026-12-16-091544-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-16-091953-1.mp4",
+  "ts": "2026-12-16 09:22",
+  "kind": "repo",
+  "headline": "orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Avail",
+  "title": "Orca: The Open Source Agent IDE for Claude and Grok",
+  "source_link": "https://github.com/stablyai/orca",
+  "theme": "neon",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "checklist",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 121,
+  "caption": "Orca: The Open Source Agent IDE for Claude and Grok\n\nOrca lets you run a fleet of AI agents using your own subscriptions like Claude Code and Grok. Orchestrate parallel worktrees across desktop, mobile, and remote servers for free.\n\n#ai #opensource #github #developer #claude #automation #coding #aiagents",
+  "thumb": "renders/output/2026-12-16-091953-1.jpg",
+  "status": "queued"
  }
 ]

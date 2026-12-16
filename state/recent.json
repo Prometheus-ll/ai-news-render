@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-11-29 01:27",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskto",
-  "link": "https://github.com/INK-Q/agy-fast"
- },
- {
   "ts": "2026-11-30 01:56",
   "pack": "Conversation",
   "theme": "ocean",
@@ -942,6 +920,33 @@
    "annacher-152174",
    "fanfulladev-063524",
    "deedydas-407965"
+  ]
+ },
+ {
+  "ts": "2026-12-16 09:18",
+  "pack": "Terminal Ops",
+  "theme": "neon",
+  "transition": "wipe",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "checklist",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude ",
+  "link": "https://github.com/stablyai/orca",
+  "motion_refs": [
+   "daniel-mac8-306214",
+   "ishuagra02-922825",
+   "punit-io-584518",
+   "punit-io-584518",
+   "ishuagra02-922825",
+   "daniel-mac8-306214"
   ]
  }
 ]
