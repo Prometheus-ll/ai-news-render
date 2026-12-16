@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-20-015135-0.mp4",
-  "caption": "Nvidia CEO Jensen Huang Resigns Amid National Security Scandal\n\nNvidia CEO Jensen Huang has resigned following a massive scandal involving national security and multiple extramarital affairs. Federal investigators are now focused on a multibillion-dollar link to an alleged Chinese spy. Follow for daily AI industry updates.\n\n#ai #nvidia #jensenhuang #tech #chips #security #business #breaking",
-  "source_link": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "headline": "Nvidia CEO Jensen Huang Resigns Amid National Security Scandal",
-  "thumb": "renders/output/2026-11-20-015135-0.jpg",
-  "added": "2026-11-20 01:55",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1736320424510843",
-    "at": "2026-11-20 11:16"
-   }
-  },
-  "posted_at": "2026-11-20 11:16",
-  "fb_id": "1736320424510843"
- },
- {
   "video": "renders/output/2026-11-20-015734-1.mp4",
   "caption": "This GitHub repo lets AI agents draw perfect diagrams\n\nStop using messy charts for your AI projects. This MIT-licensed repo adds professional editorial diagramming skills to Claude, Copilot, and Cursor. Follow for daily AI news.\n\n#ai #opensource #github #developer #coding #claude #diagrams #programming",
   "source_link": "https://github.com/cathrynlavery/diagram-design",
@@ -1206,9 +1186,18 @@
   "headline": "U.S. Explores 'Soft Nationalization' of Frontier AI Development",
   "thumb": "renders/output/2026-12-14-090235-0.jpg",
   "added": "2026-12-14 09:04",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 878760135
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1670355221244643",
+    "at": "2026-12-16 03:29"
+   }
+  },
+  "posted_at": "2026-12-16 03:29",
+  "fb_id": "1670355221244643"
  },
  {
   "video": "renders/output/2026-12-14-090646-1.mp4",
