@@ -5023,5 +5023,27 @@
   "caption": "How to install and run Kronos: The AI for Financial Markets\n\nLearn how to use Kronos, a foundation model trained on global financial markets for K-line forecasting. This tutorial covers installation and the core components of this open source tool. Follow AI Quantum for more daily AI insights.\n\n#tutorial #opensource #howto #tradingai #finance #python #quant #kronos #aiquantum",
   "thumb": "renders/output/2026-12-15-151013-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-16-091544-0.mp4",
+  "ts": "2026-12-16 09:18",
+  "kind": "news",
+  "headline": "Nvidia Releases First Open-Weight Decision Model",
+  "title": "Nvidia Challenges OpenAI with New Open Decision Model",
+  "source_link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "theme": "neon",
+  "angle": "who wins",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 98,
+  "caption": "Nvidia Challenges OpenAI with New Open Decision Model\n\nNvidia has launched its first open-weight reasoning model to compete with closed systems. The 8B model is designed to power high-speed AI agents. Follow for daily AI news.\n\n#ai #nvidia #opensource #aiagents #machinelearning #tech #computing #software",
+  "thumb": "renders/output/2026-12-16-091544-0.jpg",
+  "status": "queued"
  }
 ]

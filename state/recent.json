@@ -1,30 +1,5 @@
 [
  {
-  "ts": "2026-11-29 01:23",
-  "pack": "Editorial",
-  "theme": "paper",
-  "transition": "panel",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "stack",
-   "custom",
-   "terminal",
-   "rundown",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "lastbook: Offline knowledge AI, maps and videos for survival and rebuilding",
-  "link": "https://github.com/Immortal-Protocols/lastbook",
-  "motion_refs": [
-   "gouthamjay8-910269",
-   "hsanat-012699",
-   "egawa-ai-design-092323"
-  ]
- },
- {
   "ts": "2026-11-29 01:27",
   "pack": "Explainer",
   "theme": "ember",
@@ -941,5 +916,32 @@
   "kind": "tutorial",
   "headline": "Kronos: Kronos: A Foundation Model for the Language of Financial Markets",
   "link": "https://github.com/shiyu-coder/Kronos"
+ },
+ {
+  "ts": "2026-12-16 09:13",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "who wins",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Nvidia Releases First Open-Weight Decision Model",
+  "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "motion_refs": [
+   "annacher-152174",
+   "fanfulladev-063524",
+   "deedydas-407965",
+   "annacher-152174",
+   "fanfulladev-063524",
+   "deedydas-407965"
+  ]
  }
 ]
