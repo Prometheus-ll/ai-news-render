@@ -4928,7 +4928,15 @@
   "words": 97,
   "caption": "Ponytail: The AI Plugin for Lazy Senior Developers\n\nDiscover Ponytail, the open-source GitHub repo that makes AI agents write 53% less code. Optimize your development with browser-native features and MIT-licensed efficiency.\n\n#ai #github #opensource #coding #softwaredevelopment #claudecode #javascript #programming",
   "thumb": "renders/output/2026-12-14-090646-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-16 14:10",
+  "fb_id": "1140554262115877",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1140554262115877"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-14-091007-2.mp4",

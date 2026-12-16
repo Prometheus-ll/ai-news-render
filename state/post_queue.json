@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-20-015734-1.mp4",
-  "caption": "This GitHub repo lets AI agents draw perfect diagrams\n\nStop using messy charts for your AI projects. This MIT-licensed repo adds professional editorial diagramming skills to Claude, Copilot, and Cursor. Follow for daily AI news.\n\n#ai #opensource #github #developer #coding #claude #diagrams #programming",
-  "source_link": "https://github.com/cathrynlavery/diagram-design",
-  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder,",
-  "thumb": "renders/output/2026-11-20-015734-1.jpg",
-  "added": "2026-11-20 01:59",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2529576950884284",
-    "at": "2026-11-20 11:28"
-   }
-  },
-  "posted_at": "2026-11-20 11:28",
-  "fb_id": "2529576950884284"
- },
- {
   "video": "renders/output/2026-11-20-020000-2.mp4",
   "caption": "How to turn long videos into viral shorts with AutoClip AI\n\nLearn how to use AutoClip to turn long podcasts and interviews into viral shorts automatically. This open-source tool handles editing, subtitles, and even covers with one command. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #autoclip #aivideo #contentcreator #videoediting #aiagent",
   "source_link": "https://github.com/zhouxiaoka/autoclip",
@@ -1206,9 +1186,18 @@
   "headline": "ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev",
   "thumb": "renders/output/2026-12-14-090646-1.jpg",
   "added": "2026-12-14 09:09",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 878779922
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1140554262115877",
+    "at": "2026-12-16 14:10"
+   }
+  },
+  "posted_at": "2026-12-16 14:10",
+  "fb_id": "1140554262115877"
  },
  {
   "video": "renders/output/2026-12-14-091007-2.mp4",
