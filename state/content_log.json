@@ -5067,5 +5067,30 @@
   "caption": "Orca: The Open Source Agent IDE for Claude and Grok\n\nOrca lets you run a fleet of AI agents using your own subscriptions like Claude Code and Grok. Orchestrate parallel worktrees across desktop, mobile, and remote servers for free.\n\n#ai #opensource #github #developer #claude #automation #coding #aiagents",
   "thumb": "renders/output/2026-12-16-091953-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-16-092217-2.mp4",
+  "ts": "2026-12-16 09:24",
+  "kind": "tutorial",
+  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+  "title": "How to install Freefall: The open-source OpenAI Skydive alternative",
+  "source_link": "https://github.com/walidboulanouar/freefall",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 160,
+  "caption": "How to install Freefall: The open-source OpenAI Skydive alternative\n\nLearn how to setup Freefall, a powerful voice and screen agent for macOS that works with any AI model. Automate your Mac using just your voice with this MIT-licensed tool. Follow for more open-source AI tutorials!\n\n#tutorial #opensource #howto #macos #aiagent #python #automation #freefall",
+  "thumb": "renders/output/2026-12-16-092217-2.jpg",
+  "status": "queued"
  }
 ]

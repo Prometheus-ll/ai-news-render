@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-11-30 01:56",
-  "pack": "Conversation",
-  "theme": "ocean",
-  "transition": "fade",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "alert",
-   "quote",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
-  "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-  "motion_refs": [
-   "songkeys-384673",
-   "annacher-152174",
-   "utsavchopra30-560359",
-   "songkeys-384673",
-   "annacher-152174",
-   "utsavchopra30-560359"
-  ]
- },
- {
   "ts": "2026-11-30 02:02",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -948,5 +921,27 @@
    "ishuagra02-922825",
    "daniel-mac8-306214"
   ]
+ },
+ {
+  "ts": "2026-12-16 09:22",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi",
+  "link": "https://github.com/walidboulanouar/freefall"
  }
 ]
