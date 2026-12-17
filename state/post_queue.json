@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 889665669
+ },
+ {
+  "video": "renders/output/2026-12-17-012903-0.mp4",
+  "caption": "Google Launches Titanium: Specialized Frontier AI for Cybersecurity\n\nGoogle debuts Titanium, a specialized model built to find zero-day vulnerabilities and defend critical infrastructure. It reportedly outperforms rivals like GPT Astra in high-stakes security benchmarks.\n\n#google #titanium #cybersecurity #ai #infosec #tech  #cyberdefense #gemini",
+  "source_link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
+  "thumb": "renders/output/2026-12-17-012903-0.jpg",
+  "added": "2026-12-17 01:32",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 893390157
  }
 ]

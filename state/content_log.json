@@ -5100,5 +5100,27 @@
   "caption": "How to install Freefall: The open-source OpenAI Skydive alternative\n\nLearn how to setup Freefall, a powerful voice and screen agent for macOS that works with any AI model. Automate your Mac using just your voice with this MIT-licensed tool. Follow for more open-source AI tutorials!\n\n#tutorial #opensource #howto #macos #aiagent #python #automation #freefall",
   "thumb": "renders/output/2026-12-16-092217-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-17-012903-0.mp4",
+  "ts": "2026-12-17 01:32",
+  "kind": "news",
+  "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
+  "title": "Google Launches Titanium: Specialized Frontier AI for Cybersecurity",
+  "source_link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "theme": "signal",
+  "angle": "proof",
+  "scenes": [
+   "slam",
+   "reveal",
+   "bignumber",
+   "board",
+   "monitor",
+   "cta"
+  ],
+  "words": 105,
+  "caption": "Google Launches Titanium: Specialized Frontier AI for Cybersecurity\n\nGoogle debuts Titanium, a specialized model built to find zero-day vulnerabilities and defend critical infrastructure. It reportedly outperforms rivals like GPT Astra in high-stakes security benchmarks.\n\n#google #titanium #cybersecurity #ai #infosec #tech  #cyberdefense #gemini",
+  "thumb": "renders/output/2026-12-17-012903-0.jpg",
+  "status": "queued"
  }
 ]

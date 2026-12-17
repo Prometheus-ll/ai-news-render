@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-30 02:02",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "3 steps",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "stack",
-   "hubmap",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 mar",
-  "link": "https://github.com/tradermonty/claude-trading-skills",
-  "motion_refs": []
- },
- {
   "ts": "2026-11-30 02:07",
   "pack": "Explainer",
   "theme": "paper",
@@ -943,5 +923,25 @@
   "kind": "tutorial",
   "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi",
   "link": "https://github.com/walidboulanouar/freefall"
+ },
+ {
+  "ts": "2026-12-17 01:26",
+  "pack": "Data Story",
+  "theme": "signal",
+  "transition": "slide",
+  "angle": "proof",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "bignumber",
+   "board",
+   "monitor",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
+  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "motion_refs": []
  }
 ]
