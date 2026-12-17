@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-01 09:37",
-  "pack": "Explainer",
-  "theme": "indigo",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prom",
-  "link": "https://github.com/DeadInternetStudios/100x-engineer-skill"
- },
- {
   "ts": "2026-12-03 20:37",
   "pack": "Terminal Ops",
   "theme": "neon",
@@ -934,5 +912,26 @@
    "deedydas-407965",
    "n01ennn-597182"
   ]
+ },
+ {
+  "ts": "2026-12-17 23:42",
+  "pack": "Explainer",
+  "theme": "signal",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "skills: Making things with agents.",
+  "link": "https://github.com/ibelick/skills"
  }
 ]

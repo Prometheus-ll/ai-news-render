@@ -5216,5 +5216,29 @@
   "caption": "This Free Open-Source IDE is a Game-Changer for C# Developers\n\nStop paying for pro development tools. Passenger is a new MIT-licensed IDE for .NET that brings step-back debugging and hot reload to every OS. Follow for daily AI and dev news.\n\n#ai #opensource #github #dotnet #coding #programming #csharp #softwaredevelopment",
   "thumb": "renders/output/2026-12-17-234040-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-17-234228-2.mp4",
+  "ts": "2026-12-17 23:43",
+  "kind": "tutorial",
+  "headline": "skills: Making things with agents.",
+  "title": "How to install ibelick skills for AI agents",
+  "source_link": "https://github.com/ibelick/skills",
+  "theme": "signal",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 116,
+  "caption": "How to install ibelick skills for AI agents\n\nLearn how to set up ibelick skills to give your AI agents specialized design and coding powers. Follow for more open source AI tutorials.\n\n#tutorial #opensource #howto #aiagents #webdesign #coding #github #developer",
+  "thumb": "renders/output/2026-12-17-234228-2.jpg",
+  "status": "queued"
  }
 ]

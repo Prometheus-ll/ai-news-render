@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 898409980
+ },
+ {
+  "video": "renders/output/2026-12-17-234228-2.mp4",
+  "caption": "How to install ibelick skills for AI agents\n\nLearn how to set up ibelick skills to give your AI agents specialized design and coding powers. Follow for more open source AI tutorials.\n\n#tutorial #opensource #howto #aiagents #webdesign #coding #github #developer",
+  "source_link": "https://github.com/ibelick/skills",
+  "headline": "skills: Making things with agents.",
+  "thumb": "renders/output/2026-12-17-234228-2.jpg",
+  "added": "2026-12-17 23:43",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 898416536
  }
 ]
