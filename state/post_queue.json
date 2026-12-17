@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 893422651
+ },
+ {
+  "video": "renders/output/2026-12-17-014729-2.mp4",
+  "caption": "How to install all-uncensored-ai for local private chatting\n\nLearn how to run your own uncensored AI locally with one command. This open-source tool automates everything from hardware detection to model tuning. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #localai #ollama #uncensored #python #aiquantum",
+  "source_link": "https://github.com/51bodila/all-uncensored-ai",
+  "headline": "all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the",
+  "thumb": "renders/output/2026-12-17-014729-2.jpg",
+  "added": "2026-12-17 01:49",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 893450047
  }
 ]
