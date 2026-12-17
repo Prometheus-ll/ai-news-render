@@ -1,33 +1,5 @@
 [
  {
-  "ts": "2026-12-01 09:31",
-  "pack": "Alert Room",
-  "theme": "ember",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "bignumber",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-te",
-  "link": "https://github.com/elementalsouls/Claude-BugHunter",
-  "motion_refs": [
-   "vignesh-rav-417649",
-   "deedydas-407965",
-   "imryven-495965",
-   "imryven-495965",
-   "deedydas-407965",
-   "vignesh-rav-417649"
-  ]
- },
- {
   "ts": "2026-12-01 09:37",
   "pack": "Explainer",
   "theme": "indigo",
@@ -938,5 +910,29 @@
   "kind": "tutorial",
   "headline": "all-uncensored-ai: Your own uncensored AI on your computer or phone. One command",
   "link": "https://github.com/51bodila/all-uncensored-ai"
+ },
+ {
+  "ts": "2026-12-17 23:39",
+  "pack": "Editorial",
+  "theme": "paper",
+  "transition": "panel",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "tabs",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "passenger: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: ",
+  "link": "https://github.com/Zaneris/passenger",
+  "motion_refs": [
+   "mablesjoseph-735781",
+   "deedydas-407965",
+   "n01ennn-597182"
+  ]
  }
 ]

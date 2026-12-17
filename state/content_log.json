@@ -5194,5 +5194,27 @@
   "caption": "How to install all-uncensored-ai for local private chatting\n\nLearn how to run your own uncensored AI locally with one command. This open-source tool automates everything from hardware detection to model tuning. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #localai #ollama #uncensored #python #aiquantum",
   "thumb": "renders/output/2026-12-17-014729-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-17-234040-1.mp4",
+  "ts": "2026-12-17 23:42",
+  "kind": "repo",
+  "headline": "passenger: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reloa",
+  "title": "This Free Open-Source IDE is a Game-Changer for C# Developers",
+  "source_link": "https://github.com/Zaneris/passenger",
+  "theme": "paper",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "tabs",
+   "custom",
+   "cta"
+  ],
+  "words": 100,
+  "caption": "This Free Open-Source IDE is a Game-Changer for C# Developers\n\nStop paying for pro development tools. Passenger is a new MIT-licensed IDE for .NET that brings step-back debugging and hot reload to every OS. Follow for daily AI and dev news.\n\n#ai #opensource #github #dotnet #coding #programming #csharp #softwaredevelopment",
+  "thumb": "renders/output/2026-12-17-234040-1.jpg",
+  "status": "queued"
  }
 ]

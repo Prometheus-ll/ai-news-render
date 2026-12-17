@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 893450047
+ },
+ {
+  "video": "renders/output/2026-12-17-234040-1.mp4",
+  "caption": "This Free Open-Source IDE is a Game-Changer for C# Developers\n\nStop paying for pro development tools. Passenger is a new MIT-licensed IDE for .NET that brings step-back debugging and hot reload to every OS. Follow for daily AI and dev news.\n\n#ai #opensource #github #dotnet #coding #programming #csharp #softwaredevelopment",
+  "source_link": "https://github.com/Zaneris/passenger",
+  "headline": "passenger: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reloa",
+  "thumb": "renders/output/2026-12-17-234040-1.jpg",
+  "added": "2026-12-17 23:42",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 898409980
  }
 ]
