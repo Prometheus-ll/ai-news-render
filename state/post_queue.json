@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-21-013306-0.mp4",
-  "caption": "AI and Human Mathematicians Claim Breakthrough Riemann Hypothesis Solution\n\nA mathematician using Claude AI has claimed a solution to the 167-year-old Riemann Hypothesis. The proof is currently undergoing high-stakes verification by the global math community. Follow for daily AI news.\n\n#ai #mathematics #riemannhypothesis #claude #anthropic #science #coding #breakthrough",
-  "source_link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-  "headline": "AI and Human Mathematicians Claim Breakthrough Solutions to the 167-Year-Old Riemann Hypothesis",
-  "thumb": "renders/output/2026-11-21-013306-0.jpg",
-  "added": "2026-11-21 01:36",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1190902390552990",
-    "at": "2026-11-21 10:52"
-   }
-  },
-  "posted_at": "2026-11-21 10:52",
-  "fb_id": "1190902390552990"
- },
- {
   "video": "renders/output/2026-11-21-014039-1.mp4",
   "caption": "Jane Street\u2019s Agent Skills is a Game-Changer for LLMs\n\nLearn how Jane Street's new open-source project provides standardized skills to upgrade any AI agent or chatbot. Turn your LLM into a Socratic tutor using the MIT-licensed SKILL.md format.\n\n#ai #opensource #github #llm #janestreet #coding #agents #technology",
   "source_link": "https://github.com/janestreet/agent_skills",
@@ -1206,9 +1186,18 @@
   "headline": "OpenAI Launches 'Skydive' for High-Speed Voice Control of Computers",
   "thumb": "renders/output/2026-12-15-150201-0.jpg",
   "added": "2026-12-15 15:05",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 885670752
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1140483161945576",
+    "at": "2026-12-17 09:41"
+   }
+  },
+  "posted_at": "2026-12-17 09:41",
+  "fb_id": "1140483161945576"
  },
  {
   "video": "renders/output/2026-12-15-150805-1.mp4",

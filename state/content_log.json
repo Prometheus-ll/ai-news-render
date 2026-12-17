@@ -4991,7 +4991,15 @@
   "words": 107,
   "caption": "OpenAI Launches Skydive: High-Speed Voice Control For Your PC\n\nOpenAI just released Skydive, an agentic voice tool that can control your entire desktop environment. It operates 17x faster than previous models but requires significant compute. Follow for daily AI news.\n\n#ai #openai #skydive #chatgpt #tech #automation #productivity #voiceai #future",
   "thumb": "renders/output/2026-12-15-150201-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-17 09:41",
+  "fb_id": "1140483161945576",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1140483161945576"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-15-150805-1.mp4",
