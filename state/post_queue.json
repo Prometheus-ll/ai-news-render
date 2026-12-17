@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 893390157
+ },
+ {
+  "video": "renders/output/2026-12-17-013838-1.mp4",
+  "caption": "Claude Code Best Practice: 71k Stars for Agentic Engineering\n\nLearn how to master agentic engineering with the viral Claude Code Best Practice repository. Move beyond vibe coding with subagents, custom commands, and memory management using this MIT-licensed guide.\n\n#ai #opensource #github #claude #anthropic #coding #softwareengineering #agenticai",
+  "source_link": "https://github.com/shanraisshan/claude-code-best-practice",
+  "headline": "claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+  "thumb": "renders/output/2026-12-17-013838-1.jpg",
+  "added": "2026-12-17 01:41",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 893422651
  }
 ]

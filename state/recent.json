@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-30 02:07",
-  "pack": "Explainer",
-  "theme": "paper",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Ap",
-  "link": "https://github.com/ag-ui-protocol/ag-ui"
- },
- {
   "ts": "2026-12-01 09:25",
   "pack": "Playbook Steps",
   "theme": "signal",
@@ -942,6 +919,27 @@
   "kind": "news",
   "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "motion_refs": []
+ },
+ {
+  "ts": "2026-12-17 01:33",
+  "pack": "Product Keynote",
+  "theme": "indigo",
+  "transition": "zoom",
+  "angle": "3 steps",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "orbit",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "claude-code-best-practice: from vibe coding to agentic engineering - practice ma",
+  "link": "https://github.com/shanraisshan/claude-code-best-practice",
   "motion_refs": []
  }
 ]
