@@ -5084,7 +5084,15 @@
   "words": 98,
   "caption": "Nvidia Challenges OpenAI with New Open Decision Model\n\nNvidia has launched its first open-weight reasoning model to compete with closed systems. The 8B model is designed to power high-speed AI agents. Follow for daily AI news.\n\n#ai #nvidia #opensource #aiagents #machinelearning #tech #computing #software",
   "thumb": "renders/output/2026-12-16-091544-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-18 09:29",
+  "fb_id": "1811620223237199",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1811620223237199"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-16-091953-1.mp4",

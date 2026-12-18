@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-22-002419-0.mp4",
-  "caption": "Anthropic Hits $2 Trillion Valuation in Massive Nasdaq IPO\n\nAnthropic shares surged 33% on their first day of trading, giving the AI lab a market cap over $2 trillion. With $220 billion in cash, the company is now a top-tier financial giant.\n\n#ai #anthropic #nasdaq #ipo #finance #claude #tech #investing",
-  "source_link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-  "headline": "Anthropic Debuts on Nasdaq with Massive $105 Billion IPO",
-  "thumb": "renders/output/2026-11-22-002419-0.jpg",
-  "added": "2026-11-22 00:26",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "3141892596168712",
-    "at": "2026-11-22 11:00"
-   }
-  },
-  "posted_at": "2026-11-22 11:00",
-  "fb_id": "3141892596168712"
- },
- {
   "video": "renders/output/2026-11-22-002856-1.mp4",
   "caption": "Write an app once. It runs natively on the web, macOS, iOS, and Linux.\n\nExact is an agent-native framework for building high-performance apps. It uses native rendering for every platform rather than a web-view wrapper. Follow for daily AI news.\n\n#ai #coding #opensource #github #rust #software #programming #iosdev",
   "source_link": "https://github.com/expo/exact",
@@ -1206,9 +1186,18 @@
   "headline": "Nvidia Releases First Open-Weight Decision Model",
   "thumb": "renders/output/2026-12-16-091544-0.jpg",
   "added": "2026-12-16 09:18",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 889642678
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1811620223237199",
+    "at": "2026-12-18 09:29"
+   }
+  },
+  "posted_at": "2026-12-18 09:29",
+  "fb_id": "1811620223237199"
  },
  {
   "video": "renders/output/2026-12-16-091953-1.mp4",
