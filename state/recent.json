@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-05 02:27",
-  "pack": "Product Keynote",
-  "theme": "mint",
-  "transition": "zoom",
-  "angle": "by the numbers",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "bignumber",
-   "orbit",
-   "custom",
-   "profile",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "TSMC Commits Additional $100 Billion to Arizona Chip Megasite",
-  "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-  "motion_refs": [
-   "diamai-157697",
-   "moritzkremb-466494",
-   "sab8a-475686"
-  ]
- },
- {
   "ts": "2026-12-05 02:35",
   "pack": "Editorial",
   "theme": "ember",
@@ -937,5 +913,27 @@
    "kloss-xyz-941143",
    "punit-io-584518"
   ]
+ },
+ {
+  "ts": "2026-12-18 23:53",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, loc",
+  "link": "https://github.com/fastrepl/anarlog"
  }
 ]

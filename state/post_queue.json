@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 903595762
+ },
+ {
+  "video": "renders/output/2026-12-18-235319-2.mp4",
+  "caption": "How to install anarlog: The local-first open-source AI meeting notepad\n\nLearn how to set up anarlog, the bot-free alternative to Granola that keeps your meeting notes private. This open source tool runs locally on your machine using Rust and SQLite. Follow for more AI tutorials.\n\n#tutorial #opensource #howto #productivity #rustlang #notetaking #privacy #airesearch",
+  "source_link": "https://github.com/fastrepl/anarlog",
+  "headline": "anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/",
+  "thumb": "renders/output/2026-12-18-235319-2.jpg",
+  "added": "2026-12-18 23:55",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 903601777
  }
 ]
