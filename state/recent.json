@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-03 20:46",
-  "pack": "Data Story",
-  "theme": "signal",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "bignumber",
-   "monitor",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that resea",
-  "link": "https://github.com/mvanhorn/last30days-skill",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-05 02:27",
   "pack": "Product Keynote",
   "theme": "mint",
@@ -932,6 +912,30 @@
    "aichrislee-961335",
    "ishuagra02-922825",
    "wani-shola-459278"
+  ]
+ },
+ {
+  "ts": "2026-12-18 23:48",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "hubmap",
+   "stack",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "cinetic: Cinematic launch films and motion design from code, directed by your co",
+  "link": "https://github.com/Leonxlnx/cinetic",
+  "motion_refs": [
+   "diamai-157697",
+   "kloss-xyz-941143",
+   "punit-io-584518"
   ]
  }
 ]
