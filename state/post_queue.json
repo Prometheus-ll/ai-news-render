@@ -1264,5 +1264,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 898416536
+ },
+ {
+  "video": "renders/output/2026-12-18-234603-0.mp4",
+  "caption": "OpenAI Launches GPT-Live-1.2: Video Vision for ChatGPT\n\nOpenAI has introduced GPT-Live-1.2, allowing ChatGPT to see through your smartphone camera in real-time. This update adds video sharing, screen sharing, and fifteen new voices to the assistant.\n\n#ai #openai #chatgpt #gptlive #aiupdates #tech #technews #artificialintelligence",
+  "source_link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "headline": "OpenAI Launches Live Video Chat for ChatGPT",
+  "thumb": "renders/output/2026-12-18-234603-0.jpg",
+  "added": "2026-12-18 23:48",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 903581252
  }
 ]

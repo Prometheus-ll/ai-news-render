@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-03 20:37",
-  "pack": "Terminal Ops",
-  "theme": "neon",
-  "transition": "wipe",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "terminal",
-   "checklist",
-   "custom",
-   "prompt",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
-  "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-  "motion_refs": [
-   "drrickio-009558",
-   "ivysparkleai-543294",
-   "cgclick-497325"
-  ]
- },
- {
   "ts": "2026-12-03 20:46",
   "pack": "Data Story",
   "theme": "signal",
@@ -933,5 +909,29 @@
   "kind": "tutorial",
   "headline": "skills: Making things with agents.",
   "link": "https://github.com/ibelick/skills"
+ },
+ {
+  "ts": "2026-12-18 23:44",
+  "pack": "Conversation",
+  "theme": "mint",
+  "transition": "fade",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "chat",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI Launches Live Video Chat for ChatGPT",
+  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "motion_refs": [
+   "aichrislee-961335",
+   "ishuagra02-922825",
+   "wani-shola-459278"
+  ]
  }
 ]

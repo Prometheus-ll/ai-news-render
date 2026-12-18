@@ -5264,5 +5264,27 @@
   "caption": "How to install ibelick skills for AI agents\n\nLearn how to set up ibelick skills to give your AI agents specialized design and coding powers. Follow for more open source AI tutorials.\n\n#tutorial #opensource #howto #aiagents #webdesign #coding #github #developer",
   "thumb": "renders/output/2026-12-17-234228-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-18-234603-0.mp4",
+  "ts": "2026-12-18 23:48",
+  "kind": "news",
+  "headline": "OpenAI Launches Live Video Chat for ChatGPT",
+  "title": "OpenAI Launches GPT-Live-1.2: Video Vision for ChatGPT",
+  "source_link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "theme": "mint",
+  "angle": "what changes for you",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "chat",
+   "custom",
+   "cta"
+  ],
+  "words": 105,
+  "caption": "OpenAI Launches GPT-Live-1.2: Video Vision for ChatGPT\n\nOpenAI has introduced GPT-Live-1.2, allowing ChatGPT to see through your smartphone camera in real-time. This update adds video sharing, screen sharing, and fifteen new voices to the assistant.\n\n#ai #openai #chatgpt #gptlive #aiupdates #tech #technews #artificialintelligence",
+  "thumb": "renders/output/2026-12-18-234603-0.jpg",
+  "status": "queued"
  }
 ]
