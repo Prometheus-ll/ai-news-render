@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-22-002856-1.mp4",
-  "caption": "Write an app once. It runs natively on the web, macOS, iOS, and Linux.\n\nExact is an agent-native framework for building high-performance apps. It uses native rendering for every platform rather than a web-view wrapper. Follow for daily AI news.\n\n#ai #coding #opensource #github #rust #software #programming #iosdev",
-  "source_link": "https://github.com/expo/exact",
-  "headline": "exact: Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, ru",
-  "thumb": "renders/output/2026-11-22-002856-1.jpg",
-  "added": "2026-11-22 00:31",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1628183071860694",
-    "at": "2026-11-22 11:13"
-   }
-  },
-  "posted_at": "2026-11-22 11:13",
-  "fb_id": "1628183071860694"
- },
- {
   "video": "renders/output/2026-11-22-003155-2.mp4",
   "caption": "How to turn an old Android into a PC desk panel with Phonebox\n\nLearn how to use the open-source Phonebox tool to transform your old Android phone into a powerful touch control deck for your computer. This tutorial covers installation and setup for Windows, Linux, and macOS. Follow for more AI and open-source tools!\n\n#tutorial #opensource #howto #android #desksetup #productivity #coding #github",
   "source_link": "https://github.com/ersinkoc/phonebox",
@@ -1206,9 +1186,18 @@
   "headline": "orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Avail",
   "thumb": "renders/output/2026-12-16-091953-1.jpg",
   "added": "2026-12-16 09:22",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 889657105
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2344527196347770",
+    "at": "2026-12-18 15:57"
+   }
+  },
+  "posted_at": "2026-12-18 15:57",
+  "fb_id": "2344527196347770"
  },
  {
   "video": "renders/output/2026-12-16-092217-2.mp4",

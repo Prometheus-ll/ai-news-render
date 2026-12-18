@@ -5114,7 +5114,15 @@
   "words": 121,
   "caption": "Orca: The Open Source Agent IDE for Claude and Grok\n\nOrca lets you run a fleet of AI agents using your own subscriptions like Claude Code and Grok. Orchestrate parallel worktrees across desktop, mobile, and remote servers for free.\n\n#ai #opensource #github #developer #claude #automation #coding #aiagents",
   "thumb": "renders/output/2026-12-16-091953-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-18 15:57",
+  "fb_id": "2344527196347770",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "2344527196347770"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-16-092217-2.mp4",
