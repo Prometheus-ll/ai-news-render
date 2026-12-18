@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-21-014330-2.mp4",
-  "caption": "How to migrate any app to Rust safely with rust-anything\n\nLearn how to rewrite your applications in Rust piece by piece while ensuring zero behavior changes. This open-source tool records your original code to verify every step. Follow for more AI tutorials!\n\n#tutorial #opensource #rustlang #coding #softwareengineering #aiagents #claude #programming",
-  "source_link": "https://github.com/erkamyaman/rust-anything",
-  "headline": "rust-anything: Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded be",
-  "thumb": "renders/output/2026-11-21-014330-2.jpg",
-  "added": "2026-11-21 01:45",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1590441712845677",
-    "at": "2026-11-21 15:56"
-   }
-  },
-  "posted_at": "2026-11-21 15:56",
-  "fb_id": "1590441712845677"
- },
- {
   "video": "renders/output/2026-11-22-002419-0.mp4",
   "caption": "Anthropic Hits $2 Trillion Valuation in Massive Nasdaq IPO\n\nAnthropic shares surged 33% on their first day of trading, giving the AI lab a market cap over $2 trillion. With $220 billion in cash, the company is now a top-tier financial giant.\n\n#ai #anthropic #nasdaq #ipo #finance #claude #tech #investing",
   "source_link": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
@@ -1206,9 +1186,18 @@
   "headline": "Kronos: Kronos: A Foundation Model for the Language of Financial Markets",
   "thumb": "renders/output/2026-12-15-151013-2.jpg",
   "added": "2026-12-15 15:12",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 885702397
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1186444650500064",
+    "at": "2026-12-18 09:23"
+   }
+  },
+  "posted_at": "2026-12-18 09:23",
+  "fb_id": "1186444650500064"
  },
  {
   "video": "renders/output/2026-12-16-091544-0.mp4",
