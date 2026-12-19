@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-12-05 02:35",
-  "pack": "Editorial",
-  "theme": "ember",
-  "transition": "panel",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "stack",
-   "quote",
-   "terminal",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
-  "link": "https://github.com/mattpocock/skills",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-05 02:40",
   "pack": "Explainer",
   "theme": "neon",
@@ -935,5 +914,29 @@
   "kind": "tutorial",
   "headline": "anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, loc",
   "link": "https://github.com/fastrepl/anarlog"
+ },
+ {
+  "ts": "2026-12-19 23:01",
+  "pack": "Playbook Steps",
+  "theme": "paper",
+  "transition": "wipe",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "casefile",
+   "custom",
+   "timeline",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Thinking Machines Debuts First Real-Time AI Model in Limited Preview",
+  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "motion_refs": [
+   "annacher-152174",
+   "amitsingha89-780553",
+   "diamai-157697"
+  ]
  }
 ]

@@ -5349,5 +5349,27 @@
   "caption": "How to install anarlog: The local-first open-source AI meeting notepad\n\nLearn how to set up anarlog, the bot-free alternative to Granola that keeps your meeting notes private. This open source tool runs locally on your machine using Rust and SQLite. Follow for more AI tutorials.\n\n#tutorial #opensource #howto #productivity #rustlang #notetaking #privacy #airesearch",
   "thumb": "renders/output/2026-12-18-235319-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-19-230353-0.mp4",
+  "ts": "2026-12-19 23:06",
+  "kind": "news",
+  "headline": "Thinking Machines Debuts First Real-Time AI Model in Limited Preview",
+  "title": "Mira Murati\u2019s Thinking Machines Launches Real-Time Inkling Model",
+  "source_link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "theme": "paper",
+  "angle": "what changes for you",
+  "scenes": [
+   "slam",
+   "reveal",
+   "casefile",
+   "custom",
+   "timeline",
+   "cta"
+  ],
+  "words": 128,
+  "caption": "Mira Murati\u2019s Thinking Machines Launches Real-Time Inkling Model\n\nMira Murati's startup, Thinking Machines, has launched its first real-time AI model called Inkling Interaction. Currently in limited preview, the model allows for live voice and video interactions with low latency. Follow for more AI news.\n\n#ai #thinkingmachines #miramurati #inkling #openai #llm #tech #futureofai",
+  "thumb": "renders/output/2026-12-19-230353-0.jpg",
+  "status": "queued"
  }
 ]
