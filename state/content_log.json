@@ -5147,7 +5147,15 @@
   "words": 160,
   "caption": "How to install Freefall: The open-source OpenAI Skydive alternative\n\nLearn how to setup Freefall, a powerful voice and screen agent for macOS that works with any AI model. Automate your Mac using just your voice with this MIT-licensed tool. Follow for more open-source AI tutorials!\n\n#tutorial #opensource #howto #macos #aiagent #python #automation #freefall",
   "thumb": "renders/output/2026-12-16-092217-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-19 09:01",
+  "fb_id": "1730860995079123",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1730860995079123"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-17-012903-0.mp4",

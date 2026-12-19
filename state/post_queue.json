@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-22-003155-2.mp4",
-  "caption": "How to turn an old Android into a PC desk panel with Phonebox\n\nLearn how to use the open-source Phonebox tool to transform your old Android phone into a powerful touch control deck for your computer. This tutorial covers installation and setup for Windows, Linux, and macOS. Follow for more AI and open-source tools!\n\n#tutorial #opensource #howto #android #desksetup #productivity #coding #github",
-  "source_link": "https://github.com/ersinkoc/phonebox",
-  "headline": "phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux a",
-  "thumb": "renders/output/2026-11-22-003155-2.jpg",
-  "added": "2026-11-22 00:33",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1159947553185461",
-    "at": "2026-11-22 15:56"
-   }
-  },
-  "posted_at": "2026-11-22 15:56",
-  "fb_id": "1159947553185461"
- },
- {
   "video": "renders/output/2026-11-23-005539-0.mp4",
   "caption": "Google's New Gemini Agent Controls Your Mac\n\nGoogle just unlocked 'Computer Use' for Gemini on macOS, allowing the AI to control apps, organize files, and browse the web. This new agentic capability signals a major shift in the race against OpenAI and Anthropic.\n\n#ai #google #gemini #macos #productivity #tech #automation #agenticai",
   "source_link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
@@ -1206,9 +1186,18 @@
   "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
   "thumb": "renders/output/2026-12-16-092217-2.jpg",
   "added": "2026-12-16 09:24",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 889665669
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1730860995079123",
+    "at": "2026-12-19 09:01"
+   }
+  },
+  "posted_at": "2026-12-19 09:01",
+  "fb_id": "1730860995079123"
  },
  {
   "video": "renders/output/2026-12-17-012903-0.mp4",
