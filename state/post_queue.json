@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 908115920
+ },
+ {
+  "video": "renders/output/2026-12-19-231315-2.mp4",
+  "caption": "How to run DeepSeek V4 locally with DwarfStar\n\nLearn how to install and run DeepSeek V4 Flash on your own hardware using the ds4 inference engine. This open-source tool supports Metal, CUDA, and ROCm for fast local AI. Follow for daily AI tutorials!\n\n#tutorial #opensource #howto #deepseek #localai #ai #selfhosted #coding",
+  "source_link": "https://github.com/antirez/ds4",
+  "headline": "ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "thumb": "renders/output/2026-12-19-231315-2.jpg",
+  "added": "2026-12-19 23:15",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 908124055
  }
 ]

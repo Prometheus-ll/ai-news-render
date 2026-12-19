@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-05 04:32",
-  "pack": "Conversation",
-  "theme": "ocean",
-  "transition": "fade",
-  "angle": "behind the scenes",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "chat",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens",
-  "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-  "motion_refs": [
-   "deedydas-407965",
-   "zigapoto-942208",
-   "ivysparkleai-543294"
-  ]
- },
- {
   "ts": "2026-12-05 04:39",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -943,5 +919,28 @@
    "imryven-495965",
    "daniel-mac8-306214"
   ]
+ },
+ {
+  "ts": "2026-12-19 23:13",
+  "pack": "Explainer",
+  "theme": "mint",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "link": "https://github.com/antirez/ds4"
  }
 ]

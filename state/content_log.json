@@ -5393,5 +5393,31 @@
   "caption": "3,823+ AI Agent Skills: Agentic Awesome Skills is Viral\n\nSupercharge your AI agents with over 3,800 reusable skills for Claude, Codex, and Cursor. This massive open-source library is trending on GitHub with 52k stars. Follow for daily AI news.\n\n#ai #opensource #github #aiagents #coding #claudecode #cursor #programming",
   "thumb": "renders/output/2026-12-19-230929-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-19-231315-2.mp4",
+  "ts": "2026-12-19 23:15",
+  "kind": "tutorial",
+  "headline": "ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "title": "How to run DeepSeek V4 locally with DwarfStar",
+  "source_link": "https://github.com/antirez/ds4",
+  "theme": "mint",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 111,
+  "caption": "How to run DeepSeek V4 locally with DwarfStar\n\nLearn how to install and run DeepSeek V4 Flash on your own hardware using the ds4 inference engine. This open-source tool supports Metal, CUDA, and ROCm for fast local AI. Follow for daily AI tutorials!\n\n#tutorial #opensource #howto #deepseek #localai #ai #selfhosted #coding",
+  "thumb": "renders/output/2026-12-19-231315-2.jpg",
+  "status": "queued"
  }
 ]
