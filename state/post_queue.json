@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-23-005539-0.mp4",
-  "caption": "Google's New Gemini Agent Controls Your Mac\n\nGoogle just unlocked 'Computer Use' for Gemini on macOS, allowing the AI to control apps, organize files, and browse the web. This new agentic capability signals a major shift in the race against OpenAI and Anthropic.\n\n#ai #google #gemini #macos #productivity #tech #automation #agenticai",
-  "source_link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-  "headline": "Google Unlocks 'Computer Use' for Gemini on macOS",
-  "thumb": "renders/output/2026-11-23-005539-0.jpg",
-  "added": "2026-11-23 00:58",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2092982401393881",
-    "at": "2026-11-23 12:10"
-   }
-  },
-  "posted_at": "2026-11-23 12:10",
-  "fb_id": "2092982401393881"
- },
- {
   "video": "renders/output/2026-11-23-010000-1.mp4",
   "caption": "Monitor Your GPU Like a Pro: gputaskman for LLMs\n\ngputaskman is a viral new GPU task manager that tracks per-process VRAM and LLM model insights. It supports NVIDIA, AMD, and Intel hardware across Windows and Linux. Follow for daily AI news.\n\n#ai #opensource #github #gpu #nvidia #llm #python #coding",
   "source_link": "https://github.com/shanselman/gputaskman",
@@ -1206,9 +1186,18 @@
   "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
   "thumb": "renders/output/2026-12-17-012903-0.jpg",
   "added": "2026-12-17 01:32",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 893390157
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1760709285386307",
+    "at": "2026-12-19 09:05"
+   }
+  },
+  "posted_at": "2026-12-19 09:05",
+  "fb_id": "1760709285386307"
  },
  {
   "video": "renders/output/2026-12-17-013838-1.mp4",
