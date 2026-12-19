@@ -5371,5 +5371,27 @@
   "caption": "Mira Murati\u2019s Thinking Machines Launches Real-Time Inkling Model\n\nMira Murati's startup, Thinking Machines, has launched its first real-time AI model called Inkling Interaction. Currently in limited preview, the model allows for live voice and video interactions with low latency. Follow for more AI news.\n\n#ai #thinkingmachines #miramurati #inkling #openai #llm #tech #futureofai",
   "thumb": "renders/output/2026-12-19-230353-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-19-230929-1.mp4",
+  "ts": "2026-12-19 23:12",
+  "kind": "repo",
+  "headline": "agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Cor",
+  "title": "3,823+ AI Agent Skills: Agentic Awesome Skills is Viral",
+  "source_link": "https://github.com/sickn33/agentic-awesome-skills",
+  "theme": "neon",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "bignumber",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 109,
+  "caption": "3,823+ AI Agent Skills: Agentic Awesome Skills is Viral\n\nSupercharge your AI agents with over 3,800 reusable skills for Claude, Codex, and Cursor. This massive open-source library is trending on GitHub with 52k stars. Follow for daily AI news.\n\n#ai #opensource #github #aiagents #coding #claudecode #cursor #programming",
+  "thumb": "renders/output/2026-12-19-230929-1.jpg",
+  "status": "queued"
  }
 ]

@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 908095553
+ },
+ {
+  "video": "renders/output/2026-12-19-230929-1.mp4",
+  "caption": "3,823+ AI Agent Skills: Agentic Awesome Skills is Viral\n\nSupercharge your AI agents with over 3,800 reusable skills for Claude, Codex, and Cursor. This massive open-source library is trending on GitHub with 52k stars. Follow for daily AI news.\n\n#ai #opensource #github #aiagents #coding #claudecode #cursor #programming",
+  "source_link": "https://github.com/sickn33/agentic-awesome-skills",
+  "headline": "agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Cor",
+  "thumb": "renders/output/2026-12-19-230929-1.jpg",
+  "added": "2026-12-19 23:12",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 908115920
  }
 ]

@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-05 02:40",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "openui: The Open Standard for Generative UI",
-  "link": "https://github.com/thesysdev/openui"
- },
- {
   "ts": "2026-12-05 04:32",
   "pack": "Conversation",
   "theme": "ocean",
@@ -937,6 +915,33 @@
    "annacher-152174",
    "amitsingha89-780553",
    "diamai-157697"
+  ]
+ },
+ {
+  "ts": "2026-12-19 23:06",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "bignumber",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, ",
+  "link": "https://github.com/sickn33/agentic-awesome-skills",
+  "motion_refs": [
+   "daniel-mac8-306214",
+   "deedydas-407965",
+   "imryven-495965",
+   "deedydas-407965",
+   "imryven-495965",
+   "daniel-mac8-306214"
   ]
  }
 ]
