@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 913068130
+ },
+ {
+  "video": "renders/output/2026-12-20-234409-2.mp4",
+  "caption": "How to install jcode for high performance AI agent workflows\n\nLearn how to set up jcode, a Rust-based tool for running parallel coding agents with minimal RAM. This tutorial covers installation for Mac, Linux, and Windows. Follow AI Quantum for more open source tools.\n\n#tutorial #opensource #howto #rustlang #aiagents #coding #github #jcode",
+  "source_link": "https://github.com/1jehuang/jcode",
+  "headline": "jcode: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "thumb": "renders/output/2026-12-20-234409-2.jpg",
+  "added": "2026-12-20 23:45",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 913074806
  }
 ]

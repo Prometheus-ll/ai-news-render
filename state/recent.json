@@ -1,33 +1,5 @@
 [
  {
-  "ts": "2026-12-06 01:48",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "monitor",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "Strata: Big AI models on any consumer hardware: one-click install for Windows / ",
-  "link": "https://github.com/Niko1221/Strata",
-  "motion_refs": [
-   "superalesha-970412",
-   "1littlecoder-378066",
-   "q970270495-497923",
-   "1littlecoder-378066",
-   "superalesha-970412",
-   "q970270495-497923"
-  ]
- },
- {
   "ts": "2026-12-06 01:52",
   "pack": "Explainer",
   "theme": "mint",
@@ -953,5 +925,27 @@
    "techtactician-144474",
    "ivysparkleai-543294"
   ]
+ },
+ {
+  "ts": "2026-12-20 23:44",
+  "pack": "Explainer",
+  "theme": "ocean",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "jcode: High performance coding agent harness written in Rust, built for heavy mu",
+  "link": "https://github.com/1jehuang/jcode"
  }
 ]

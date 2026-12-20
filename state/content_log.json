@@ -5487,5 +5487,30 @@
   "caption": "AG-UI: The Open Protocol for AI Agent Frontends\n\nStop writing custom wiring for every AI agent. AG-UI is an MIT-licensed protocol that standardizes how agents interact with users in any application.\n\n#ai #opensource #github #typescript #aiagents #frontend #coding #softwaredevelopment",
   "thumb": "renders/output/2026-12-20-234121-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-20-234409-2.mp4",
+  "ts": "2026-12-20 23:45",
+  "kind": "tutorial",
+  "headline": "jcode: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "title": "How to install jcode for high performance AI agent workflows",
+  "source_link": "https://github.com/1jehuang/jcode",
+  "theme": "ocean",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 139,
+  "caption": "How to install jcode for high performance AI agent workflows\n\nLearn how to set up jcode, a Rust-based tool for running parallel coding agents with minimal RAM. This tutorial covers installation for Mac, Linux, and Windows. Follow AI Quantum for more open source tools.\n\n#tutorial #opensource #howto #rustlang #aiagents #coding #github #jcode",
+  "thumb": "renders/output/2026-12-20-234409-2.jpg",
+  "status": "queued"
  }
 ]
