@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 908124055
+ },
+ {
+  "video": "renders/output/2026-12-20-233525-0.mp4",
+  "caption": "Mistral Nano and Flash 5 Challenge AI Dominance\n\nMistral just launched two ultra-efficient open models to rival the US and China. Nano and Flash 5 deliver frontier intelligence while running on significantly cheaper hardware. Follow for daily AI news.\n\n#ai #mistral #opensource #nvidia #llm #tech #france #deepseek",
+  "source_link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "headline": "Mistral Releases Two New Open Models to Challenge Global Dominance",
+  "thumb": "renders/output/2026-12-20-233525-0.jpg",
+  "added": "2026-12-20 23:38",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 913053374
  }
 ]

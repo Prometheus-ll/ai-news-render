@@ -5443,5 +5443,27 @@
   "caption": "How to run DeepSeek V4 locally with DwarfStar\n\nLearn how to install and run DeepSeek V4 Flash on your own hardware using the ds4 inference engine. This open-source tool supports Metal, CUDA, and ROCm for fast local AI. Follow for daily AI tutorials!\n\n#tutorial #opensource #howto #deepseek #localai #ai #selfhosted #coding",
   "thumb": "renders/output/2026-12-19-231315-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-20-233525-0.mp4",
+  "ts": "2026-12-20 23:38",
+  "kind": "news",
+  "headline": "Mistral Releases Two New Open Models to Challenge Global Dominance",
+  "title": "Mistral Nano and Flash 5 Challenge AI Dominance",
+  "source_link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "theme": "forest",
+  "angle": "who wins",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 113,
+  "caption": "Mistral Nano and Flash 5 Challenge AI Dominance\n\nMistral just launched two ultra-efficient open models to rival the US and China. Nano and Flash 5 deliver frontier intelligence while running on significantly cheaper hardware. Follow for daily AI news.\n\n#ai #mistral #opensource #nvidia #llm #tech #france #deepseek",
+  "thumb": "renders/output/2026-12-20-233525-0.jpg",
+  "status": "queued"
  }
 ]

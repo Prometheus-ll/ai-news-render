@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-05 04:39",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "before vs after",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "hubmap",
-   "stack",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "awesome-design-md: A collection of DESIGN.md files analysis by popular brand des",
-  "link": "https://github.com/VoltAgent/awesome-design-md",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-06 01:42",
   "pack": "Playbook Steps",
   "theme": "signal",
@@ -942,5 +922,32 @@
   "kind": "tutorial",
   "headline": "ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
   "link": "https://github.com/antirez/ds4"
+ },
+ {
+  "ts": "2026-12-20 23:34",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "who wins",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Mistral Releases Two New Open Models to Challenge Global Dominance",
+  "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "motion_refs": [
+   "deedydas-407965",
+   "fractadev-861266",
+   "hakimieiqbal-762926",
+   "deedydas-407965",
+   "fractadev-861266",
+   "hakimieiqbal-762926"
+  ]
  }
 ]
