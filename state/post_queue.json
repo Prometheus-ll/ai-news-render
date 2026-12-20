@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-23-010000-1.mp4",
-  "caption": "Monitor Your GPU Like a Pro: gputaskman for LLMs\n\ngputaskman is a viral new GPU task manager that tracks per-process VRAM and LLM model insights. It supports NVIDIA, AMD, and Intel hardware across Windows and Linux. Follow for daily AI news.\n\n#ai #opensource #github #gpu #nvidia #llm #python #coding",
-  "source_link": "https://github.com/shanselman/gputaskman",
-  "headline": "gputaskman: A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-c",
-  "thumb": "renders/output/2026-11-23-010000-1.jpg",
-  "added": "2026-11-23 01:03",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1139639565507542",
-    "at": "2026-11-23 12:24"
-   }
-  },
-  "posted_at": "2026-11-23 12:24",
-  "fb_id": "1139639565507542"
- },
- {
   "video": "renders/output/2026-11-23-010336-2.mp4",
   "caption": "How to get private AI meeting notes with Yogurt\n\nStop using meeting bots that steal your data. Learn how to install Yogurt, a free open-source alternative to Granola and Otter that runs locally. Follow for daily AI tools!\n\n#tutorial #opensource #howto #localai #privacy #productivity #meetingnotes #yogurtai",
   "source_link": "https://github.com/FrigadeHQ/yogurt",
@@ -1206,9 +1186,18 @@
   "headline": "claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
   "thumb": "renders/output/2026-12-17-013838-1.jpg",
   "added": "2026-12-17 01:41",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 893422651
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1841110727117512",
+    "at": "2026-12-20 09:13"
+   }
+  },
+  "posted_at": "2026-12-20 09:13",
+  "fb_id": "1841110727117512"
  },
  {
   "video": "renders/output/2026-12-17-014729-2.mp4",
