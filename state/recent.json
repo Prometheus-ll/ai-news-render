@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-06 01:42",
-  "pack": "Playbook Steps",
-  "theme": "signal",
-  "transition": "wipe",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "appclutter",
-   "board",
-   "phases",
-   "checklist",
-   "watch",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "YouTube to Cut Subscription Payouts for Fully AI-Generated Music",
-  "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-06 01:48",
   "pack": "Alert Room",
   "theme": "neon",
@@ -948,6 +928,30 @@
    "deedydas-407965",
    "fractadev-861266",
    "hakimieiqbal-762926"
+  ]
+ },
+ {
+  "ts": "2026-12-20 23:38",
+  "pack": "Data Story",
+  "theme": "signal",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Ap",
+  "link": "https://github.com/ag-ui-protocol/ag-ui",
+  "motion_refs": [
+   "songkeys-384673",
+   "techtactician-144474",
+   "ivysparkleai-543294"
   ]
  }
 ]

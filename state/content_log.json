@@ -5465,5 +5465,27 @@
   "caption": "Mistral Nano and Flash 5 Challenge AI Dominance\n\nMistral just launched two ultra-efficient open models to rival the US and China. Nano and Flash 5 deliver frontier intelligence while running on significantly cheaper hardware. Follow for daily AI news.\n\n#ai #mistral #opensource #nvidia #llm #tech #france #deepseek",
   "thumb": "renders/output/2026-12-20-233525-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-20-234121-1.mp4",
+  "ts": "2026-12-20 23:43",
+  "kind": "repo",
+  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+  "title": "AG-UI: The Open Protocol for AI Agent Frontends",
+  "source_link": "https://github.com/ag-ui-protocol/ag-ui",
+  "theme": "signal",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "words": 93,
+  "caption": "AG-UI: The Open Protocol for AI Agent Frontends\n\nStop writing custom wiring for every AI agent. AG-UI is an MIT-licensed protocol that standardizes how agents interact with users in any application.\n\n#ai #opensource #github #typescript #aiagents #frontend #coding #softwaredevelopment",
+  "thumb": "renders/output/2026-12-20-234121-1.jpg",
+  "status": "queued"
  }
 ]
