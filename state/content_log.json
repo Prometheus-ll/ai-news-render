@@ -5333,7 +5333,15 @@
   "words": 105,
   "caption": "OpenAI Launches GPT-Live-1.2: Video Vision for ChatGPT\n\nOpenAI has introduced GPT-Live-1.2, allowing ChatGPT to see through your smartphone camera in real-time. This update adds video sharing, screen sharing, and fifteen new voices to the assistant.\n\n#ai #openai #chatgpt #gptlive #aiupdates #tech #technews #artificialintelligence",
   "thumb": "renders/output/2026-12-18-234603-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-21 10:26",
+  "fb_id": "28768717956137000",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "28768717956137000"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-18-235046-1.mp4",
