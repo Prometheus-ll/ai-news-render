@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-25-033653-0.mp4",
-  "caption": "Amazon's $7.5B Decart Deal: The Plan to Crush Nvidia's Monopoly\n\nAmazon has acquired AI startup Decart for $7.5 billion to optimize its custom Trainium chips. This strategic move aims to reduce AWS's dependency on Nvidia by boosting in-house performance. Follow for daily AI news.\n\n#ai #amazon #nvidia #decart #trainium #chips #tech #startup #aws #innovation",
-  "source_link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-  "headline": "Amazon Acquires AI Startup Decart for $7.5B to Challenge Nvidia Dominance",
-  "thumb": "renders/output/2026-11-25-033653-0.jpg",
-  "added": "2026-11-25 03:40",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1617950356269564",
-    "at": "2026-11-26 12:11"
-   }
-  },
-  "posted_at": "2026-11-26 12:11",
-  "fb_id": "1617950356269564"
- },
- {
   "video": "renders/output/2026-11-25-034051-2.mp4",
   "caption": "How to install freebie-radar for automated tech deals\n\nLearn how to deploy freebie-radar to automatically track free software, games, and tech deals using AI filtering. Follow AI Quantum for more daily open-source tutorials.\n\n#tutorial #opensource #howto #selfhosted #freebies #ai #automation #techdeals",
   "source_link": "https://github.com/ZiChuanLan/freebie-radar",
@@ -1206,9 +1186,18 @@
   "headline": "cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
   "thumb": "renders/output/2026-12-18-235046-1.jpg",
   "added": "2026-12-18 23:52",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 903595762
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1716695350199808",
+    "at": "2026-12-21 17:36"
+   }
+  },
+  "posted_at": "2026-12-21 17:36",
+  "fb_id": "1716695350199808"
  },
  {
   "video": "renders/output/2026-12-18-235319-2.mp4",
