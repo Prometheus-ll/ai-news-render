@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-24-045656-1.mp4",
-  "caption": "Boost App Speed with AI and Rust: fast-anything\n\nStop wasting months rewriting entire apps in Rust when you only need to optimize the slow parts. This open-source tool profiles your code and uses AI to port bottleneck functions automatically. Follow for daily AI news.\n\n#ai #rust #programming #python #opensource #github #developer #softwareengineering",
-  "source_link": "https://github.com/EL4CTEO/fast-anything",
-  "headline": "fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port t",
-  "thumb": "renders/output/2026-11-24-045656-1.jpg",
-  "added": "2026-11-24 04:58",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1138824439044495",
-    "at": "2026-11-25 12:32"
-   }
-  },
-  "posted_at": "2026-11-25 12:32",
-  "fb_id": "1138824439044495"
- },
- {
   "video": "renders/output/2026-11-24-045839-2.mp4",
   "caption": "How to run Abyssal Garden: A 97KB 3D world in your browser\n\nExplore a procedurally generated underwater world using only WebGPU and a single HTML file. Learn how to launch this open-source masterpiece and swim through kelp forests. Follow for daily AI and open-source tools!\n\n#tutorial #opensource #webgpu #javascript #coding #creativecoding #browsergame #github #programming",
   "source_link": "https://github.com/Noniv/abyssal-garden",
@@ -1206,9 +1186,18 @@
   "headline": "skills: Making things with agents.",
   "thumb": "renders/output/2026-12-17-234228-2.jpg",
   "added": "2026-12-17 23:43",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 898416536
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "4138416729784524",
+    "at": "2026-12-21 10:21"
+   }
+  },
+  "posted_at": "2026-12-21 10:21",
+  "fb_id": "4138416729784524"
  },
  {
   "video": "renders/output/2026-12-18-234603-0.mp4",
