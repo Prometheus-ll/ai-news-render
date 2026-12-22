@@ -5426,7 +5426,15 @@
   "words": 128,
   "caption": "Mira Murati\u2019s Thinking Machines Launches Real-Time Inkling Model\n\nMira Murati's startup, Thinking Machines, has launched its first real-time AI model called Inkling Interaction. Currently in limited preview, the model allows for live voice and video interactions with low latency. Follow for more AI news.\n\n#ai #thinkingmachines #miramurati #inkling #openai #llm #tech #futureofai",
   "thumb": "renders/output/2026-12-19-230353-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-22 10:04",
+  "fb_id": "3267468833456148",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "3267468833456148"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-19-230929-1.mp4",

@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-26-025508-0.mp4",
-  "caption": "Meta Embeds Muse AI into Instagram DMs for Black Friday Shopping\n\nMeta is bringing its AI agent Muse directly into Instagram DMs to help with holiday shopping and conversation summaries. No more app switching needed to find deals or organize your saved posts. Follow for daily AI news.\n\n#ai #meta #instagram #museai #ecommerce #blackfriday #techtrends #shopping",
-  "source_link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-  "headline": "Meta Integrates Muse AI Agent into Instagram DMs and Walmart Shopping",
-  "thumb": "renders/output/2026-11-26-025508-0.jpg",
-  "added": "2026-11-26 02:58",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1512220824150850",
-    "at": "2026-11-27 11:59"
-   }
-  },
-  "posted_at": "2026-11-27 11:59",
-  "fb_id": "1512220824150850"
- },
- {
   "video": "renders/output/2026-11-26-030131-1.mp4",
   "caption": "Meta just open-sourced Astryx: The AI-ready design system\n\nMeta released Astryx, the design system powering 13,000 of their internal apps. It features 150 components and is built specifically for AI agents to use. Follow for more AI news.\n\n#ai #opensource #github #meta #astryx #coding #webdev #react #typescript",
   "source_link": "https://github.com/meta/astryx",
@@ -1206,9 +1186,18 @@
   "headline": "Thinking Machines Debuts First Real-Time AI Model in Limited Preview",
   "thumb": "renders/output/2026-12-19-230353-0.jpg",
   "added": "2026-12-19 23:06",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 908095553
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "3267468833456148",
+    "at": "2026-12-22 10:04"
+   }
+  },
+  "posted_at": "2026-12-22 10:04",
+  "fb_id": "3267468833456148"
  },
  {
   "video": "renders/output/2026-12-19-230929-1.mp4",
