@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-26-030131-1.mp4",
-  "caption": "Meta just open-sourced Astryx: The AI-ready design system\n\nMeta released Astryx, the design system powering 13,000 of their internal apps. It features 150 components and is built specifically for AI agents to use. Follow for more AI news.\n\n#ai #opensource #github #meta #astryx #coding #webdev #react #typescript",
-  "source_link": "https://github.com/meta/astryx",
-  "headline": "astryx: An open source design system that's fully customizable and agent ready",
-  "thumb": "renders/output/2026-11-26-030131-1.jpg",
-  "added": "2026-11-26 03:03",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2176590293232294",
-    "at": "2026-11-27 12:07"
-   }
-  },
-  "posted_at": "2026-11-27 12:07",
-  "fb_id": "2176590293232294"
- },
- {
   "video": "renders/output/2026-11-26-030400-2.mp4",
   "caption": "How to optimize local LLM speed with sybil-solutions inference-optimisation-skill\n\nLearn how to use this free open-source tool to hill-climb your local LLM serving speed using automated benchmarking and agent skills. Boost your tok/s and optimize memory usage today. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #llm #vllm #aiagent #benchmarking #python #machinelearning",
   "source_link": "https://github.com/sybil-solutions/inference-optimisation-skill",
@@ -1206,9 +1186,18 @@
   "headline": "agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Cor",
   "thumb": "renders/output/2026-12-19-230929-1.jpg",
   "added": "2026-12-19 23:12",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 908115920
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1153730714110889",
+    "at": "2026-12-22 15:34"
+   }
+  },
+  "posted_at": "2026-12-22 15:34",
+  "fb_id": "1153730714110889"
  },
  {
   "video": "renders/output/2026-12-19-231315-2.mp4",
