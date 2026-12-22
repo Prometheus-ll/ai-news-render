@@ -5580,5 +5580,31 @@
   "caption": "Vibe-Trading: The Multi-Agent AI Floor for Your Terminal\n\nVibe-Trading is an MIT-licensed Python project that builds a professional-grade trading agent system. Use natural language to backtest strategies and simulate investment committees for free.\n\n#ai #github #opensource #python #trading #fintech #quant #algorithmictrading",
   "thumb": "renders/output/2026-12-22-021612-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-22-021818-2.mp4",
+  "ts": "2026-12-22 02:20",
+  "kind": "tutorial",
+  "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model,",
+  "title": "How to install Scenario Skills for AI Agents",
+  "source_link": "https://github.com/scenario-labs/skills",
+  "theme": "forest",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 147,
+  "caption": "How to install Scenario Skills for AI Agents\n\nLearn how to give your AI agents production-ready creative skills using this open-source tool. Step by step guide to installing and running Scenario Skills for images, 3D, and video. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #scenario #3dart #coding #github #aiart",
+  "thumb": "renders/output/2026-12-22-021818-2.jpg",
+  "status": "queued"
  }
 ]

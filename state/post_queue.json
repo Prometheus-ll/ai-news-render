@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 919054327
+ },
+ {
+  "video": "renders/output/2026-12-22-021818-2.mp4",
+  "caption": "How to install Scenario Skills for AI Agents\n\nLearn how to give your AI agents production-ready creative skills using this open-source tool. Step by step guide to installing and running Scenario Skills for images, 3D, and video. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #scenario #3dart #coding #github #aiart",
+  "source_link": "https://github.com/scenario-labs/skills",
+  "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model,",
+  "thumb": "renders/output/2026-12-22-021818-2.jpg",
+  "added": "2026-12-22 02:20",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 919062184
  }
 ]

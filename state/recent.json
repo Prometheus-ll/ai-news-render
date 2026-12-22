@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-08 06:46",
-  "pack": "Data Story",
-  "theme": "ocean",
-  "transition": "slide",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "casefile",
-   "monitor",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
-  "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-  "motion_refs": [
-   "kingokings-835071",
-   "ho-ba-761062",
-   "fanfulladev-063524",
-   "fanfulladev-063524",
-   "ho-ba-761062",
-   "kingokings-835071"
-  ]
- },
- {
   "ts": "2026-12-08 06:54",
   "pack": "Product Keynote",
   "theme": "indigo",
@@ -946,5 +919,28 @@
    "prasenx-693512",
    "kloss-xyz-941143"
   ]
+ },
+ {
+  "ts": "2026-12-22 02:18",
+  "pack": "Explainer",
+  "theme": "forest",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: ski",
+  "link": "https://github.com/scenario-labs/skills"
  }
 ]
