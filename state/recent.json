@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-06 01:52",
-  "pack": "Explainer",
-  "theme": "mint",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "llama.cpp: LLM inference in C/C++",
-  "link": "https://github.com/ggml-org/llama.cpp"
- },
- {
   "ts": "2026-12-07 01:54",
   "pack": "Terminal Ops",
   "theme": "forest",
@@ -947,5 +925,29 @@
   "kind": "tutorial",
   "headline": "jcode: High performance coding agent harness written in Rust, built for heavy mu",
   "link": "https://github.com/1jehuang/jcode"
+ },
+ {
+  "ts": "2026-12-22 02:09",
+  "pack": "Product Keynote",
+  "theme": "indigo",
+  "transition": "zoom",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "hook",
+   "reveal",
+   "stack",
+   "board",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Anthropic Updates Sonnet and Opus Models with Advanced 3D Capabilities",
+  "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "motion_refs": [
+   "daniel-mac8-306214",
+   "fanfulladev-063524",
+   "superalesha-970412"
+  ]
  }
 ]

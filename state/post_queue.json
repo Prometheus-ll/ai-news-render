@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 913074806
+ },
+ {
+  "video": "renders/output/2026-12-22-021045-0.mp4",
+  "caption": "Anthropic Releases Claude 5.6: The 3D Update\n\nAnthropic has upgraded its Claude Sonnet and Opus models to version 5.6. The update introduces 3D Build artifacts, allowing users to generate and export CAD-ready models from chat. Follow for daily AI news.\n\n#ai #anthropic #claude #3dmodeling #cad #tech #automation #futuretech",
+  "source_link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "headline": "Anthropic Updates Sonnet and Opus Models with Advanced 3D Capabilities",
+  "thumb": "renders/output/2026-12-22-021045-0.jpg",
+  "added": "2026-12-22 02:13",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 919038343
  }
 ]
