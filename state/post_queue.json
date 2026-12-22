@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 919038343
+ },
+ {
+  "video": "renders/output/2026-12-22-021612-1.mp4",
+  "caption": "Vibe-Trading: The Multi-Agent AI Floor for Your Terminal\n\nVibe-Trading is an MIT-licensed Python project that builds a professional-grade trading agent system. Use natural language to backtest strategies and simulate investment committees for free.\n\n#ai #github #opensource #python #trading #fintech #quant #algorithmictrading",
+  "source_link": "https://github.com/HKUDS/Vibe-Trading",
+  "headline": "Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+  "thumb": "renders/output/2026-12-22-021612-1.jpg",
+  "added": "2026-12-22 02:17",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 919054327
  }
 ]

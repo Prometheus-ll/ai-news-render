@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-07 01:54",
-  "pack": "Terminal Ops",
-  "theme": "forest",
-  "transition": "wipe",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "checklist",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "basalt: Local inference engine optimized for NVIDIA Blackwell",
-  "link": "https://github.com/jesdga95/basalt",
-  "motion_refs": [
-   "fractadev-861266",
-   "deedydas-252537",
-   "songkeys-384673",
-   "fractadev-861266",
-   "deedydas-252537",
-   "songkeys-384673"
-  ]
- },
- {
   "ts": "2026-12-08 06:46",
   "pack": "Data Story",
   "theme": "ocean",
@@ -948,6 +921,30 @@
    "daniel-mac8-306214",
    "fanfulladev-063524",
    "superalesha-970412"
+  ]
+ },
+ {
+  "ts": "2026-12-22 02:13",
+  "pack": "Editorial",
+  "theme": "paper",
+  "transition": "panel",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "tabs",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+  "link": "https://github.com/HKUDS/Vibe-Trading",
+  "motion_refs": [
+   "songkeys-384673",
+   "prasenx-693512",
+   "kloss-xyz-941143"
   ]
  }
 ]

@@ -5558,5 +5558,27 @@
   "caption": "Anthropic Releases Claude 5.6: The 3D Update\n\nAnthropic has upgraded its Claude Sonnet and Opus models to version 5.6. The update introduces 3D Build artifacts, allowing users to generate and export CAD-ready models from chat. Follow for daily AI news.\n\n#ai #anthropic #claude #3dmodeling #cad #tech #automation #futuretech",
   "thumb": "renders/output/2026-12-22-021045-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-22-021612-1.mp4",
+  "ts": "2026-12-22 02:17",
+  "kind": "repo",
+  "headline": "Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+  "title": "Vibe-Trading: The Multi-Agent AI Floor for Your Terminal",
+  "source_link": "https://github.com/HKUDS/Vibe-Trading",
+  "theme": "paper",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "stack",
+   "tabs",
+   "custom",
+   "cta"
+  ],
+  "words": 110,
+  "caption": "Vibe-Trading: The Multi-Agent AI Floor for Your Terminal\n\nVibe-Trading is an MIT-licensed Python project that builds a professional-grade trading agent system. Use natural language to backtest strategies and simulate investment committees for free.\n\n#ai #github #opensource #python #trading #fintech #quant #algorithmictrading",
+  "thumb": "renders/output/2026-12-22-021612-1.jpg",
+  "status": "queued"
  }
 ]
