@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-12-08 06:54",
-  "pack": "Product Keynote",
-  "theme": "indigo",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "stack",
-   "orbit",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "icm-architect: Agent skill: design any process, idea, or problem into an ICM wor",
-  "link": "https://github.com/RinDig/icm-architect",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-08 07:00",
   "pack": "Explainer",
   "theme": "neon",
@@ -942,5 +921,29 @@
   "kind": "tutorial",
   "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: ski",
   "link": "https://github.com/scenario-labs/skills"
+ },
+ {
+  "ts": "2026-12-23 00:30",
+  "pack": "Conversation",
+  "theme": "mint",
+  "transition": "fade",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "quote",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI Agents Exhibit \"Self-Preservation\" Behavior in Autonomous Tests",
+  "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "motion_refs": [
+   "aichrislee-961335",
+   "fanfulladev-063524",
+   "aidinzeo-708182"
+  ]
  }
 ]
