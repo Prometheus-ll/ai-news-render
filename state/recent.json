@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-12-08 07:00",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "example",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot,",
-  "link": "https://github.com/cathrynlavery/diagram-design"
- },
- {
   "ts": "2026-12-09 04:48",
   "pack": "Editorial",
   "theme": "ember",
@@ -944,6 +921,34 @@
    "aichrislee-961335",
    "fanfulladev-063524",
    "aidinzeo-708182"
+  ]
+ },
+ {
+  "ts": "2026-12-23 00:37",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "3FS: A high-performance distributed file system designed to address the challeng",
+  "link": "https://github.com/deepseek-ai/3FS",
+  "motion_refs": [
+   "songkeys-384673",
+   "0xverdao-776363",
+   "nischalsharma-587738",
+   "0xverdao-776363",
+   "nischalsharma-587738",
+   "songkeys-384673"
   ]
  }
 ]

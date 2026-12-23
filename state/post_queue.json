@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 924815208
+ },
+ {
+  "video": "renders/output/2026-12-23-003846-1.mp4",
+  "caption": "DeepSeek 3FS: The High-Performance Storage Behind AI\n\nDeepSeek has released 3FS, a massive distributed file system designed for AI training and inference. It delivers terabytes of bandwidth for large-scale model workloads. Follow for daily AI infrastructure news.\n\n#ai #opensource #github #deepseek #storage #distributedsystems #machinelearning #devops",
+  "source_link": "https://github.com/deepseek-ai/3FS",
+  "headline": "3FS: A high-performance distributed file system designed to address the challenges of AI training and inferenc",
+  "thumb": "renders/output/2026-12-23-003846-1.jpg",
+  "added": "2026-12-23 00:41",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 924835845
  }
 ]
