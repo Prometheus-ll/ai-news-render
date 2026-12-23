@@ -5550,7 +5550,15 @@
   "words": 93,
   "caption": "AG-UI: The Open Protocol for AI Agent Frontends\n\nStop writing custom wiring for every AI agent. AG-UI is an MIT-licensed protocol that standardizes how agents interact with users in any application.\n\n#ai #opensource #github #typescript #aiagents #frontend #coding #softwaredevelopment",
   "thumb": "renders/output/2026-12-20-234121-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-23 15:31",
+  "fb_id": "1178107895002621",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1178107895002621"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-20-234409-2.mp4",
