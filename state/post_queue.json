@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-27-025715-0.mp4",
-  "caption": "Why Nvidia Just Paused AI Shipments to Southeast Asia\n\nNvidia has paused AI server shipments to key Southeast Asian hubs to prevent unauthorized access by China. This move signals a major escalation in global export controls. Follow for more daily AI news.\n\n#ai #nvidia #chips #geopolitics #china #tech #supplychain #breaking",
-  "source_link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "headline": "Nvidia Halts AI Chip Shipments to Southeast Asia Over China Concerns",
-  "thumb": "renders/output/2026-11-27-025715-0.jpg",
-  "added": "2026-11-27 02:59",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1083695958048574",
-    "at": "2026-11-28 03:31"
-   }
-  },
-  "posted_at": "2026-11-28 03:31",
-  "fb_id": "1083695958048574"
- },
- {
   "video": "renders/output/2026-11-27-030041-2.mp4",
   "caption": "How to automate multi-platform publishing with Maitian\n\nLearn how to use Maitian to manage Bilibili, TikTok, YouTube, and more from a single open-source dashboard. This tool automates your content workflow and tracks all your data in one place. Follow for more daily AI tools!\n\n#tutorial #opensource #automation #creatortools #socialmedia #maitian #github #workflow #python #javascript",
   "source_link": "https://github.com/CzzzzzzJ/mdldm-maitian",
@@ -1206,9 +1186,18 @@
   "headline": "Mistral Releases Two New Open Models to Challenge Global Dominance",
   "thumb": "renders/output/2026-12-20-233525-0.jpg",
   "added": "2026-12-20 23:38",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 913053374
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1885586612639898",
+    "at": "2026-12-23 09:52"
+   }
+  },
+  "posted_at": "2026-12-23 09:52",
+  "fb_id": "1885586612639898"
  },
  {
   "video": "renders/output/2026-12-20-234121-1.mp4",
