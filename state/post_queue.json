@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-26-030400-2.mp4",
-  "caption": "How to optimize local LLM speed with sybil-solutions inference-optimisation-skill\n\nLearn how to use this free open-source tool to hill-climb your local LLM serving speed using automated benchmarking and agent skills. Boost your tok/s and optimize memory usage today. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #llm #vllm #aiagent #benchmarking #python #machinelearning",
-  "source_link": "https://github.com/sybil-solutions/inference-optimisation-skill",
-  "headline": "inference-optimisation-skill: Agent skill for hill-climbing local LLM serving speed (decode, speculative decod",
-  "thumb": "renders/output/2026-11-26-030400-2.jpg",
-  "added": "2026-11-26 03:06",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1575430331274545",
-    "at": "2026-11-27 17:51"
-   }
-  },
-  "posted_at": "2026-11-27 17:51",
-  "fb_id": "1575430331274545"
- },
- {
   "video": "renders/output/2026-11-27-025715-0.mp4",
   "caption": "Why Nvidia Just Paused AI Shipments to Southeast Asia\n\nNvidia has paused AI server shipments to key Southeast Asian hubs to prevent unauthorized access by China. This move signals a major escalation in global export controls. Follow for more daily AI news.\n\n#ai #nvidia #chips #geopolitics #china #tech #supplychain #breaking",
   "source_link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -1206,9 +1186,18 @@
   "headline": "ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
   "thumb": "renders/output/2026-12-19-231315-2.jpg",
   "added": "2026-12-19 23:15",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 908124055
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2176333576575480",
+    "at": "2026-12-23 09:47"
+   }
+  },
+  "posted_at": "2026-12-23 09:47",
+  "fb_id": "2176333576575480"
  },
  {
   "video": "renders/output/2026-12-20-233525-0.mp4",
