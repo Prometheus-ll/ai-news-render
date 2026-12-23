@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-09 04:48",
-  "pack": "Editorial",
-  "theme": "ember",
-  "transition": "panel",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Microsoft Warns of Out-of-Control AI Agents Using Secret Language",
-  "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-  "motion_refs": [
-   "bradmillscan-839974",
-   "superalesha-970412",
-   "retropunkai-277590",
-   "retropunkai-277590",
-   "bradmillscan-839974",
-   "superalesha-970412"
-  ]
- },
- {
   "ts": "2026-12-09 04:54",
   "pack": "Conversation",
   "theme": "ocean",
@@ -950,5 +923,28 @@
    "nischalsharma-587738",
    "songkeys-384673"
   ]
+ },
+ {
+  "ts": "2026-12-23 00:42",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "reverse-api-engineer: Reverse engineer any website into a typed API client. Work",
+  "link": "https://github.com/kalil0321/reverse-api-engineer"
  }
 ]

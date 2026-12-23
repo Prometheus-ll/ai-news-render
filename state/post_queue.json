@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 924835845
+ },
+ {
+  "video": "renders/output/2026-12-23-004218-2.mp4",
+  "caption": "How to turn any website into a typed API client with Reverse API Engineer\n\nStop manual scraping and turn any website into a working API client automatically. This open-source tool uses AI to reverse engineer network traffic for you. Follow for more daily AI tools!\n\n#tutorial #opensource #howto #python #coding #automation #ai #webscraping",
+  "source_link": "https://github.com/kalil0321/reverse-api-engineer",
+  "headline": "reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cur",
+  "thumb": "renders/output/2026-12-23-004218-2.jpg",
+  "added": "2026-12-23 00:44",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 924847563
  }
 ]

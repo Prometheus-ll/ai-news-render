@@ -5675,5 +5675,31 @@
   "caption": "DeepSeek 3FS: The High-Performance Storage Behind AI\n\nDeepSeek has released 3FS, a massive distributed file system designed for AI training and inference. It delivers terabytes of bandwidth for large-scale model workloads. Follow for daily AI infrastructure news.\n\n#ai #opensource #github #deepseek #storage #distributedsystems #machinelearning #devops",
   "thumb": "renders/output/2026-12-23-003846-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-23-004218-2.mp4",
+  "ts": "2026-12-23 00:44",
+  "kind": "tutorial",
+  "headline": "reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cur",
+  "title": "How to turn any website into a typed API client with Reverse API Engineer",
+  "source_link": "https://github.com/kalil0321/reverse-api-engineer",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 165,
+  "caption": "How to turn any website into a typed API client with Reverse API Engineer\n\nStop manual scraping and turn any website into a working API client automatically. This open-source tool uses AI to reverse engineer network traffic for you. Follow for more daily AI tools!\n\n#tutorial #opensource #howto #python #coding #automation #ai #webscraping",
+  "thumb": "renders/output/2026-12-23-004218-2.jpg",
+  "status": "queued"
  }
 ]
