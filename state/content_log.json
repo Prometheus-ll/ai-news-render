@@ -5747,5 +5747,27 @@
   "caption": "OpenAI Unveils GPT-Ada: The Next Frontier Model\n\nOpenAI has launched the Voyager program to test its powerful new GPT-Ada model with partners like AMD and Shopify. Early tests show the model solving complex chip design and cutting hardware costs by 72 percent. Follow for daily AI news.\n\n#ai #openai #gptada #voyager #llm #amd #tech #future",
   "thumb": "renders/output/2026-12-24-002509-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-24-003028-1.mp4",
+  "ts": "2026-12-24 00:32",
+  "kind": "repo",
+  "headline": "RuView: \u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and ",
+  "title": "WiFi X-Ray Vision: RuView turns signals into data",
+  "source_link": "https://github.com/ruvnet/RuView",
+  "theme": "neon",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "monitor",
+   "bignumber",
+   "custom",
+   "cta"
+  ],
+  "words": 107,
+  "caption": "WiFi X-Ray Vision: RuView turns signals into data\n\nRuView turns commodity WiFi into spatial intelligence, allowing you to track movement and vitals through walls without cameras. This open-source project works with ESP32 nodes and major smart home ecosystems. Follow for daily AI news.\n\n#ai #opensource #github #smarthome #iot #privacy #rust #coding #tech",
+  "thumb": "renders/output/2026-12-24-003028-1.jpg",
+  "status": "queued"
  }
 ]

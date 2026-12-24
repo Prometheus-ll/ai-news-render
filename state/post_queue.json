@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 931348254
+ },
+ {
+  "video": "renders/output/2026-12-24-003028-1.mp4",
+  "caption": "WiFi X-Ray Vision: RuView turns signals into data\n\nRuView turns commodity WiFi into spatial intelligence, allowing you to track movement and vitals through walls without cameras. This open-source project works with ESP32 nodes and major smart home ecosystems. Follow for daily AI news.\n\n#ai #opensource #github #smarthome #iot #privacy #rust #coding #tech",
+  "source_link": "https://github.com/ruvnet/RuView",
+  "headline": "RuView: \u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and ",
+  "thumb": "renders/output/2026-12-24-003028-1.jpg",
+  "added": "2026-12-24 00:32",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 931367994
  }
 ]

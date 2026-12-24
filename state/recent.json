@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-12-09 05:00",
-  "pack": "Explainer",
-  "theme": "signal",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "path",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it f",
-  "link": "https://github.com/rohitg00/ai-engineering-from-scratch"
- },
- {
   "ts": "2026-12-10 08:59",
   "pack": "Systems Map",
   "theme": "forest",
@@ -939,5 +916,29 @@
   "headline": "OpenAI Seeks Partners to Test Powerful New 'GPT-Ada' Model",
   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-24 00:28",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "monitor",
+   "bignumber",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "RuView: \u03c0 RuView turns commodity WiFi signals into real-time spatial intelligenc",
+  "link": "https://github.com/ruvnet/RuView",
+  "motion_refs": [
+   "koushikde-937635",
+   "diamai-157697",
+   "daniel-mac8-306214"
+  ]
  }
 ]
