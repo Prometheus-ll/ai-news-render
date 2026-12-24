@@ -5613,7 +5613,15 @@
   "words": 129,
   "caption": "Anthropic Releases Claude 5.6: The 3D Update\n\nAnthropic has upgraded its Claude Sonnet and Opus models to version 5.6. The update introduces 3D Build artifacts, allowing users to generate and export CAD-ready models from chat. Follow for daily AI news.\n\n#ai #anthropic #claude #3dmodeling #cad #tech #automation #futuretech",
   "thumb": "renders/output/2026-12-22-021045-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-24 10:12",
+  "fb_id": "1605425511625470",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1605425511625470"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-22-021612-1.mp4",
