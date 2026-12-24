@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-10 08:59",
-  "pack": "Systems Map",
-  "theme": "forest",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "cycle",
-   "stack",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "hindsight: Hindsight: Agent Memory That Learns",
-  "link": "https://github.com/hindsightai/hindsight",
-  "motion_refs": [
-   "leanzubrezki-766171",
-   "aiaircle34052-950750",
-   "zigapoto-942208"
-  ]
- },
- {
   "ts": "2026-12-10 09:06",
   "pack": "Explainer",
   "theme": "ember",
@@ -940,5 +916,28 @@
    "diamai-157697",
    "daniel-mac8-306214"
   ]
+ },
+ {
+  "ts": "2026-12-24 00:33",
+  "pack": "Explainer",
+  "theme": "mint",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "example",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "ui-ux-pro-max-skill: An AI skill that provides design intelligence for building ",
+  "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
  }
 ]

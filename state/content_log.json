@@ -5769,5 +5769,31 @@
   "caption": "WiFi X-Ray Vision: RuView turns signals into data\n\nRuView turns commodity WiFi into spatial intelligence, allowing you to track movement and vitals through walls without cameras. This open-source project works with ESP32 nodes and major smart home ecosystems. Follow for daily AI news.\n\n#ai #opensource #github #smarthome #iot #privacy #rust #coding #tech",
   "thumb": "renders/output/2026-12-24-003028-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-24-003311-2.mp4",
+  "ts": "2026-12-24 00:35",
+  "kind": "tutorial",
+  "headline": "ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across mult",
+  "title": "How to install UI UX Pro Max Skill for AI Agents",
+  "source_link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "theme": "mint",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "example",
+   "stats",
+   "cta"
+  ],
+  "words": 126,
+  "caption": "How to install UI UX Pro Max Skill for AI Agents\n\nLearn how to add pro-level design intelligence to your AI coding assistants for free. Follow our step-by-step guide to install this massive open-source library.\n\n#tutorial #opensource #howto #uidesign #uxdesign #python #cursorai #claude #webdev #coding",
+  "thumb": "renders/output/2026-12-24-003311-2.jpg",
+  "status": "queued"
  }
 ]

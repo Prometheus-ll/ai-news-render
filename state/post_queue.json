@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 931367994
+ },
+ {
+  "video": "renders/output/2026-12-24-003311-2.mp4",
+  "caption": "How to install UI UX Pro Max Skill for AI Agents\n\nLearn how to add pro-level design intelligence to your AI coding assistants for free. Follow our step-by-step guide to install this massive open-source library.\n\n#tutorial #opensource #howto #uidesign #uxdesign #python #cursorai #claude #webdev #coding",
+  "source_link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "headline": "ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across mult",
+  "thumb": "renders/output/2026-12-24-003311-2.jpg",
+  "added": "2026-12-24 00:35",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 931377760
  }
 ]
