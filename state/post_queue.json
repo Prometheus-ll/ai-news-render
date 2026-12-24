@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 924847563
+ },
+ {
+  "video": "renders/output/2026-12-24-002509-0.mp4",
+  "caption": "OpenAI Unveils GPT-Ada: The Next Frontier Model\n\nOpenAI has launched the Voyager program to test its powerful new GPT-Ada model with partners like AMD and Shopify. Early tests show the model solving complex chip design and cutting hardware costs by 72 percent. Follow for daily AI news.\n\n#ai #openai #gptada #voyager #llm #amd #tech #future",
+  "source_link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "headline": "OpenAI Seeks Partners to Test Powerful New 'GPT-Ada' Model",
+  "thumb": "renders/output/2026-12-24-002509-0.jpg",
+  "added": "2026-12-24 00:28",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 931348254
  }
 ]

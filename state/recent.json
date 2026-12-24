@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-09 04:54",
-  "pack": "Conversation",
-  "theme": "ocean",
-  "transition": "fade",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "hubmap",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "ruflo: \ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coo",
-  "link": "https://github.com/ruvnet/ruflo",
-  "motion_refs": [
-   "shengtang135754-900065",
-   "daniel-mac8-306214",
-   "zigapoto-942208",
-   "shengtang135754-900065",
-   "zigapoto-942208",
-   "daniel-mac8-306214"
-  ]
- },
- {
   "ts": "2026-12-09 05:00",
   "pack": "Explainer",
   "theme": "signal",
@@ -946,5 +919,25 @@
   "kind": "tutorial",
   "headline": "reverse-api-engineer: Reverse engineer any website into a typed API client. Work",
   "link": "https://github.com/kalil0321/reverse-api-engineer"
+ },
+ {
+  "ts": "2026-12-24 00:22",
+  "pack": "Playbook Steps",
+  "theme": "signal",
+  "transition": "wipe",
+  "angle": "before vs after",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "phases",
+   "checklist",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "OpenAI Seeks Partners to Test Powerful New 'GPT-Ada' Model",
+  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "motion_refs": []
  }
 ]
