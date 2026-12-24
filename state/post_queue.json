@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-28-024442-0.mp4",
-  "caption": "State AGs Block Character.AI from Selling 21 Million User Chats\n\n42 state attorneys general are fighting to stop Character.AI from selling private chat logs during bankruptcy. The data includes sensitive info from over 2 million minors. Follow for daily AI privacy updates.\n\n#ai #characterai #privacy #databreach #legal #tech #security #ainews",
-  "source_link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "headline": "State AGs Block Character.AI from Auctioning 21 Million Private User Chats",
-  "thumb": "renders/output/2026-11-28-024442-0.jpg",
-  "added": "2026-11-28 02:48",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1847359846291257",
-    "at": "2026-11-28 16:38"
-   }
-  },
-  "posted_at": "2026-11-28 16:38",
-  "fb_id": "1847359846291257"
- },
- {
   "video": "renders/output/2026-11-28-025143-1.mp4",
   "caption": "Teach Your AI Agent to Manage Your Obsidian Vault\n\nLearn how to connect Claude, ChatGPT, and Cursor to your Obsidian vault using this viral open-source project. This MIT-licensed tool allows agents to edit Markdown and JSON Canvas files directly. Follow for daily AI news.\n\n#ai #obsidian #opensource #github #productivity #llm #claude #chatgpt",
   "source_link": "https://github.com/obsidianmd/obsidian-skills",
@@ -1206,9 +1186,18 @@
   "headline": "jcode: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
   "thumb": "renders/output/2026-12-20-234409-2.jpg",
   "added": "2026-12-20 23:45",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 913074806
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1524641913186997",
+    "at": "2026-12-24 10:03"
+   }
+  },
+  "posted_at": "2026-12-24 10:03",
+  "fb_id": "1524641913186997"
  },
  {
   "video": "renders/output/2026-12-22-021045-0.mp4",
