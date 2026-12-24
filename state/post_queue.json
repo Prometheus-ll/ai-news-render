@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-28-025521-2.mp4",
-  "caption": "How to run the tiny 100% Assembly LLM engine: llm.asm\n\nLearn how to run llm.asm, a project featuring an LLM inference engine and OS written entirely in NASM assembly. No C, no dependencies, just pure performance. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #assembly #nasm #machinelearning #lowlevel #coding #aiquantum",
-  "source_link": "https://github.com/alesha-pro/llm.asm",
-  "headline": "llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with ",
-  "thumb": "renders/output/2026-11-28-025521-2.jpg",
-  "added": "2026-11-28 02:57",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1578031117495550",
-    "at": "2026-11-29 11:50"
-   }
-  },
-  "posted_at": "2026-11-29 11:50",
-  "fb_id": "1578031117495550"
- },
- {
   "video": "renders/output/2026-11-29-011749-0.mp4",
   "caption": "OpenAI Sues Apple: The AI Hardware War Begins\n\nOpenAI has filed a major countersuit against Apple, accusing the tech giant of vendor intimidation and talent blockades. The legal battle marks a sharp turn in their relationship. Follow for more AI industry updates.\n\n#ai #openai #apple #techlaw #siri #chatgpt #tech #hardware #innovation",
   "source_link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -1206,9 +1186,18 @@
   "headline": "Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
   "thumb": "renders/output/2026-12-22-021612-1.jpg",
   "added": "2026-12-22 02:17",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 919054327
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1461125629521969",
+    "at": "2026-12-24 15:26"
+   }
+  },
+  "posted_at": "2026-12-24 15:26",
+  "fb_id": "1461125629521969"
  },
  {
   "video": "renders/output/2026-12-22-021818-2.mp4",
