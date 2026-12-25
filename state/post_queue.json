@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 937532564
+ },
+ {
+  "video": "renders/output/2026-12-25-002533-1.mp4",
+  "caption": "Build your own AI agents with Pi: The 129k star toolkit\n\nPi is a minimal and extensible AI agent harness that lets you build custom workflows with ease. This open-source TypeScript project is taking over GitHub with its unified LLM API and coding CLI. Follow for daily AI news.\n\n#ai #opensource #github #typescript #coding #developers #automation #codingagent",
+  "source_link": "https://github.com/earendil-works/pi",
+  "headline": "pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "thumb": "renders/output/2026-12-25-002533-1.jpg",
+  "added": "2026-12-25 00:29",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 937563507
  }
 ]

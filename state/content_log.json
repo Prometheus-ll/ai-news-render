@@ -5841,5 +5841,28 @@
   "caption": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans\n\nOpenAI CEO Sam Altman warns that AI models now outsmart humans in key ways. He is proposing a federal agency to regulate the most capable frontier labs and prevent catastrophic risks. Follow for daily AI news.\n\n#ai #openai #samaltman #politics #techreg #futureofai #innovation #federalagency",
   "thumb": "renders/output/2026-12-25-001824-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-25-002533-1.mp4",
+  "ts": "2026-12-25 00:29",
+  "kind": "repo",
+  "headline": "pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "title": "Build your own AI agents with Pi: The 129k star toolkit",
+  "source_link": "https://github.com/earendil-works/pi",
+  "theme": "signal",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "bignumber",
+   "stack",
+   "custom",
+   "cta"
+  ],
+  "words": 108,
+  "caption": "Build your own AI agents with Pi: The 129k star toolkit\n\nPi is a minimal and extensible AI agent harness that lets you build custom workflows with ease. This open-source TypeScript project is taking over GitHub with its unified LLM API and coding CLI. Follow for daily AI news.\n\n#ai #opensource #github #typescript #coding #developers #automation #codingagent",
+  "thumb": "renders/output/2026-12-25-002533-1.jpg",
+  "status": "queued"
  }
 ]

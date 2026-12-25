@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-11 10:31",
-  "pack": "Playbook Steps",
-  "theme": "paper",
-  "transition": "wipe",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "stack",
-   "custom",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Con",
-  "link": "https://github.com/MiniMax-AI/minimax-code",
-  "motion_refs": [
-   "wozu-co-893062",
-   "yanliudesign-839698",
-   "fleyta88-443662"
-  ]
- },
- {
   "ts": "2026-12-12 10:32",
   "pack": "Alert Room",
   "theme": "neon",
@@ -943,6 +919,31 @@
    "retropunkai-277590",
    "nummanali-340931",
    "dimoff2000-260969"
+  ]
+ },
+ {
+  "ts": "2026-12-25 00:21",
+  "pack": "Data Story",
+  "theme": "signal",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "bignumber",
+   "stack",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "link": "https://github.com/earendil-works/pi",
+  "motion_refs": [
+   "charlesmendez-476517",
+   "fleyta88-443662",
+   "lepadev-475414"
   ]
  }
 ]
