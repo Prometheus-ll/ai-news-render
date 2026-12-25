@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 937563507
+ },
+ {
+  "video": "renders/output/2026-12-25-002938-2.mp4",
+  "caption": "How to control AI coding agents from your phone and PC with T3 Code\n\nLearn how to install and run T3 Code, the ultimate open-source control plane for coding agents like Claude Code and Codex. Control your dev workflow from any device. Follow for daily AI tools!\n\n#tutorial #opensource #howto #aicoding #claude #codingtools #github #developer",
+  "source_link": "https://github.com/pingdotgg/t3code",
+  "headline": "t3code: The best way to control Claude Code, Codex and more from any computer or phone",
+  "thumb": "renders/output/2026-12-25-002938-2.jpg",
+  "added": "2026-12-25 00:31",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 937571645
  }
 ]

@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-12 10:32",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "alert",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Google Chrome Integrates Automated AI Skills via Gemini",
-  "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  "motion_refs": [
-   "wani-shola-459278",
-   "nolkeeg-635633",
-   "deedydas-407965"
-  ]
- },
- {
   "ts": "2026-12-12 10:38",
   "pack": "Terminal Ops",
   "theme": "forest",
@@ -945,5 +921,27 @@
    "fleyta88-443662",
    "lepadev-475414"
   ]
+ },
+ {
+  "ts": "2026-12-25 00:29",
+  "pack": "Explainer",
+  "theme": "neon",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "t3code: The best way to control Claude Code, Codex and more from any computer or",
+  "link": "https://github.com/pingdotgg/t3code"
  }
 ]

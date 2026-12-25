@@ -5864,5 +5864,30 @@
   "caption": "Build your own AI agents with Pi: The 129k star toolkit\n\nPi is a minimal and extensible AI agent harness that lets you build custom workflows with ease. This open-source TypeScript project is taking over GitHub with its unified LLM API and coding CLI. Follow for daily AI news.\n\n#ai #opensource #github #typescript #coding #developers #automation #codingagent",
   "thumb": "renders/output/2026-12-25-002533-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-25-002938-2.mp4",
+  "ts": "2026-12-25 00:31",
+  "kind": "tutorial",
+  "headline": "t3code: The best way to control Claude Code, Codex and more from any computer or phone",
+  "title": "How to control AI coding agents from your phone and PC with T3 Code",
+  "source_link": "https://github.com/pingdotgg/t3code",
+  "theme": "neon",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 150,
+  "caption": "How to control AI coding agents from your phone and PC with T3 Code\n\nLearn how to install and run T3 Code, the ultimate open-source control plane for coding agents like Claude Code and Codex. Control your dev workflow from any device. Follow for daily AI tools!\n\n#tutorial #opensource #howto #aicoding #claude #codingtools #github #developer",
+  "thumb": "renders/output/2026-12-25-002938-2.jpg",
+  "status": "queued"
  }
 ]
