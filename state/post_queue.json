@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-29-011749-0.mp4",
-  "caption": "OpenAI Sues Apple: The AI Hardware War Begins\n\nOpenAI has filed a major countersuit against Apple, accusing the tech giant of vendor intimidation and talent blockades. The legal battle marks a sharp turn in their relationship. Follow for more AI industry updates.\n\n#ai #openai #apple #techlaw #siri #chatgpt #tech #hardware #innovation",
-  "source_link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-  "headline": "OpenAI Countersues Apple Over Alleged Vendor Intimidation",
-  "thumb": "renders/output/2026-11-29-011749-0.jpg",
-  "added": "2026-11-29 01:22",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1822796902328657",
-    "at": "2026-11-29 16:44"
-   }
-  },
-  "posted_at": "2026-11-29 16:44",
-  "fb_id": "1822796902328657"
- },
- {
   "video": "renders/output/2026-11-29-012504-1.mp4",
   "caption": "This AI Works Even If the World Goes Dark\n\nLastbook is a trending open-source library that provides AI, maps, and survival guides entirely offline. This MIT-licensed project ensures critical knowledge is always available on your device. Follow for daily AI news.\n\n#ai #opensource #github #survival #offlineai #coding #privacy #lastbook",
   "source_link": "https://github.com/Immortal-Protocols/lastbook",
@@ -1206,9 +1186,18 @@
   "headline": "skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model,",
   "thumb": "renders/output/2026-12-22-021818-2.jpg",
   "added": "2026-12-22 02:20",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 919062184
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2211259812804716",
+    "at": "2026-12-25 10:10"
+   }
+  },
+  "posted_at": "2026-12-25 10:10",
+  "fb_id": "2211259812804716"
  },
  {
   "video": "renders/output/2026-12-23-003317-0.mp4",
