@@ -5819,5 +5819,27 @@
   "caption": "How to install UI UX Pro Max Skill for AI Agents\n\nLearn how to add pro-level design intelligence to your AI coding assistants for free. Follow our step-by-step guide to install this massive open-source library.\n\n#tutorial #opensource #howto #uidesign #uxdesign #python #cursorai #claude #webdev #coding",
   "thumb": "renders/output/2026-12-24-003311-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-25-001824-0.mp4",
+  "ts": "2026-12-25 00:21",
+  "kind": "news",
+  "headline": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans",
+  "title": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans",
+  "source_link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "theme": "forest",
+  "angle": "the big question",
+  "scenes": [
+   "hook",
+   "board",
+   "terminal",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 100,
+  "caption": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans\n\nOpenAI CEO Sam Altman warns that AI models now outsmart humans in key ways. He is proposing a federal agency to regulate the most capable frontier labs and prevent catastrophic risks. Follow for daily AI news.\n\n#ai #openai #samaltman #politics #techreg #futureofai #innovation #federalagency",
+  "thumb": "renders/output/2026-12-25-001824-0.jpg",
+  "status": "queued"
  }
 ]

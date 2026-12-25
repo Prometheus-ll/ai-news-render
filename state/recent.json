@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-10 09:06",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "agent-beacon: The cross-harness, self-improving memory layer for AI agents. Join",
-  "link": "https://github.com/Asymptote-Labs/agent-beacon"
- },
- {
   "ts": "2026-12-11 10:31",
   "pack": "Playbook Steps",
   "theme": "paper",
@@ -939,5 +917,32 @@
   "kind": "tutorial",
   "headline": "ui-ux-pro-max-skill: An AI skill that provides design intelligence for building ",
   "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
+ {
+  "ts": "2026-12-25 00:15",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "the big question",
+  "hook": null,
+  "scenes": [
+   "hook",
+   "board",
+   "terminal",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans",
+  "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "motion_refs": [
+   "dimoff2000-260969",
+   "nummanali-340931",
+   "retropunkai-277590",
+   "retropunkai-277590",
+   "nummanali-340931",
+   "dimoff2000-260969"
+  ]
  }
 ]

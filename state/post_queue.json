@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 931377760
+ },
+ {
+  "video": "renders/output/2026-12-25-001824-0.mp4",
+  "caption": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans\n\nOpenAI CEO Sam Altman warns that AI models now outsmart humans in key ways. He is proposing a federal agency to regulate the most capable frontier labs and prevent catastrophic risks. Follow for daily AI news.\n\n#ai #openai #samaltman #politics #techreg #futureofai #innovation #federalagency",
+  "source_link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "headline": "Sam Altman Calls for Federal AI Agency as Models Outsmart Humans",
+  "thumb": "renders/output/2026-12-25-001824-0.jpg",
+  "added": "2026-12-25 00:21",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 937532564
  }
 ]
