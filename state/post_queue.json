@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-30-015754-0.mp4",
-  "caption": "New York Imposes 5-Year Ban on AI-Powered Toys\n\nNew York has enacted a historic five-year ban on AI chatbot toys following safety reports. Governor Hochul cited risks to privacy and emotional development. Follow for more AI news.\n\n#ai #aitoys #newyork #technews #privacy #aisafety #parenting #techlaw",
-  "source_link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-  "headline": "New York Imposes 5-Year Ban on AI-Powered Toys for Children",
-  "thumb": "renders/output/2026-11-30-015754-0.jpg",
-  "added": "2026-11-30 02:00",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1687896139458175",
-    "at": "2026-12-01 04:13"
-   }
-  },
-  "posted_at": "2026-12-01 04:13",
-  "fb_id": "1687896139458175"
- },
- {
   "video": "renders/output/2026-11-30-020404-1.mp4",
   "caption": "How to use Claude Trading Skills for smarter equity investing\n\nLearn how to use Claude Trading Skills to automate your market analysis and risk management. This MIT-licensed repo is perfect for individual investors who want a disciplined trading process. Follow for daily AI news.\n\n#ai #trading #opensource #github #claude #investing #fintech #stockmarket",
   "source_link": "https://github.com/tradermonty/claude-trading-skills",
@@ -1206,9 +1186,18 @@
   "headline": "reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cur",
   "thumb": "renders/output/2026-12-23-004218-2.jpg",
   "added": "2026-12-23 00:44",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 924847563
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1373900364800622",
+    "at": "2026-12-26 09:41"
+   }
+  },
+  "posted_at": "2026-12-26 09:41",
+  "fb_id": "1373900364800622"
  },
  {
   "video": "renders/output/2026-12-24-002509-0.mp4",
