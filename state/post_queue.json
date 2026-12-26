@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 937571645
+ },
+ {
+  "video": "renders/output/2026-12-26-000204-0.mp4",
+  "caption": "Anthropic is Now the World's First Agent-Led Corporation\n\nAnthropic has become the world's first AI lab primarily operated by tens of thousands of autonomous agents. Human employees report struggling to keep pace with the massive scale of internal AI operations. Follow for daily AI news.\n\n#ai #anthropic #aiagents #futureofwork #techai #autonomous #machinelearning #aisafety",
+  "source_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "headline": "Inside Anthropic: The First Publicly Traded AI Company Now Run by Tens of Thousands of Agents",
+  "thumb": "renders/output/2026-12-26-000204-0.jpg",
+  "added": "2026-12-26 00:05",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 943454695
  }
 ]

@@ -5913,5 +5913,27 @@
   "caption": "How to control AI coding agents from your phone and PC with T3 Code\n\nLearn how to install and run T3 Code, the ultimate open-source control plane for coding agents like Claude Code and Codex. Control your dev workflow from any device. Follow for daily AI tools!\n\n#tutorial #opensource #howto #aicoding #claude #codingtools #github #developer",
   "thumb": "renders/output/2026-12-25-002938-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-26-000204-0.mp4",
+  "ts": "2026-12-26 00:05",
+  "kind": "news",
+  "headline": "Inside Anthropic: The First Publicly Traded AI Company Now Run by Tens of Thousands of Agents",
+  "title": "Anthropic is Now the World's First Agent-Led Corporation",
+  "source_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "theme": "mint",
+  "angle": "behind the scenes",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "orbit",
+   "cta"
+  ],
+  "words": 111,
+  "caption": "Anthropic is Now the World's First Agent-Led Corporation\n\nAnthropic has become the world's first AI lab primarily operated by tens of thousands of autonomous agents. Human employees report struggling to keep pace with the massive scale of internal AI operations. Follow for daily AI news.\n\n#ai #anthropic #aiagents #futureofwork #techai #autonomous #machinelearning #aisafety",
+  "thumb": "renders/output/2026-12-26-000204-0.jpg",
+  "status": "queued"
  }
 ]
