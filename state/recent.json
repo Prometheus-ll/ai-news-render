@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-12 10:45",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "example",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "PraisonAI: Private AI agents for highly regulated teams, and for anyone who want",
-  "link": "https://github.com/MervinPraison/PraisonAI"
- },
- {
   "ts": "2026-12-13 08:36",
   "pack": "Data Story",
   "theme": "ocean",
@@ -942,6 +920,31 @@
    "moritzkremb-466494",
    "ivysparkleai-543294",
    "daniel-mac8-306214"
+  ]
+ },
+ {
+  "ts": "2026-12-26 00:05",
+  "pack": "Editorial",
+  "theme": "ember",
+  "transition": "panel",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "Horizon: \ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English ",
+  "link": "https://github.com/Thysrael/Horizon",
+  "motion_refs": [
+   "hugon001-609629",
+   "aiaircle34052-950750",
+   "kloss-xyz-941143"
   ]
  }
 ]

@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 943454695
+ },
+ {
+  "video": "renders/output/2026-12-26-000752-1.mp4",
+  "caption": "Build your own private AI-powered news radar with Horizon\n\nStop scrolling through endless noise and build a personalized news aggregator that actually understands your taste. This MIT-licensed tool uses AI to score, filter, and summarize the best of the web for you. Follow for more daily AI news.\n\n#ai #opensource #github #python #news #productivity #horizon #llm",
+  "source_link": "https://github.com/Thysrael/Horizon",
+  "headline": "Horizon: \ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+  "thumb": "renders/output/2026-12-26-000752-1.jpg",
+  "added": "2026-12-26 00:10",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 943473487
  }
 ]
