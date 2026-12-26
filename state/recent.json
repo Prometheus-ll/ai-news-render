@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-13 08:36",
-  "pack": "Data Story",
-  "theme": "ocean",
-  "transition": "slide",
-  "angle": "red flags",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "casefile",
-   "bignumber",
-   "monitor",
-   "watch",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Former OpenAI and Anthropic Insiders Push for Strict New AI Safety Laws",
-  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-13 08:43",
   "pack": "Product Keynote",
   "theme": "mint",
@@ -946,5 +926,27 @@
    "aiaircle34052-950750",
    "kloss-xyz-941143"
   ]
+ },
+ {
+  "ts": "2026-12-26 00:10",
+  "pack": "Explainer",
+  "theme": "ocean",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "dsh-TUI: DSH's officially top-recommended TUI plugin \u2014 high performance, low ove",
+  "link": "https://github.com/ccch1mneyyy/dsh-TUI"
  }
 ]

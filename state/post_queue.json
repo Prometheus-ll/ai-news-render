@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 943473487
+ },
+ {
+  "video": "renders/output/2026-12-26-001034-2.mp4",
+  "caption": "How to run dsh-TUI: The fastest terminal interface for DeepSeek\n\nLearn how to install and use dsh-TUI, the high-performance terminal UI for DeepSeek Harness. Get side-by-side diffs and agent teams in one command. Follow for daily AI tools.\n\n#tutorial #opensource #howto #deepseek #coding #terminal #developer #aiagent",
+  "source_link": "https://github.com/ccch1mneyyy/dsh-TUI",
+  "headline": "dsh-TUI: DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smoot",
+  "thumb": "renders/output/2026-12-26-001034-2.jpg",
+  "added": "2026-12-26 00:12",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 943482540
  }
 ]
