@@ -5802,7 +5802,15 @@
   "words": 110,
   "caption": "OpenAI Unveils GPT-Ada: The Next Frontier Model\n\nOpenAI has launched the Voyager program to test its powerful new GPT-Ada model with partners like AMD and Shopify. Early tests show the model solving complex chip design and cutting hardware costs by 72 percent. Follow for daily AI news.\n\n#ai #openai #gptada #voyager #llm #amd #tech #future",
   "thumb": "renders/output/2026-12-24-002509-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-26 09:49",
+  "fb_id": "4650145898538138",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "4650145898538138"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-24-003028-1.mp4",

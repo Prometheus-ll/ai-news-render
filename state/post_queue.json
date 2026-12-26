@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-30-020404-1.mp4",
-  "caption": "How to use Claude Trading Skills for smarter equity investing\n\nLearn how to use Claude Trading Skills to automate your market analysis and risk management. This MIT-licensed repo is perfect for individual investors who want a disciplined trading process. Follow for daily AI news.\n\n#ai #trading #opensource #github #claude #investing #fintech #stockmarket",
-  "source_link": "https://github.com/tradermonty/claude-trading-skills",
-  "headline": "claude-trading-skills: Claude Code skills for equity investors and traders \u2014 market analysis, technical charti",
-  "thumb": "renders/output/2026-11-30-020404-1.jpg",
-  "added": "2026-11-30 02:06",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2261789917736855",
-    "at": "2026-12-02 05:25"
-   }
-  },
-  "posted_at": "2026-12-02 05:25",
-  "fb_id": "2261789917736855"
- },
- {
   "video": "renders/output/2026-11-30-020709-2.mp4",
   "caption": "How to connect AI Agents to your frontend with AG-UI protocol\n\nLearn how to bridge AI agents and user interfaces using the open-source AG-UI protocol. This tutorial covers scaffolding a new app and setting up the backend server. Follow for more daily AI development tools!\n\n#tutorial #opensource #howto #aiagents #agui #typescript #python #coding",
   "source_link": "https://github.com/ag-ui-protocol/ag-ui",
@@ -1206,9 +1186,18 @@
   "headline": "OpenAI Seeks Partners to Test Powerful New 'GPT-Ada' Model",
   "thumb": "renders/output/2026-12-24-002509-0.jpg",
   "added": "2026-12-24 00:28",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 931348254
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "4650145898538138",
+    "at": "2026-12-26 09:49"
+   }
+  },
+  "posted_at": "2026-12-26 09:49",
+  "fb_id": "4650145898538138"
  },
  {
   "video": "renders/output/2026-12-24-003028-1.mp4",
