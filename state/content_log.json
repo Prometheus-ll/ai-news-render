@@ -6029,5 +6029,28 @@
   "caption": "Cloudflare Reports 3,000% Surge in AI-Powered Cyberattacks\n\nCloudflare has documented a massive spike in emergency calls as AI-powered hacking tools enable attackers to automate exploitation at scale. Follow for daily AI security updates.\n\n#ai #cybersecurity #cloudflare #hacking #infosec #tech  #ainews #security",
   "thumb": "renders/output/2026-12-26-234323-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-26-234913-1.mp4",
+  "ts": "2026-12-26 23:51",
+  "kind": "repo",
+  "headline": "agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole ",
+  "title": "Build full 2D games from a single prompt with agent-sprite-forge",
+  "source_link": "https://github.com/0x0funky/agent-sprite-forge",
+  "theme": "forest",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 93,
+  "caption": "Build full 2D games from a single prompt with agent-sprite-forge\n\nTurn simple prompts into professional 2D game assets and playable browser games with this viral open-source project. This Python-based tool handles everything from sprite animation to engine export. Follow for daily AI news.\n\n#ai #opensource #github #gamedev #python #pixelart #claude #grok #automation",
+  "thumb": "renders/output/2026-12-26-234913-1.jpg",
+  "status": "queued"
  }
 ]

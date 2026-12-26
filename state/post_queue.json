@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 949258522
+ },
+ {
+  "video": "renders/output/2026-12-26-234913-1.mp4",
+  "caption": "Build full 2D games from a single prompt with agent-sprite-forge\n\nTurn simple prompts into professional 2D game assets and playable browser games with this viral open-source project. This Python-based tool handles everything from sprite animation to engine export. Follow for daily AI news.\n\n#ai #opensource #github #gamedev #python #pixelart #claude #grok #automation",
+  "source_link": "https://github.com/0x0funky/agent-sprite-forge",
+  "headline": "agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole ",
+  "thumb": "renders/output/2026-12-26-234913-1.jpg",
+  "added": "2026-12-26 23:51",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 949279699
  }
 ]

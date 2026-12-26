@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-12-13 08:48",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "Game-Anything: Game-Anything: Play Games. Learn Anything",
-  "link": "https://github.com/HKUDS/Game-Anything"
- },
- {
   "ts": "2026-12-14 09:00",
   "pack": "Editorial",
   "theme": "paper",
@@ -943,6 +920,34 @@
    "bradmillscan-839974",
    "ilyapion-072443",
    "khlaseek-dsgner-877659"
+  ]
+ },
+ {
+  "ts": "2026-12-26 23:46",
+  "pack": "Systems Map",
+  "theme": "forest",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "agent-sprite-forge: Agent skills that turn a request into 2D game art: character",
+  "link": "https://github.com/0x0funky/agent-sprite-forge",
+  "motion_refs": [
+   "curieuxexplorer-408141",
+   "koushikde-937635",
+   "imryven-495965",
+   "imryven-495965",
+   "koushikde-937635",
+   "curieuxexplorer-408141"
   ]
  }
 ]
