@@ -5832,7 +5832,15 @@
   "words": 107,
   "caption": "WiFi X-Ray Vision: RuView turns signals into data\n\nRuView turns commodity WiFi into spatial intelligence, allowing you to track movement and vitals through walls without cameras. This open-source project works with ESP32 nodes and major smart home ecosystems. Follow for daily AI news.\n\n#ai #opensource #github #smarthome #iot #privacy #rust #coding #tech",
   "thumb": "renders/output/2026-12-24-003028-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-26 16:18",
+  "fb_id": "4792488244367353",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "4792488244367353"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-24-003311-2.mp4",

@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-11-30-020709-2.mp4",
-  "caption": "How to connect AI Agents to your frontend with AG-UI protocol\n\nLearn how to bridge AI agents and user interfaces using the open-source AG-UI protocol. This tutorial covers scaffolding a new app and setting up the backend server. Follow for more daily AI development tools!\n\n#tutorial #opensource #howto #aiagents #agui #typescript #python #coding",
-  "source_link": "https://github.com/ag-ui-protocol/ag-ui",
-  "headline": "ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-  "thumb": "renders/output/2026-11-30-020709-2.jpg",
-  "added": "2026-11-30 02:09",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1036354119512756",
-    "at": "2026-12-02 12:51"
-   }
-  },
-  "posted_at": "2026-12-02 12:51",
-  "fb_id": "1036354119512756"
- },
- {
   "video": "renders/output/2026-12-01-092913-0.mp4",
   "caption": "Amazon Challenges Google and Microsoft with AI-Native Productivity Suite\n\nAmazon launches AWS Quick to challenge the Microsoft and Google duopoly. The suite features proactive AI agents that can autonomously edit files and respond to feedback. Follow for daily AI news.\n\n#ai #amazon #aws #productivity #googleworkspace #microsoft365 #tech #agents #innovation",
   "source_link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
@@ -1206,9 +1186,18 @@
   "headline": "RuView: \u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and ",
   "thumb": "renders/output/2026-12-24-003028-1.jpg",
   "added": "2026-12-24 00:32",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 931367994
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "4792488244367353",
+    "at": "2026-12-26 16:18"
+   }
+  },
+  "posted_at": "2026-12-26 16:18",
+  "fb_id": "4792488244367353"
  },
  {
   "video": "renders/output/2026-12-24-003311-2.mp4",
