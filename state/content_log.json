@@ -6052,5 +6052,30 @@
   "caption": "Build full 2D games from a single prompt with agent-sprite-forge\n\nTurn simple prompts into professional 2D game assets and playable browser games with this viral open-source project. This Python-based tool handles everything from sprite animation to engine export. Follow for daily AI news.\n\n#ai #opensource #github #gamedev #python #pixelart #claude #grok #automation",
   "thumb": "renders/output/2026-12-26-234913-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-26-235148-2.mp4",
+  "ts": "2026-12-26 23:53",
+  "kind": "tutorial",
+  "headline": "openui: The Open Standard for Generative UI",
+  "title": "How to build streaming Generative UI with OpenUI",
+  "source_link": "https://github.com/thesysdev/openui",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 152,
+  "caption": "How to build streaming Generative UI with OpenUI\n\nLearn how to use thesysdev/openui to create apps that stream real UI components from LLMs. Follow for daily open-source AI tutorials.\n\n#tutorial #opensource #howto #generativeui #reactjs #typescript #ai #llm",
+  "thumb": "renders/output/2026-12-26-235148-2.jpg",
+  "status": "queued"
  }
 ]

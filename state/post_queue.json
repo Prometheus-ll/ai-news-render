@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 949279699
+ },
+ {
+  "video": "renders/output/2026-12-26-235148-2.mp4",
+  "caption": "How to build streaming Generative UI with OpenUI\n\nLearn how to use thesysdev/openui to create apps that stream real UI components from LLMs. Follow for daily open-source AI tutorials.\n\n#tutorial #opensource #howto #generativeui #reactjs #typescript #ai #llm",
+  "source_link": "https://github.com/thesysdev/openui",
+  "headline": "openui: The Open Standard for Generative UI",
+  "thumb": "renders/output/2026-12-26-235148-2.jpg",
+  "added": "2026-12-26 23:53",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 949287624
  }
 ]
