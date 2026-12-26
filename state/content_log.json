@@ -6007,5 +6007,27 @@
   "caption": "How to run dsh-TUI: The fastest terminal interface for DeepSeek\n\nLearn how to install and use dsh-TUI, the high-performance terminal UI for DeepSeek Harness. Get side-by-side diffs and agent teams in one command. Follow for daily AI tools.\n\n#tutorial #opensource #howto #deepseek #coding #terminal #developer #aiagent",
   "thumb": "renders/output/2026-12-26-001034-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-26-234323-0.mp4",
+  "ts": "2026-12-26 23:46",
+  "kind": "news",
+  "headline": "Cloudflare Reports 3,000% Surge in Cyberattacks Driven by AI Hacking",
+  "title": "Cloudflare Reports 3,000% Surge in AI-Powered Cyberattacks",
+  "source_link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "theme": "ocean",
+  "angle": "proof",
+  "scenes": [
+   "slam",
+   "board",
+   "bignumber",
+   "chat",
+   "custom",
+   "cta"
+  ],
+  "words": 105,
+  "caption": "Cloudflare Reports 3,000% Surge in AI-Powered Cyberattacks\n\nCloudflare has documented a massive spike in emergency calls as AI-powered hacking tools enable attackers to automate exploitation at scale. Follow for daily AI security updates.\n\n#ai #cybersecurity #cloudflare #hacking #infosec #tech  #ainews #security",
+  "thumb": "renders/output/2026-12-26-234323-0.jpg",
+  "status": "queued"
  }
 ]

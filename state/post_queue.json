@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 943482540
+ },
+ {
+  "video": "renders/output/2026-12-26-234323-0.mp4",
+  "caption": "Cloudflare Reports 3,000% Surge in AI-Powered Cyberattacks\n\nCloudflare has documented a massive spike in emergency calls as AI-powered hacking tools enable attackers to automate exploitation at scale. Follow for daily AI security updates.\n\n#ai #cybersecurity #cloudflare #hacking #infosec #tech  #ainews #security",
+  "source_link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "headline": "Cloudflare Reports 3,000% Surge in Cyberattacks Driven by AI Hacking",
+  "thumb": "renders/output/2026-12-26-234323-0.jpg",
+  "added": "2026-12-26 23:46",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 949258522
  }
 ]

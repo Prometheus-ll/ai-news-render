@@ -1,33 +1,5 @@
 [
  {
-  "ts": "2026-12-13 08:43",
-  "pack": "Product Keynote",
-  "theme": "mint",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "stack",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready",
-  "link": "https://github.com/CopilotKit/OpenBot",
-  "motion_refs": [
-   "imryven-495965",
-   "abhinavflac-251740",
-   "yankis0x-174321",
-   "abhinavflac-251740",
-   "imryven-495965",
-   "yankis0x-174321"
-  ]
- },
- {
   "ts": "2026-12-13 08:48",
   "pack": "Explainer",
   "theme": "neon",
@@ -948,5 +920,29 @@
   "kind": "tutorial",
   "headline": "dsh-TUI: DSH's officially top-recommended TUI plugin \u2014 high performance, low ove",
   "link": "https://github.com/ccch1mneyyy/dsh-TUI"
+ },
+ {
+  "ts": "2026-12-26 23:41",
+  "pack": "Conversation",
+  "theme": "ocean",
+  "transition": "fade",
+  "angle": "proof",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "board",
+   "bignumber",
+   "chat",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Cloudflare Reports 3,000% Surge in Cyberattacks Driven by AI Hacking",
+  "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "motion_refs": [
+   "bradmillscan-839974",
+   "ilyapion-072443",
+   "khlaseek-dsgner-877659"
+  ]
  }
 ]
