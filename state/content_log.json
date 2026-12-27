@@ -6101,5 +6101,27 @@
   "caption": "How to build streaming Generative UI with OpenUI\n\nLearn how to use thesysdev/openui to create apps that stream real UI components from LLMs. Follow for daily open-source AI tutorials.\n\n#tutorial #opensource #howto #generativeui #reactjs #typescript #ai #llm",
   "thumb": "renders/output/2026-12-26-235148-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-27-235550-0.mp4",
+  "ts": "2026-12-27 23:57",
+  "kind": "news",
+  "headline": "Trump Warns Chip Export Controls Could Trigger Global Conflict Over Taiwan",
+  "title": "Trump Warns Chip Bill Could Trigger World War III",
+  "source_link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "theme": "paper",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "board",
+   "timeline",
+   "quote",
+   "checklist",
+   "cta"
+  ],
+  "words": 93,
+  "caption": "Trump Warns Chip Bill Could Trigger World War III\n\nDonald Trump has warned that new chip export controls could lead to World War III and an inevitable attack on Taiwan. The bill passed Congress unanimously but faces a critical veto decision. Follow for daily AI news.\n\n#ai #chips #taiwan #trump #geopolitics #nvidia #tech #hardware #china",
+  "thumb": "renders/output/2026-12-27-235550-0.jpg",
+  "status": "queued"
  }
 ]

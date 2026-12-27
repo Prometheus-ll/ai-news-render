@@ -1275,5 +1275,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 949287624
+ },
+ {
+  "video": "renders/output/2026-12-27-235550-0.mp4",
+  "caption": "Trump Warns Chip Bill Could Trigger World War III\n\nDonald Trump has warned that new chip export controls could lead to World War III and an inevitable attack on Taiwan. The bill passed Congress unanimously but faces a critical veto decision. Follow for daily AI news.\n\n#ai #chips #taiwan #trump #geopolitics #nvidia #tech #hardware #china",
+  "source_link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "headline": "Trump Warns Chip Export Controls Could Trigger Global Conflict Over Taiwan",
+  "thumb": "renders/output/2026-12-27-235550-0.jpg",
+  "added": "2026-12-27 23:57",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 955128420
  }
 ]

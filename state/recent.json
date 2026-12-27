@@ -1,30 +1,5 @@
 [
  {
-  "ts": "2026-12-14 09:04",
-  "pack": "Conversation",
-  "theme": "ocean",
-  "transition": "fade",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "prompt",
-   "checklist",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "ponytail: Makes your AI agent think like the laziest senior dev in the room. The",
-  "link": "https://github.com/DietrichGebert/ponytail",
-  "motion_refs": [
-   "ai9app-989009",
-   "x4b47x-034026",
-   "koushikde-937635"
-  ]
- },
- {
   "ts": "2026-12-14 09:10",
   "pack": "Explainer",
   "theme": "ember",
@@ -947,5 +922,25 @@
   "kind": "tutorial",
   "headline": "openui: The Open Standard for Generative UI",
   "link": "https://github.com/thesysdev/openui"
+ },
+ {
+  "ts": "2026-12-27 23:52",
+  "pack": "Playbook Steps",
+  "theme": "paper",
+  "transition": "wipe",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "board",
+   "timeline",
+   "quote",
+   "checklist",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Trump Warns Chip Export Controls Could Trigger Global Conflict Over Taiwan",
+  "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "motion_refs": []
  }
 ]
