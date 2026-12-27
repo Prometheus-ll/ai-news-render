@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-01-093720-2.mp4",
-  "caption": "How to use 100x-engineer-skill for verified AI code\n\nStop struggling with AI code that almost works. Learn how to install 100x-engineer-skill to formally verify every line of code your agent writes. Follow for more open source tools!\n\n#tutorial #opensource #howto #cursorai #claudecode #softwareengineering #aiagents #coding",
-  "source_link": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-  "headline": "100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr",
-  "thumb": "renders/output/2026-12-01-093720-2.jpg",
-  "added": "2026-12-01 09:39",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "3007420442965022",
-    "at": "2026-12-04 04:06"
-   }
-  },
-  "posted_at": "2026-12-04 04:06",
-  "fb_id": "3007420442965022"
- },
- {
   "video": "renders/output/2026-12-03-204023-0.mp4",
   "caption": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing\n\nNvidia CEO Jensen Huang faced intense questioning over chip smuggling to China and undisclosed personal affairs. Lawmakers are investigating national security risks and export compliance failures.\n\n#ai #nvidia #jensenhuang #chips #china #tech #news #business #security",
   "source_link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
@@ -1206,9 +1186,18 @@
   "headline": "pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
   "thumb": "renders/output/2026-12-25-002533-1.jpg",
   "added": "2026-12-25 00:29",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 937563507
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1185142521077739",
+    "at": "2026-12-27 15:05"
+   }
+  },
+  "posted_at": "2026-12-27 15:05",
+  "fb_id": "1185142521077739"
  },
  {
   "video": "renders/output/2026-12-25-002938-2.mp4",
