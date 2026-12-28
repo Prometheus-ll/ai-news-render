@@ -6123,5 +6123,27 @@
   "caption": "Trump Warns Chip Bill Could Trigger World War III\n\nDonald Trump has warned that new chip export controls could lead to World War III and an inevitable attack on Taiwan. The bill passed Congress unanimously but faces a critical veto decision. Follow for daily AI news.\n\n#ai #chips #taiwan #trump #geopolitics #nvidia #tech #hardware #china",
   "thumb": "renders/output/2026-12-27-235550-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-28-000005-1.mp4",
+  "ts": "2026-12-28 00:02",
+  "kind": "repo",
+  "headline": "Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHu",
+  "title": "Agent-Reach: Give Your AI Agent Eyes to See the Entire Internet",
+  "source_link": "https://github.com/Panniantong/Agent-Reach",
+  "theme": "neon",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 92,
+  "caption": "Agent-Reach: Give Your AI Agent Eyes to See the Entire Internet\n\nAgent-Reach is a viral open-source project that lets your AI agents search and read data from Reddit, Twitter, and YouTube. Stop letting your AI be blind to the real-time social web with this MIT-licensed tool.\n\n#ai #opensource #github #aiagents #automation #coding #python #agentreach",
+  "thumb": "renders/output/2026-12-28-000005-1.jpg",
+  "status": "queued"
  }
 ]

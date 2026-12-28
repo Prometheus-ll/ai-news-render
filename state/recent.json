@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-14 09:10",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your ha",
-  "link": "https://github.com/AlexsJones/llmfit"
- },
- {
   "ts": "2026-12-15 15:00",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -942,5 +920,32 @@
   "headline": "Trump Warns Chip Export Controls Could Trigger Global Conflict Over Taiwan",
   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-27 23:58",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search T",
+  "link": "https://github.com/Panniantong/Agent-Reach",
+  "motion_refs": [
+   "michaelraspuzzi-740595",
+   "king1818888-642123",
+   "n01ennn-597182",
+   "michaelraspuzzi-740595",
+   "n01ennn-597182",
+   "king1818888-642123"
+  ]
  }
 ]
