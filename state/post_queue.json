@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-03-204023-0.mp4",
-  "caption": "Nvidia CEO Jensen Huang Grilled in 12-Hour Senate Hearing\n\nNvidia CEO Jensen Huang faced intense questioning over chip smuggling to China and undisclosed personal affairs. Lawmakers are investigating national security risks and export compliance failures.\n\n#ai #nvidia #jensenhuang #chips #china #tech #news #business #security",
-  "source_link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-  "headline": "Nvidia CEO Testifies in Senate Over Resignation Scandal and China Chip Leaks",
-  "thumb": "renders/output/2026-12-03-204023-0.jpg",
-  "added": "2026-12-03 20:43",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2354394102004411",
-    "at": "2026-12-04 13:54"
-   }
-  },
-  "posted_at": "2026-12-04 13:54",
-  "fb_id": "2354394102004411"
- },
- {
   "video": "renders/output/2026-12-03-205136-1.mp4",
   "caption": "Stop searching Google\u2014use this AI agent instead\n\nDiscover last30days-skill, a viral open-source agentic search engine with over 80,000 stars. It bridges walled gardens like X, Reddit, and TikTok to give you real-time intelligence. Follow for more daily AI news.\n\n#ai #opensource #github #automation #search #coding #python #data #tech",
   "source_link": "https://github.com/mvanhorn/last30days-skill",
@@ -1206,9 +1186,18 @@
   "headline": "t3code: The best way to control Claude Code, Codex and more from any computer or phone",
   "thumb": "renders/output/2026-12-25-002938-2.jpg",
   "added": "2026-12-25 00:31",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 937571645
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1501364522130629",
+    "at": "2026-12-28 11:07"
+   }
+  },
+  "posted_at": "2026-12-28 11:07",
+  "fb_id": "1501364522130629"
  },
  {
   "video": "renders/output/2026-12-26-000204-0.mp4",
