@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-15 15:00",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "before vs after",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "OpenAI Launches 'Skydive' for High-Speed Voice Control of Computers",
-  "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-  "motion_refs": [
-   "nummanali-340931",
-   "imryven-495965",
-   "abderrahmen-g-899031",
-   "imryven-495965",
-   "nummanali-340931",
-   "abderrahmen-g-899031"
-  ]
- },
- {
   "ts": "2026-12-15 15:05",
   "pack": "Playbook Steps",
   "theme": "paper",
@@ -947,5 +920,28 @@
    "n01ennn-597182",
    "king1818888-642123"
   ]
+ },
+ {
+  "ts": "2026-12-28 00:02",
+  "pack": "Explainer",
+  "theme": "signal",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills tha",
+  "link": "https://github.com/sergebulaev/linkedin-skills"
  }
 ]

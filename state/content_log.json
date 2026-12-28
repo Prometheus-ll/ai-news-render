@@ -6145,5 +6145,31 @@
   "caption": "Agent-Reach: Give Your AI Agent Eyes to See the Entire Internet\n\nAgent-Reach is a viral open-source project that lets your AI agents search and read data from Reddit, Twitter, and YouTube. Stop letting your AI be blind to the real-time social web with this MIT-licensed tool.\n\n#ai #opensource #github #aiagents #automation #coding #python #agentreach",
   "thumb": "renders/output/2026-12-28-000005-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-28-000243-2.mp4",
+  "ts": "2026-12-28 00:04",
+  "kind": "tutorial",
+  "headline": "linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedI",
+  "title": "How to automate LinkedIn with free open-source Claude skills",
+  "source_link": "https://github.com/sergebulaev/linkedin-skills",
+  "theme": "signal",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "example",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 126,
+  "caption": "How to automate LinkedIn with free open-source Claude skills\n\nLearn how to install and use sergebulaev/linkedin-skills to automate your LinkedIn strategy using Claude. This tutorial covers installation and post generation. Follow for more AI tools!\n\n#tutorial #opensource #linkedin #claude #aiagents #automation #github #marketing",
+  "thumb": "renders/output/2026-12-28-000243-2.jpg",
+  "status": "queued"
  }
 ]

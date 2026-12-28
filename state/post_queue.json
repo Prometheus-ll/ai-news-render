@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 955145846
+ },
+ {
+  "video": "renders/output/2026-12-28-000243-2.mp4",
+  "caption": "How to automate LinkedIn with free open-source Claude skills\n\nLearn how to install and use sergebulaev/linkedin-skills to automate your LinkedIn strategy using Claude. This tutorial covers installation and post generation. Follow for more AI tools!\n\n#tutorial #opensource #linkedin #claude #aiagents #automation #github #marketing",
+  "source_link": "https://github.com/sergebulaev/linkedin-skills",
+  "headline": "linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedI",
+  "thumb": "renders/output/2026-12-28-000243-2.jpg",
+  "added": "2026-12-28 00:04",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 955156023
  }
 ]
