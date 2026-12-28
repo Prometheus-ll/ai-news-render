@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-03-205136-1.mp4",
-  "caption": "Stop searching Google\u2014use this AI agent instead\n\nDiscover last30days-skill, a viral open-source agentic search engine with over 80,000 stars. It bridges walled gardens like X, Reddit, and TikTok to give you real-time intelligence. Follow for more daily AI news.\n\n#ai #opensource #github #automation #search #coding #python #data #tech",
-  "source_link": "https://github.com/mvanhorn/last30days-skill",
-  "headline": "last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit,",
-  "thumb": "renders/output/2026-12-03-205136-1.jpg",
-  "added": "2026-12-03 20:54",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1416746590258533",
-    "at": "2026-12-04 16:40"
-   }
-  },
-  "posted_at": "2026-12-04 16:40",
-  "fb_id": "1416746590258533"
- },
- {
   "video": "renders/output/2026-12-05-023113-0.mp4",
   "caption": "TSMC Pours $100B More Into Arizona Megasite\n\nTSMC is expanding its U.S. footprint with a massive $100 billion investment in its Arizona chip campus. This move secures the hardware supply chain for the AI era. Follow for more.\n\n#ai #tsmc #semiconductors #arizona #tech #hardware #nvidia #apple #investing #manufacturing",
   "source_link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
@@ -1206,9 +1186,18 @@
   "headline": "Inside Anthropic: The First Publicly Traded AI Company Now Run by Tens of Thousands of Agents",
   "thumb": "renders/output/2026-12-26-000204-0.jpg",
   "added": "2026-12-26 00:05",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 943454695
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1185201977393967",
+    "at": "2026-12-28 11:15"
+   }
+  },
+  "posted_at": "2026-12-28 11:15",
+  "fb_id": "1185201977393967"
  },
  {
   "video": "renders/output/2026-12-26-000752-1.mp4",
