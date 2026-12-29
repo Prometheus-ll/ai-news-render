@@ -6232,5 +6232,31 @@
   "caption": "Agent WeChat: The Open Source Powerhouse for AI Agents\n\nAgent WeChat is a powerful MIT-licensed alternative to the official client, offering full API and CLI control for developers and AI agents. Connect WeChat to your AI workflows using Rust-based stability without the official app.\n\n#ai #opensource #github #rustlang #wechat #automation #agenticai #software",
   "thumb": "renders/output/2026-12-29-030942-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-29-031829-2.mp4",
+  "ts": "2026-12-29 03:20",
+  "kind": "tutorial",
+  "headline": "lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+  "title": "How to automate real iPhones and Androids with AI using Lusor",
+  "source_link": "https://github.com/lusor-ai/lusor",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 142,
+  "caption": "How to automate real iPhones and Androids with AI using Lusor\n\nLearn how to control real mobile devices with AI agents using this open-source tool. We walk through the setup and first commands step by step. Follow for more AI tools!\n\n#tutorial #opensource #howto #ai #automation #mobile #android #ios",
+  "thumb": "renders/output/2026-12-29-031829-2.jpg",
+  "status": "queued"
  }
 ]

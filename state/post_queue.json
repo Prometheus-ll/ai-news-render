@@ -1308,5 +1308,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 962458104
+ },
+ {
+  "video": "renders/output/2026-12-29-031829-2.mp4",
+  "caption": "How to automate real iPhones and Androids with AI using Lusor\n\nLearn how to control real mobile devices with AI agents using this open-source tool. We walk through the setup and first commands step by step. Follow for more AI tools!\n\n#tutorial #opensource #howto #ai #automation #mobile #android #ios",
+  "source_link": "https://github.com/lusor-ai/lusor",
+  "headline": "lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+  "thumb": "renders/output/2026-12-29-031829-2.jpg",
+  "added": "2026-12-29 03:20",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 962494956
  }
 ]

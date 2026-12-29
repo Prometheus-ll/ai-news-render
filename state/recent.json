@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-16 09:13",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "who wins",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Nvidia Releases First Open-Weight Decision Model",
-  "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-  "motion_refs": [
-   "annacher-152174",
-   "fanfulladev-063524",
-   "deedydas-407965",
-   "annacher-152174",
-   "fanfulladev-063524",
-   "deedydas-407965"
-  ]
- },
- {
   "ts": "2026-12-16 09:18",
   "pack": "Terminal Ops",
   "theme": "neon",
@@ -949,5 +922,28 @@
    "deedydas-407965",
    "diamai-157697"
   ]
+ },
+ {
+  "ts": "2026-12-29 03:18",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cl",
+  "link": "https://github.com/lusor-ai/lusor"
  }
 ]
