@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 955156023
+ },
+ {
+  "video": "renders/output/2026-12-29-030532-0.mp4",
+  "caption": "Devin: The First AI Software Engineer Launches on iPhone & iPad\n\nCognition has officially released Devin on iOS and iPadOS, bringing autonomous AI coding to mobile devices. Developers can now manage workflows on the go. Follow for daily AI news.\n\n#ai #devin #coding #softwareengineer #ios #iphone #ipad #automation #cognition #tech",
+  "source_link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "headline": "Devin, the First AI Software Engineer, Launches on iPhone and iPad",
+  "thumb": "renders/output/2026-12-29-030532-0.jpg",
+  "added": "2026-12-29 03:08",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 962439707
  }
 ]

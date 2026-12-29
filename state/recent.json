@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-15 15:05",
-  "pack": "Playbook Steps",
-  "theme": "paper",
-  "transition": "wipe",
-  "angle": "3 steps",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "phases",
-   "cycle",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "superpowers: An agentic skills framework & software development methodology that",
-  "link": "https://github.com/obra/superpowers",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-15 15:10",
   "pack": "Explainer",
   "theme": "forest",
@@ -943,5 +923,25 @@
   "kind": "tutorial",
   "headline": "linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills tha",
   "link": "https://github.com/sergebulaev/linkedin-skills"
+ },
+ {
+  "ts": "2026-12-29 03:02",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "appclutter",
+   "reveal",
+   "board",
+   "phases",
+   "terminal",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Devin, the First AI Software Engineer, Launches on iPhone and iPad",
+  "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "motion_refs": []
  }
 ]
