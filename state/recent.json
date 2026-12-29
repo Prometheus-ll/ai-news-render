@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-15 15:10",
-  "pack": "Explainer",
-  "theme": "forest",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "Kronos: Kronos: A Foundation Model for the Language of Financial Markets",
-  "link": "https://github.com/shiyu-coder/Kronos"
- },
- {
   "ts": "2026-12-16 09:13",
   "pack": "Alert Room",
   "theme": "neon",
@@ -943,5 +921,33 @@
   "headline": "Devin, the First AI Software Engineer, Launches on iPhone and iPad",
   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-29 03:08",
+  "pack": "Data Story",
+  "theme": "ocean",
+  "transition": "slide",
+  "angle": "what changes for you",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI a",
+  "link": "https://github.com/thisnick/agent-wechat",
+  "motion_refs": [
+   "deedydas-407965",
+   "diamai-157697",
+   "mablesjoseph-735781",
+   "mablesjoseph-735781",
+   "deedydas-407965",
+   "diamai-157697"
+  ]
  }
 ]

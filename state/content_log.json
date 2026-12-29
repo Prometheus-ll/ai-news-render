@@ -6209,5 +6209,28 @@
   "caption": "Devin: The First AI Software Engineer Launches on iPhone & iPad\n\nCognition has officially released Devin on iOS and iPadOS, bringing autonomous AI coding to mobile devices. Developers can now manage workflows on the go. Follow for daily AI news.\n\n#ai #devin #coding #softwareengineer #ios #iphone #ipad #automation #cognition #tech",
   "thumb": "renders/output/2026-12-29-030532-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-29-030942-1.mp4",
+  "ts": "2026-12-29 03:12",
+  "kind": "repo",
+  "headline": "agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+  "title": "Agent WeChat: The Open Source Powerhouse for AI Agents",
+  "source_link": "https://github.com/thisnick/agent-wechat",
+  "theme": "ocean",
+  "angle": "what changes for you",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 98,
+  "caption": "Agent WeChat: The Open Source Powerhouse for AI Agents\n\nAgent WeChat is a powerful MIT-licensed alternative to the official client, offering full API and CLI control for developers and AI agents. Connect WeChat to your AI workflows using Rust-based stability without the official app.\n\n#ai #opensource #github #rustlang #wechat #automation #agenticai #software",
+  "thumb": "renders/output/2026-12-29-030942-1.jpg",
+  "status": "queued"
  }
 ]

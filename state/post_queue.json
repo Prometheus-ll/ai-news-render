@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 962439707
+ },
+ {
+  "video": "renders/output/2026-12-29-030942-1.mp4",
+  "caption": "Agent WeChat: The Open Source Powerhouse for AI Agents\n\nAgent WeChat is a powerful MIT-licensed alternative to the official client, offering full API and CLI control for developers and AI agents. Connect WeChat to your AI workflows using Rust-based stability without the official app.\n\n#ai #opensource #github #rustlang #wechat #automation #agenticai #software",
+  "source_link": "https://github.com/thisnick/agent-wechat",
+  "headline": "agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+  "thumb": "renders/output/2026-12-29-030942-1.jpg",
+  "added": "2026-12-29 03:12",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 962458104
  }
 ]
