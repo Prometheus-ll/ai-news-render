@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-05-023113-0.mp4",
-  "caption": "TSMC Pours $100B More Into Arizona Megasite\n\nTSMC is expanding its U.S. footprint with a massive $100 billion investment in its Arizona chip campus. This move secures the hardware supply chain for the AI era. Follow for more.\n\n#ai #tsmc #semiconductors #arizona #tech #hardware #nvidia #apple #investing #manufacturing",
-  "source_link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-  "headline": "TSMC Commits Additional $100 Billion to Arizona Chip Megasite",
-  "thumb": "renders/output/2026-12-05-023113-0.jpg",
-  "added": "2026-12-05 02:34",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1163952772897090",
-    "at": "2026-12-05 11:44"
-   }
-  },
-  "posted_at": "2026-12-05 11:44",
-  "fb_id": "1163952772897090"
- },
- {
   "video": "renders/output/2026-12-05-023731-1.mp4",
   "caption": "Skills for Real Engineers: Upgrade Your AI Agents\n\nTurn your AI coding agents into professional software engineers with this viral tool. It fixes failure modes like verbosity and lack of alignment using expert-level commands. Follow for daily AI breakthroughs.\n\n#ai #opensource #github #coding #softwareengineering #productivity #automation #mattpocock",
   "source_link": "https://github.com/mattpocock/skills",
@@ -1206,9 +1186,18 @@
   "headline": "Horizon: \ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
   "thumb": "renders/output/2026-12-26-000752-1.jpg",
   "added": "2026-12-26 00:10",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 943473487
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1459205929292989",
+    "at": "2026-12-29 10:43"
+   }
+  },
+  "posted_at": "2026-12-29 10:43",
+  "fb_id": "1459205929292989"
  },
  {
   "video": "renders/output/2026-12-26-001034-2.mp4",
