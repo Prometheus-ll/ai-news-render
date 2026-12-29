@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-05-023731-1.mp4",
-  "caption": "Skills for Real Engineers: Upgrade Your AI Agents\n\nTurn your AI coding agents into professional software engineers with this viral tool. It fixes failure modes like verbosity and lack of alignment using expert-level commands. Follow for daily AI breakthroughs.\n\n#ai #opensource #github #coding #softwareengineering #productivity #automation #mattpocock",
-  "source_link": "https://github.com/mattpocock/skills",
-  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
-  "thumb": "renders/output/2026-12-05-023731-1.jpg",
-  "added": "2026-12-05 02:39",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "2658275864688076",
-    "at": "2026-12-05 11:50"
-   }
-  },
-  "posted_at": "2026-12-05 11:50",
-  "fb_id": "2658275864688076"
- },
- {
   "video": "renders/output/2026-12-05-024012-2.mp4",
   "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
   "source_link": "https://github.com/thesysdev/openui",
@@ -1206,9 +1186,18 @@
   "headline": "dsh-TUI: DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smoot",
   "thumb": "renders/output/2026-12-26-001034-2.jpg",
   "added": "2026-12-26 00:12",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 943482540
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1145501795157568",
+    "at": "2026-12-29 10:50"
+   }
+  },
+  "posted_at": "2026-12-29 10:50",
+  "fb_id": "1145501795157568"
  },
  {
   "video": "renders/output/2026-12-26-234323-0.mp4",
