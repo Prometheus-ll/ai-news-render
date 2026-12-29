@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-05-024012-2.mp4",
-  "caption": "How to build Generative UI apps with OpenUI\n\nLearn how to use OpenUI to create streaming-first AI interfaces that are 67% more efficient than JSON. Follow AI Quantum for daily open-source tutorials.\n\n#tutorial #opensource #howto #generativeui #ai #webdev #reactjs #typescript",
-  "source_link": "https://github.com/thesysdev/openui",
-  "headline": "openui: The Open Standard for Generative UI",
-  "thumb": "renders/output/2026-12-05-024012-2.jpg",
-  "added": "2026-12-05 02:42",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1156831463943147",
-    "at": "2026-12-05 16:50"
-   }
-  },
-  "posted_at": "2026-12-05 16:50",
-  "fb_id": "1156831463943147"
- },
- {
   "video": "renders/output/2026-12-05-043510-0.mp4",
   "caption": "Perplexity Thwarts Autonomous AI Hacker Targeting API Tokens\n\nPerplexity security teams successfully intercepted a cyberattack led by an autonomous AI agent using the Cairn harness. This event marks a shift toward real-world automated threats against AI infrastructure. Follow for daily AI news.\n\n#ai #cybersecurity #perplexity #hacking #tech #artificialintelligence #infosec #automation",
   "source_link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
@@ -1206,9 +1186,18 @@
   "headline": "Cloudflare Reports 3,000% Surge in Cyberattacks Driven by AI Hacking",
   "thumb": "renders/output/2026-12-26-234323-0.jpg",
   "added": "2026-12-26 23:46",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 949258522
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1470593439311386",
+    "at": "2026-12-29 16:14"
+   }
+  },
+  "posted_at": "2026-12-29 16:14",
+  "fb_id": "1470593439311386"
  },
  {
   "video": "renders/output/2026-12-26-234913-1.mp4",

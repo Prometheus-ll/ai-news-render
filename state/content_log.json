@@ -6084,7 +6084,15 @@
   "words": 105,
   "caption": "Cloudflare Reports 3,000% Surge in AI-Powered Cyberattacks\n\nCloudflare has documented a massive spike in emergency calls as AI-powered hacking tools enable attackers to automate exploitation at scale. Follow for daily AI security updates.\n\n#ai #cybersecurity #cloudflare #hacking #infosec #tech  #ainews #security",
   "thumb": "renders/output/2026-12-26-234323-0.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-29 16:14",
+  "fb_id": "1470593439311386",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1470593439311386"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-26-234913-1.mp4",
