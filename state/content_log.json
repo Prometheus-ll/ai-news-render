@@ -6282,5 +6282,27 @@
   "caption": "How to automate real iPhones and Androids with AI using Lusor\n\nLearn how to control real mobile devices with AI agents using this open-source tool. We walk through the setup and first commands step by step. Follow for more AI tools!\n\n#tutorial #opensource #howto #ai #automation #mobile #android #ios",
   "thumb": "renders/output/2026-12-29-031829-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-30-012350-0.mp4",
+  "ts": "2026-12-30 01:27",
+  "kind": "news",
+  "headline": "XPeng CEO Predicts Humanoid Robots Will Be More Profitable Than Cars",
+  "title": "XPeng CEO: Robots Will Be More Profitable Than Cars",
+  "source_link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "theme": "mint",
+  "angle": "the big question",
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "orbit",
+   "cta"
+  ],
+  "words": 102,
+  "caption": "XPeng CEO: Robots Will Be More Profitable Than Cars\n\nXPeng founder He Xiaopeng predicts their humanoid robotics division will out-earn their EV business within four years. Mass production of the IRON robot is set to begin in early 2027. Follow for daily AI news.\n\n#ai #robotics #xpeng #humanoid #tech #future #automation #ev",
+  "thumb": "renders/output/2026-12-30-012350-0.jpg",
+  "status": "queued"
  }
 ]

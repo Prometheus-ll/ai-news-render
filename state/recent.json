@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-16 09:18",
-  "pack": "Terminal Ops",
-  "theme": "neon",
-  "transition": "wipe",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "checklist",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude ",
-  "link": "https://github.com/stablyai/orca",
-  "motion_refs": [
-   "daniel-mac8-306214",
-   "ishuagra02-922825",
-   "punit-io-584518",
-   "punit-io-584518",
-   "ishuagra02-922825",
-   "daniel-mac8-306214"
-  ]
- },
- {
   "ts": "2026-12-16 09:22",
   "pack": "Explainer",
   "theme": "ember",
@@ -945,5 +918,29 @@
   "kind": "tutorial",
   "headline": "lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cl",
   "link": "https://github.com/lusor-ai/lusor"
+ },
+ {
+  "ts": "2026-12-30 01:21",
+  "pack": "Product Keynote",
+  "theme": "mint",
+  "transition": "zoom",
+  "angle": "the big question",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "board",
+   "custom",
+   "orbit",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "XPeng CEO Predicts Humanoid Robots Will Be More Profitable Than Cars",
+  "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "motion_refs": [
+   "elkrispis-872980",
+   "mablesjoseph-735781",
+   "cipherwrk-451155"
+  ]
  }
 ]
