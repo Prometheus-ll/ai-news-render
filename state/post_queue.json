@@ -1308,5 +1308,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 968655018
+ },
+ {
+  "video": "renders/output/2026-12-30-013242-2.mp4",
+  "caption": "How to install Alma AI agent harness for desktop and mobile\n\nLearn how to set up Alma, the open-source GUI for Claude Code and other AI agents. Control your AI from any device using this free tool. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #claudecode #productivity #github #aiquantum",
+  "source_link": "https://github.com/yetone/alma",
+  "headline": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "thumb": "renders/output/2026-12-30-013242-2.jpg",
+  "added": "2026-12-30 01:34",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 968665513
  }
 ]

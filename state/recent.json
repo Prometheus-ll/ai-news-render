@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-17 01:26",
-  "pack": "Data Story",
-  "theme": "signal",
-  "transition": "slide",
-  "angle": "proof",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "bignumber",
-   "board",
-   "monitor",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Google Launches Titanium: Its First Frontier AI Model for Cybersecurity",
-  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-17 01:33",
   "pack": "Product Keynote",
   "theme": "indigo",
@@ -945,5 +925,27 @@
    "ilyapion-072443",
    "annacher-152174"
   ]
+ },
+ {
+  "ts": "2026-12-30 01:32",
+  "pack": "Explainer",
+  "theme": "forest",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iP",
+  "link": "https://github.com/yetone/alma"
  }
 ]

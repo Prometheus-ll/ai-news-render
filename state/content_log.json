@@ -6327,5 +6327,30 @@
   "caption": "Skills: Engineering tools for AI agents\n\nStop vibe coding and give your AI agents real engineering discipline. This open-source toolkit fixes common failure modes in Claude Code and Copilot. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #claudecode #copilot #programming",
   "thumb": "renders/output/2026-12-30-013027-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-30-013242-2.mp4",
+  "ts": "2026-12-30 01:34",
+  "kind": "tutorial",
+  "headline": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "title": "How to install Alma AI agent harness for desktop and mobile",
+  "source_link": "https://github.com/yetone/alma",
+  "theme": "forest",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 133,
+  "caption": "How to install Alma AI agent harness for desktop and mobile\n\nLearn how to set up Alma, the open-source GUI for Claude Code and other AI agents. Control your AI from any device using this free tool. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #claudecode #productivity #github #aiquantum",
+  "thumb": "renders/output/2026-12-30-013242-2.jpg",
+  "status": "queued"
  }
 ]
