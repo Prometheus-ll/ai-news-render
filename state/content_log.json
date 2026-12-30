@@ -6148,7 +6148,15 @@
   "words": 152,
   "caption": "How to build streaming Generative UI with OpenUI\n\nLearn how to use thesysdev/openui to create apps that stream real UI components from LLMs. Follow for daily open-source AI tutorials.\n\n#tutorial #opensource #howto #generativeui #reactjs #typescript #ai #llm",
   "thumb": "renders/output/2026-12-26-235148-2.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-30 10:38",
+  "fb_id": "1058606539880142",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1058606539880142"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-27-235550-0.mp4",
