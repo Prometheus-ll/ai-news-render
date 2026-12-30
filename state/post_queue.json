@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 968634492
+ },
+ {
+  "video": "renders/output/2026-12-30-013027-1.mp4",
+  "caption": "Skills: Engineering tools for AI agents\n\nStop vibe coding and give your AI agents real engineering discipline. This open-source toolkit fixes common failure modes in Claude Code and Copilot. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #claudecode #copilot #programming",
+  "source_link": "https://github.com/mattpocock/skills",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "thumb": "renders/output/2026-12-30-013027-1.jpg",
+  "added": "2026-12-30 01:32",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 968655018
  }
 ]

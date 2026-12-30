@@ -6304,5 +6304,28 @@
   "caption": "XPeng CEO: Robots Will Be More Profitable Than Cars\n\nXPeng founder He Xiaopeng predicts their humanoid robotics division will out-earn their EV business within four years. Mass production of the IRON robot is set to begin in early 2027. Follow for daily AI news.\n\n#ai #robotics #xpeng #humanoid #tech #future #automation #ev",
   "thumb": "renders/output/2026-12-30-012350-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-30-013027-1.mp4",
+  "ts": "2026-12-30 01:32",
+  "kind": "repo",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "title": "Skills: Engineering tools for AI agents",
+  "source_link": "https://github.com/mattpocock/skills",
+  "theme": "paper",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "words": 101,
+  "caption": "Skills: Engineering tools for AI agents\n\nStop vibe coding and give your AI agents real engineering discipline. This open-source toolkit fixes common failure modes in Claude Code and Copilot. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #claudecode #copilot #programming",
+  "thumb": "renders/output/2026-12-30-013027-1.jpg",
+  "status": "queued"
  }
 ]

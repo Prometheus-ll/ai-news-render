@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-16 09:22",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi",
-  "link": "https://github.com/walidboulanouar/freefall"
- },
- {
   "ts": "2026-12-17 01:26",
   "pack": "Data Story",
   "theme": "signal",
@@ -941,6 +919,31 @@
    "elkrispis-872980",
    "mablesjoseph-735781",
    "cipherwrk-451155"
+  ]
+ },
+ {
+  "ts": "2026-12-30 01:27",
+  "pack": "Editorial",
+  "theme": "paper",
+  "transition": "panel",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "stack",
+   "custom",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "skills: Skills for Real Engineers. Straight from my .agents directory.",
+  "link": "https://github.com/mattpocock/skills",
+  "motion_refs": [
+   "koushikde-937635",
+   "ilyapion-072443",
+   "annacher-152174"
   ]
  }
 ]
