@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-17 23:39",
-  "pack": "Editorial",
-  "theme": "paper",
-  "transition": "panel",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "stack",
-   "tabs",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "passenger: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: ",
-  "link": "https://github.com/Zaneris/passenger",
-  "motion_refs": [
-   "mablesjoseph-735781",
-   "deedydas-407965",
-   "n01ennn-597182"
-  ]
- },
- {
   "ts": "2026-12-17 23:42",
   "pack": "Explainer",
   "theme": "signal",
@@ -953,5 +929,28 @@
   "headline": "marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywritin",
   "link": "https://github.com/coreyhaines31/marketingskills",
   "motion_refs": []
+ },
+ {
+  "ts": "2026-12-31 01:14",
+  "pack": "Explainer",
+  "theme": "signal",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "superpowers: An agentic skills framework & software development methodology that",
+  "link": "https://github.com/obra/superpowers"
  }
 ]

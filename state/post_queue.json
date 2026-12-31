@@ -1308,5 +1308,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 975154370
+ },
+ {
+  "video": "renders/output/2026-12-31-011454-2.mp4",
+  "caption": "How to install Superpowers for AI agents\n\nGive your coding agents a professional software development methodology with obra/superpowers. Follow for daily AI news and open-source tutorials.\n\n#tutorial #opensource #howto #coding #aiagents #github #developer #softwareengineering",
+  "source_link": "https://github.com/obra/superpowers",
+  "headline": "superpowers: An agentic skills framework & software development methodology that works.",
+  "thumb": "renders/output/2026-12-31-011454-2.jpg",
+  "added": "2026-12-31 01:17",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 975166513
  }
 ]

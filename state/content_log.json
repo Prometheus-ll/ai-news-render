@@ -6422,5 +6422,31 @@
   "caption": "Turn Claude Code into a CMO with 70k Star Marketing Skills\n\nThis viral MIT-licensed project adds CRO, SEO, and copywriting skills to your AI coding agents. Learn how to install and use it in your terminal.\n\n#ai #opensource #github #claudecode #marketing #seo #cro #growth",
   "thumb": "renders/output/2026-12-31-011115-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-31-011454-2.mp4",
+  "ts": "2026-12-31 01:17",
+  "kind": "tutorial",
+  "headline": "superpowers: An agentic skills framework & software development methodology that works.",
+  "title": "How to install Superpowers for AI agents",
+  "source_link": "https://github.com/obra/superpowers",
+  "theme": "signal",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 149,
+  "caption": "How to install Superpowers for AI agents\n\nGive your coding agents a professional software development methodology with obra/superpowers. Follow for daily AI news and open-source tutorials.\n\n#tutorial #opensource #howto #coding #aiagents #github #developer #softwareengineering",
+  "thumb": "renders/output/2026-12-31-011454-2.jpg",
+  "status": "queued"
  }
 ]
