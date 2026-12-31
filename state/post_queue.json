@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-06-015013-1.mp4",
-  "caption": "Strata: The Open Source Engine for Local AI\n\nStrata is a viral open-source inference engine that lets you run powerful AI models on any consumer hardware. It supports Windows, Linux, and Mac with a simple one-click setup. Follow for more AI news.\n\n#ai #opensource #github #localai #nvidia #apple #programming #coding #tech",
-  "source_link": "https://github.com/Niko1221/Strata",
-  "headline": "Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference ",
-  "thumb": "renders/output/2026-12-06-015013-1.jpg",
-  "added": "2026-12-06 01:52",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1719186203320331",
-    "at": "2026-12-07 13:02"
-   }
-  },
-  "posted_at": "2026-12-07 13:02",
-  "fb_id": "1719186203320331"
- },
- {
   "video": "renders/output/2026-12-06-015249-2.mp4",
   "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
   "source_link": "https://github.com/ggml-org/llama.cpp",
@@ -1206,9 +1186,18 @@
   "headline": "Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHu",
   "thumb": "renders/output/2026-12-28-000005-1.jpg",
   "added": "2026-12-28 00:02",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 955145846
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2335836616985386",
+    "at": "2026-12-31 10:30"
+   }
+  },
+  "posted_at": "2026-12-31 10:30",
+  "fb_id": "2335836616985386"
  },
  {
   "video": "renders/output/2026-12-28-000243-2.mp4",

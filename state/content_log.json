@@ -6208,7 +6208,15 @@
   "words": 92,
   "caption": "Agent-Reach: Give Your AI Agent Eyes to See the Entire Internet\n\nAgent-Reach is a viral open-source project that lets your AI agents search and read data from Reddit, Twitter, and YouTube. Stop letting your AI be blind to the real-time social web with this MIT-licensed tool.\n\n#ai #opensource #github #aiagents #automation #coding #python #agentreach",
   "thumb": "renders/output/2026-12-28-000005-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2026-12-31 10:30",
+  "fb_id": "2335836616985386",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "2335836616985386"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-28-000243-2.mp4",
