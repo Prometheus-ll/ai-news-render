@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 975131757
+ },
+ {
+  "video": "renders/output/2026-12-31-011115-1.mp4",
+  "caption": "Turn Claude Code into a CMO with 70k Star Marketing Skills\n\nThis viral MIT-licensed project adds CRO, SEO, and copywriting skills to your AI coding agents. Learn how to install and use it in your terminal.\n\n#ai #opensource #github #claudecode #marketing #seo #cro #growth",
+  "source_link": "https://github.com/coreyhaines31/marketingskills",
+  "headline": "marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth ",
+  "thumb": "renders/output/2026-12-31-011115-1.jpg",
+  "added": "2026-12-31 01:14",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 975154370
  }
 ]

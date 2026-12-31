@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-17 01:47",
-  "pack": "Explainer",
-  "theme": "neon",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "all-uncensored-ai: Your own uncensored AI on your computer or phone. One command",
-  "link": "https://github.com/51bodila/all-uncensored-ai"
- },
- {
   "ts": "2026-12-17 23:39",
   "pack": "Editorial",
   "theme": "paper",
@@ -954,5 +932,26 @@
    "incognitoprince-849212",
    "techtactician-144474"
   ]
+ },
+ {
+  "ts": "2026-12-31 01:08",
+  "pack": "Systems Map",
+  "theme": "indigo",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "hubmap",
+   "stack",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywritin",
+  "link": "https://github.com/coreyhaines31/marketingskills",
+  "motion_refs": []
  }
 ]
