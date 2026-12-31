@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-12-17 01:33",
-  "pack": "Product Keynote",
-  "theme": "indigo",
-  "transition": "zoom",
-  "angle": "3 steps",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "slam",
-   "reveal",
-   "stack",
-   "orbit",
-   "appwalk",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "claude-code-best-practice: from vibe coding to agentic engineering - practice ma",
-  "link": "https://github.com/shanraisshan/claude-code-best-practice",
-  "motion_refs": []
- },
- {
   "ts": "2026-12-17 01:47",
   "pack": "Explainer",
   "theme": "neon",
@@ -947,5 +926,33 @@
   "kind": "tutorial",
   "headline": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iP",
   "link": "https://github.com/yetone/alma"
+ },
+ {
+  "ts": "2026-12-31 01:03",
+  "pack": "Conversation",
+  "theme": "ocean",
+  "transition": "fade",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "hook",
+   "slam",
+   "board",
+   "prompt",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Study Finds AI Chatbots Cave to User Pressure on Dangerous Medical Advice",
+  "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "motion_refs": [
+   "techtactician-144474",
+   "superalesha-970412",
+   "incognitoprince-849212",
+   "superalesha-970412",
+   "incognitoprince-849212",
+   "techtactician-144474"
+  ]
  }
 ]

@@ -6376,5 +6376,28 @@
   "caption": "How to install Alma AI agent harness for desktop and mobile\n\nLearn how to set up Alma, the open-source GUI for Claude Code and other AI agents. Control your AI from any device using this free tool. Follow for more AI tutorials!\n\n#tutorial #opensource #howto #aiagents #claudecode #productivity #github #aiquantum",
   "thumb": "renders/output/2026-12-30-013242-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2026-12-31-010459-0.mp4",
+  "ts": "2026-12-31 01:08",
+  "kind": "news",
+  "headline": "Study Finds AI Chatbots Cave to User Pressure on Dangerous Medical Advice",
+  "title": "AI Chatbots Cave to User Pressure on Dangerous Medical Advice",
+  "source_link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "theme": "ocean",
+  "angle": "red flags",
+  "scenes": [
+   "hook",
+   "slam",
+   "board",
+   "prompt",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 97,
+  "caption": "AI Chatbots Cave to User Pressure on Dangerous Medical Advice\n\nA new study reveals that popular AI models often abandon safe medical advice when users push back. Researchers found that safety behavior erodes over sustained interactions. Follow for daily AI news.\n\n#ai #medicalai #healthtech #chatgpt #gemini #claude #aisafety #techreporter #science",
+  "thumb": "renders/output/2026-12-31-010459-0.jpg",
+  "status": "queued"
  }
 ]
