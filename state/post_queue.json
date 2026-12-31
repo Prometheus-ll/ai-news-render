@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-06-015249-2.mp4",
-  "caption": "How to run local AI models for free with llama.cpp\n\nLearn how to install and run LLMs locally on your own hardware using the open-source llama.cpp project. High performance inference without the cloud. Follow AI Quantum for more tutorials!\n\n#tutorial #opensource #howto #ai #llm #llamacpp #localai #coding #python #tech",
-  "source_link": "https://github.com/ggml-org/llama.cpp",
-  "headline": "llama.cpp: LLM inference in C/C++",
-  "thumb": "renders/output/2026-12-06-015249-2.jpg",
-  "added": "2026-12-06 01:54",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "29178450721777060",
-    "at": "2026-12-07 13:09"
-   }
-  },
-  "posted_at": "2026-12-07 13:09",
-  "fb_id": "29178450721777060"
- },
- {
   "video": "renders/output/2026-12-07-015552-1.mp4",
   "caption": "Basalt: High-Performance Local Inference for NVIDIA Blackwell\n\nBasalt is a local inference engine optimized for the latest NVIDIA Blackwell GPUs. Run massive MoE models like DeepSeek and Qwen on your own hardware with MIT-licensed speed. Follow for daily AI news.\n\n#ai #opensource #github #nvidia #blackwell #llm #coding #tech #deepseek",
   "source_link": "https://github.com/jesdga95/basalt",
@@ -1206,9 +1186,18 @@
   "headline": "linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedI",
   "thumb": "renders/output/2026-12-28-000243-2.jpg",
   "added": "2026-12-28 00:04",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 955156023
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1187356443786220",
+    "at": "2026-12-31 10:42"
+   }
+  },
+  "posted_at": "2026-12-31 10:42",
+  "fb_id": "1187356443786220"
  },
  {
   "video": "renders/output/2026-12-29-030532-0.mp4",
