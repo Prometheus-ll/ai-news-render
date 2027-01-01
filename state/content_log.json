@@ -6494,5 +6494,28 @@
   "caption": "AI Discovers Strange New Mathematics Beyond Human Logic\n\nResearchers at OpenAI and Anthropic are using AI to solve the world's hardest math problems with logic that experts don't yet understand. Follow for daily AI news updates.\n\n#ai #mathematics #openai #anthropic #riemannhypothesis #science #technology #quantum",
   "thumb": "renders/output/2027-01-01-012821-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-01-013306-1.mp4",
+  "ts": "2027-01-01 01:34",
+  "kind": "repo",
+  "headline": "hatchet: \ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "title": "Hatchet: The Ultimate AI Agent Orchestration Engine",
+  "source_link": "https://github.com/hatchet-dev/hatchet",
+  "theme": "neon",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 104,
+  "caption": "Hatchet: The Ultimate AI Agent Orchestration Engine\n\nDiscover Hatchet, the MIT-licensed orchestration engine for background tasks and AI agents. Learn how to self-host this powerful alternative to complex workflow tools. Follow for more daily AI tools.\n\n#ai #opensource #github #golang #aiagents #developer #coding #automation",
+  "thumb": "renders/output/2027-01-01-013306-1.jpg",
+  "status": "queued"
  }
 ]

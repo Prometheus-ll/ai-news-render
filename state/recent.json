@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-18 23:44",
-  "pack": "Conversation",
-  "theme": "mint",
-  "transition": "fade",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "board",
-   "chat",
-   "custom",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "OpenAI Launches Live Video Chat for ChatGPT",
-  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-  "motion_refs": [
-   "aichrislee-961335",
-   "ishuagra02-922825",
-   "wani-shola-459278"
-  ]
- },
- {
   "ts": "2026-12-18 23:48",
   "pack": "Systems Map",
   "theme": "indigo",
@@ -951,5 +927,33 @@
   "headline": "AI Discovers Strange New Mathematical Concepts Beyond Human Understanding",
   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "motion_refs": []
+ },
+ {
+  "ts": "2027-01-01 01:30",
+  "pack": "Alert Room",
+  "theme": "neon",
+  "transition": "zoom",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "hatchet: \ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable ",
+  "link": "https://github.com/hatchet-dev/hatchet",
+  "motion_refs": [
+   "songkeys-384673",
+   "imryven-495965",
+   "xelandre-687413",
+   "imryven-495965",
+   "xelandre-687413",
+   "songkeys-384673"
+  ]
  }
 ]

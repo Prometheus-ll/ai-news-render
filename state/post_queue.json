@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 981180497
+ },
+ {
+  "video": "renders/output/2027-01-01-013306-1.mp4",
+  "caption": "Hatchet: The Ultimate AI Agent Orchestration Engine\n\nDiscover Hatchet, the MIT-licensed orchestration engine for background tasks and AI agents. Learn how to self-host this powerful alternative to complex workflow tools. Follow for more daily AI tools.\n\n#ai #opensource #github #golang #aiagents #developer #coding #automation",
+  "source_link": "https://github.com/hatchet-dev/hatchet",
+  "headline": "hatchet: \ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "thumb": "renders/output/2027-01-01-013306-1.jpg",
+  "added": "2027-01-01 01:34",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 981198015
  }
 ]
