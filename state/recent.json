@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-18 23:48",
-  "pack": "Systems Map",
-  "theme": "indigo",
-  "transition": "slide",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "hubmap",
-   "stack",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "cinetic: Cinematic launch films and motion design from code, directed by your co",
-  "link": "https://github.com/Leonxlnx/cinetic",
-  "motion_refs": [
-   "diamai-157697",
-   "kloss-xyz-941143",
-   "punit-io-584518"
-  ]
- },
- {
   "ts": "2026-12-18 23:53",
   "pack": "Explainer",
   "theme": "ember",
@@ -955,5 +931,28 @@
    "xelandre-687413",
    "songkeys-384673"
   ]
+ },
+ {
+  "ts": "2027-01-01 01:35",
+  "pack": "Explainer",
+  "theme": "ocean",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "deer-flow: An open-source long-horizon SuperAgent harness that researches, codes",
+  "link": "https://github.com/bytedance/deer-flow"
  }
 ]

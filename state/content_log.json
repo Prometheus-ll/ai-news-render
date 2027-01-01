@@ -6517,5 +6517,31 @@
   "caption": "Hatchet: The Ultimate AI Agent Orchestration Engine\n\nDiscover Hatchet, the MIT-licensed orchestration engine for background tasks and AI agents. Learn how to self-host this powerful alternative to complex workflow tools. Follow for more daily AI tools.\n\n#ai #opensource #github #golang #aiagents #developer #coding #automation",
   "thumb": "renders/output/2027-01-01-013306-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-01-013510-2.mp4",
+  "ts": "2027-01-01 01:36",
+  "kind": "tutorial",
+  "headline": "deer-flow: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help o",
+  "title": "How to install DeerFlow Super Agent Harness locally",
+  "source_link": "https://github.com/bytedance/deer-flow",
+  "theme": "ocean",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "step",
+   "step",
+   "step",
+   "step",
+   "stats",
+   "cta"
+  ],
+  "words": 123,
+  "caption": "How to install DeerFlow Super Agent Harness locally\n\nLearn how to set up DeerFlow, the viral open-source agent harness from ByteDance that handles long-term research and coding tasks. Follow this quick tutorial to get your own super agents running in minutes.\n\n#tutorial #opensource #howto #aiagents #deerflow #github #python #automation",
+  "thumb": "renders/output/2027-01-01-013510-2.jpg",
+  "status": "queued"
  }
 ]
