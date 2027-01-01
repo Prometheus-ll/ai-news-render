@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-08-065715-1.mp4",
-  "caption": "icm-architect: The AI Skill that Replaces Code with Folder Structures\n\nDiscover icm-architect, the open-source skill that turns folder hierarchies into autonomous agent logic. No more messy code\u2014just clean, structured workspaces for any AI project.\n\n#ai #opensource #github #automation #coding #python #llm #agentskills",
-  "source_link": "https://github.com/RinDig/icm-architect",
-  "headline": "icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as ag",
-  "thumb": "renders/output/2026-12-08-065715-1.jpg",
-  "added": "2026-12-08 07:00",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "29527171070265513",
-    "at": "2026-12-09 16:19"
-   }
-  },
-  "posted_at": "2026-12-09 16:19",
-  "fb_id": "29527171070265513"
- },
- {
   "video": "renders/output/2026-12-08-070102-2.mp4",
   "caption": "How to create professional diagrams with cathrynlavery/diagram-design\n\nLearn how to install and use this open-source tool for editorial-quality diagrams in your AI agent. Say goodbye to messy Mermaid charts with this 80k star repository. Follow for more daily AI news.\n\n#tutorial #opensource #howto #claudecode #cursor #aiagents #dataviz #github",
   "source_link": "https://github.com/cathrynlavery/diagram-design",
@@ -1206,9 +1186,18 @@
   "headline": "lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
   "thumb": "renders/output/2026-12-29-031829-2.jpg",
   "added": "2026-12-29 03:20",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 962494956
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1210345465015779",
+    "at": "2027-01-01 10:57"
+   }
+  },
+  "posted_at": "2027-01-01 10:57",
+  "fb_id": "1210345465015779"
  },
  {
   "video": "renders/output/2026-12-30-012350-0.mp4",
