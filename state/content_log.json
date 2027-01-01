@@ -6303,7 +6303,15 @@
   "words": 98,
   "caption": "Agent WeChat: The Open Source Powerhouse for AI Agents\n\nAgent WeChat is a powerful MIT-licensed alternative to the official client, offering full API and CLI control for developers and AI agents. Connect WeChat to your AI workflows using Rust-based stability without the official app.\n\n#ai #opensource #github #rustlang #wechat #automation #agenticai #software",
   "thumb": "renders/output/2026-12-29-030942-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2027-01-01 10:53",
+  "fb_id": "1740665467760950",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "1740665467760950"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-29-031829-2.mp4",
