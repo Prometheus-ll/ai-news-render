@@ -6472,5 +6472,27 @@
   "caption": "How to install Superpowers for AI agents\n\nGive your coding agents a professional software development methodology with obra/superpowers. Follow for daily AI news and open-source tutorials.\n\n#tutorial #opensource #howto #coding #aiagents #github #developer #softwareengineering",
   "thumb": "renders/output/2026-12-31-011454-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-01-012821-0.mp4",
+  "ts": "2027-01-01 01:30",
+  "kind": "news",
+  "headline": "AI Discovers Strange New Mathematical Concepts Beyond Human Understanding",
+  "title": "AI Discovers Strange New Mathematics Beyond Human Logic",
+  "source_link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "theme": "paper",
+  "angle": "the big question",
+  "scenes": [
+   "slam",
+   "phases",
+   "board",
+   "checklist",
+   "monitor",
+   "cta"
+  ],
+  "words": 102,
+  "caption": "AI Discovers Strange New Mathematics Beyond Human Logic\n\nResearchers at OpenAI and Anthropic are using AI to solve the world's hardest math problems with logic that experts don't yet understand. Follow for daily AI news updates.\n\n#ai #mathematics #openai #anthropic #riemannhypothesis #science #technology #quantum",
+  "thumb": "renders/output/2027-01-01-012821-0.jpg",
+  "status": "queued"
  }
 ]

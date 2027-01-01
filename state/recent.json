@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-12-17 23:42",
-  "pack": "Explainer",
-  "theme": "signal",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "skills: Making things with agents.",
-  "link": "https://github.com/ibelick/skills"
- },
- {
   "ts": "2026-12-18 23:44",
   "pack": "Conversation",
   "theme": "mint",
@@ -952,5 +931,25 @@
   "kind": "tutorial",
   "headline": "superpowers: An agentic skills framework & software development methodology that",
   "link": "https://github.com/obra/superpowers"
+ },
+ {
+  "ts": "2027-01-01 01:24",
+  "pack": "Playbook Steps",
+  "theme": "paper",
+  "transition": "wipe",
+  "angle": "the big question",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "phases",
+   "board",
+   "checklist",
+   "monitor",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "AI Discovers Strange New Mathematical Concepts Beyond Human Understanding",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "motion_refs": []
  }
 ]
