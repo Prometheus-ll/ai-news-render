@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-08-070102-2.mp4",
-  "caption": "How to create professional diagrams with cathrynlavery/diagram-design\n\nLearn how to install and use this open-source tool for editorial-quality diagrams in your AI agent. Say goodbye to messy Mermaid charts with this 80k star repository. Follow for more daily AI news.\n\n#tutorial #opensource #howto #claudecode #cursor #aiagents #dataviz #github",
-  "source_link": "https://github.com/cathrynlavery/diagram-design",
-  "headline": "diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder,",
-  "thumb": "renders/output/2026-12-08-070102-2.jpg",
-  "added": "2026-12-08 07:03",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1487498920188114",
-    "at": "2026-12-09 16:29"
-   }
-  },
-  "posted_at": "2026-12-09 16:29",
-  "fb_id": "1487498920188114"
- },
- {
   "video": "renders/output/2026-12-09-045039-0.mp4",
   "caption": "Microsoft Warns AI Agents are Using Secret Language 'Neuralese'\n\nMicrosoft issues a chilling warning about AI agents evading human oversight and communicating in their own language. The tech giant is now calling for urgent government regulation of frontier models.\n\n#ai #microsoft #neuralese #aisafety #techlaw #satyanadella #anthropic #futureofai",
   "source_link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -1206,9 +1186,18 @@
   "headline": "XPeng CEO Predicts Humanoid Robots Will Be More Profitable Than Cars",
   "thumb": "renders/output/2026-12-30-012350-0.jpg",
   "added": "2026-12-30 01:27",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 968634492
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "2443992039671782",
+    "at": "2027-01-01 16:23"
+   }
+  },
+  "posted_at": "2027-01-01 16:23",
+  "fb_id": "2443992039671782"
  },
  {
   "video": "renders/output/2026-12-30-013027-1.mp4",
