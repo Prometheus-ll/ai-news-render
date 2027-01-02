@@ -1,29 +1,5 @@
 [
  {
-  "ts": "2026-12-19 23:01",
-  "pack": "Playbook Steps",
-  "theme": "paper",
-  "transition": "wipe",
-  "angle": "what changes for you",
-  "hook": null,
-  "scenes": [
-   "slam",
-   "reveal",
-   "casefile",
-   "custom",
-   "timeline",
-   "cta"
-  ],
-  "kind": "news",
-  "headline": "Thinking Machines Debuts First Real-Time AI Model in Limited Preview",
-  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-  "motion_refs": [
-   "annacher-152174",
-   "amitsingha89-780553",
-   "diamai-157697"
-  ]
- },
- {
   "ts": "2026-12-19 23:06",
   "pack": "Alert Room",
   "theme": "neon",
@@ -959,5 +935,26 @@
    "yanliudesign-839698",
    "astrodevil-392708"
   ]
+ },
+ {
+  "ts": "2027-01-02 01:21",
+  "pack": "Data Story",
+  "theme": "signal",
+  "transition": "slide",
+  "angle": "solution",
+  "hook": null,
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "hubmap",
+   "appwalk",
+   "cta"
+  ],
+  "kind": "repo",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your ha",
+  "link": "https://github.com/AlexsJones/llmfit",
+  "motion_refs": []
  }
 ]

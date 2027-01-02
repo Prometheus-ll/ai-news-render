@@ -6589,5 +6589,28 @@
   "caption": "Google Deploys Gemini Guardrails to Protect Global Encryption\n\nGoogle is restricting its Gemini AI models to prevent them from being used to break cryptographic standards. This move follows a joint industry warning about the rising threat of automated cyberattacks. Follow for daily AI news.\n\n#ai #google #gemini #cybersecurity #cryptography #infosec #tech #quantum",
   "thumb": "renders/output/2027-01-02-011829-0.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-02-012309-1.mp4",
+  "ts": "2027-01-02 01:25",
+  "kind": "repo",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
+  "title": "Stop Guessing: Find the Perfect Local LLM for Your Hardware with llmfit",
+  "source_link": "https://github.com/AlexsJones/llmfit",
+  "theme": "signal",
+  "angle": "solution",
+  "scenes": [
+   "repohook",
+   "slam",
+   "reveal",
+   "monitor",
+   "hubmap",
+   "appwalk",
+   "cta"
+  ],
+  "words": 107,
+  "caption": "Stop Guessing: Find the Perfect Local LLM for Your Hardware with llmfit\n\nFind exactly which open-source models run on your machine with llmfit. This MIT-licensed tool benchmarks your CPU and GPU to find the perfect fit. Follow for more open-source AI tools.\n\n#ai #opensource #github #llm #localai #rust #coding #developer",
+  "thumb": "renders/output/2027-01-02-012309-1.jpg",
+  "status": "queued"
  }
 ]

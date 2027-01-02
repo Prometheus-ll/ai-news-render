@@ -1297,5 +1297,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 986910224
+ },
+ {
+  "video": "renders/output/2027-01-02-012309-1.mp4",
+  "caption": "Stop Guessing: Find the Perfect Local LLM for Your Hardware with llmfit\n\nFind exactly which open-source models run on your machine with llmfit. This MIT-licensed tool benchmarks your CPU and GPU to find the perfect fit. Follow for more open-source AI tools.\n\n#ai #opensource #github #llm #localai #rust #coding #developer",
+  "source_link": "https://github.com/AlexsJones/llmfit",
+  "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
+  "thumb": "renders/output/2027-01-02-012309-1.jpg",
+  "added": "2027-01-02 01:25",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 986927981
  }
 ]
