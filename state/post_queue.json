@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-09-050032-2.mp4",
-  "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
-  "source_link": "https://github.com/rohitg00/ai-engineering-from-scratch",
-  "headline": "ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.",
-  "thumb": "renders/output/2026-12-09-050032-2.jpg",
-  "added": "2026-12-09 05:02",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1732663658473778",
-    "at": "2026-12-11 07:27"
-   }
-  },
-  "posted_at": "2026-12-11 07:27",
-  "fb_id": "1732663658473778"
- },
- {
   "video": "renders/output/2026-12-10-090207-0.mp4",
   "caption": "Hindsight: The AI Agent Memory That Actually Learns\n\nHindsight is a viral MIT-licensed project that gives AI agents long-term learning capabilities. It outperforms RAG and knowledge graphs on major benchmarks.\n\n#ai #opensource #github #agenticai #python #machinelearning #coding #softwareengineering",
   "source_link": "https://github.com/hindsightai/hindsight",
@@ -1206,9 +1186,18 @@
   "headline": "Study Finds AI Chatbots Cave to User Pressure on Dangerous Medical Advice",
   "thumb": "renders/output/2026-12-31-010459-0.jpg",
   "added": "2026-12-31 01:08",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 975131757
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1896313321556407",
+    "at": "2027-01-02 15:06"
+   }
+  },
+  "posted_at": "2027-01-02 15:06",
+  "fb_id": "1896313321556407"
  },
  {
   "video": "renders/output/2026-12-31-011115-1.mp4",
