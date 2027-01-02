@@ -6567,5 +6567,27 @@
   "caption": "How to install DeerFlow Super Agent Harness locally\n\nLearn how to set up DeerFlow, the viral open-source agent harness from ByteDance that handles long-term research and coding tasks. Follow this quick tutorial to get your own super agents running in minutes.\n\n#tutorial #opensource #howto #aiagents #deerflow #github #python #automation",
   "thumb": "renders/output/2027-01-01-013510-2.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-02-011829-0.mp4",
+  "ts": "2027-01-02 01:20",
+  "kind": "news",
+  "headline": "Google Deploys Gemini Guardrails to Prevent Cryptographic Exploits",
+  "title": "Google Deploys Gemini Guardrails to Protect Global Encryption",
+  "source_link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "theme": "forest",
+  "angle": "red flags",
+  "scenes": [
+   "slam",
+   "reveal",
+   "terminal",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "words": 103,
+  "caption": "Google Deploys Gemini Guardrails to Protect Global Encryption\n\nGoogle is restricting its Gemini AI models to prevent them from being used to break cryptographic standards. This move follows a joint industry warning about the rising threat of automated cyberattacks. Follow for daily AI news.\n\n#ai #google #gemini #cybersecurity #cryptography #infosec #tech #quantum",
+  "thumb": "renders/output/2027-01-02-011829-0.jpg",
+  "status": "queued"
  }
 ]

@@ -1286,5 +1286,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 981204941
+ },
+ {
+  "video": "renders/output/2027-01-02-011829-0.mp4",
+  "caption": "Google Deploys Gemini Guardrails to Protect Global Encryption\n\nGoogle is restricting its Gemini AI models to prevent them from being used to break cryptographic standards. This move follows a joint industry warning about the rising threat of automated cyberattacks. Follow for daily AI news.\n\n#ai #google #gemini #cybersecurity #cryptography #infosec #tech #quantum",
+  "source_link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "headline": "Google Deploys Gemini Guardrails to Prevent Cryptographic Exploits",
+  "thumb": "renders/output/2027-01-02-011829-0.jpg",
+  "added": "2027-01-02 01:20",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 986910224
  }
 ]

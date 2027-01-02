@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-18 23:53",
-  "pack": "Explainer",
-  "theme": "ember",
-  "transition": "sweep",
-  "angle": "tutorial",
-  "hook": "",
-  "scenes": [
-   "hook",
-   "meet",
-   "shot",
-   "grid",
-   "step",
-   "step",
-   "step",
-   "stats",
-   "cta"
-  ],
-  "kind": "tutorial",
-  "headline": "anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, loc",
-  "link": "https://github.com/fastrepl/anarlog"
- },
- {
   "ts": "2026-12-19 23:01",
   "pack": "Playbook Steps",
   "theme": "paper",
@@ -954,5 +932,32 @@
   "kind": "tutorial",
   "headline": "deer-flow: An open-source long-horizon SuperAgent harness that researches, codes",
   "link": "https://github.com/bytedance/deer-flow"
+ },
+ {
+  "ts": "2027-01-02 01:15",
+  "pack": "Terminal Ops",
+  "theme": "forest",
+  "transition": "wipe",
+  "angle": "red flags",
+  "hook": null,
+  "scenes": [
+   "slam",
+   "reveal",
+   "terminal",
+   "custom",
+   "custom",
+   "cta"
+  ],
+  "kind": "news",
+  "headline": "Google Deploys Gemini Guardrails to Prevent Cryptographic Exploits",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "motion_refs": [
+   "ho-ba-761062",
+   "yanliudesign-839698",
+   "astrodevil-392708",
+   "ho-ba-761062",
+   "yanliudesign-839698",
+   "astrodevil-392708"
+  ]
  }
 ]
