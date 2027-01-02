@@ -6398,7 +6398,15 @@
   "words": 101,
   "caption": "Skills: Engineering tools for AI agents\n\nStop vibe coding and give your AI agents real engineering discipline. This open-source toolkit fixes common failure modes in Claude Code and Copilot. Follow for daily AI news.\n\n#ai #opensource #github #coding #softwareengineering #claudecode #copilot #programming",
   "thumb": "renders/output/2026-12-30-013027-1.jpg",
-  "status": "queued"
+  "status": "posted",
+  "posted_at": "2027-01-02 10:08",
+  "fb_id": "2201257610478715",
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "id": "2201257610478715"
+   }
+  }
  },
  {
   "video": "renders/output/2026-12-30-013242-2.mp4",
