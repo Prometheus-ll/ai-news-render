@@ -1,25 +1,5 @@
 [
  {
-  "video": "renders/output/2026-12-09-045522-1.mp4",
-  "caption": "This 83k Star Repo Deploys Multi-Agent Swarms for You \ud83c\udf0a\n\nBuild autonomous workflows and multi-player AI swarms with Ruflo. This open-source harness integrates Claude Code and adaptive memory into your local projects.\n\n#ai #opensource #github #coding #claude #automation #softwareengineering #agenticai",
-  "source_link": "https://github.com/ruvnet/ruflo",
-  "headline": "ruflo: \ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, ",
-  "thumb": "renders/output/2026-12-09-045522-1.jpg",
-  "added": "2026-12-09 04:59",
-  "status": "posted",
-  "attempts": 0,
-  "platforms": {
-   "facebook": {
-    "status": "posted",
-    "attempts": 0,
-    "id": "1689399979356315",
-    "at": "2026-12-10 17:56"
-   }
-  },
-  "posted_at": "2026-12-10 17:56",
-  "fb_id": "1689399979356315"
- },
- {
   "video": "renders/output/2026-12-09-050032-2.mp4",
   "caption": "How to learn AI engineering from scratch with this free open-source course\n\nMaster AI internals, agent loops, and retrieval pipelines using this massive open-source curriculum. Follow this step-by-step tutorial to set up your dev environment and start building. Follow AI Quantum for more daily tools!\n\n#tutorial #opensource #howto #aiengineering #python #machinelearning #coding #softwareengineering #deeplearning",
   "source_link": "https://github.com/rohitg00/ai-engineering-from-scratch",
@@ -1206,9 +1186,18 @@
   "headline": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
   "thumb": "renders/output/2026-12-30-013242-2.jpg",
   "added": "2026-12-30 01:34",
-  "status": "pending",
+  "status": "posted",
   "attempts": 0,
-  "asset_id": 968665513
+  "platforms": {
+   "facebook": {
+    "status": "posted",
+    "attempts": 0,
+    "id": "1737220161074212",
+    "at": "2027-01-02 10:14"
+   }
+  },
+  "posted_at": "2027-01-02 10:14",
+  "fb_id": "1737220161074212"
  },
  {
   "video": "renders/output/2026-12-31-010459-0.mp4",
