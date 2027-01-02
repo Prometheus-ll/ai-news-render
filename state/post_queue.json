@@ -1308,5 +1308,16 @@
   "status": "pending",
   "attempts": 0,
   "asset_id": 986927981
+ },
+ {
+  "video": "renders/output/2027-01-02-012554-2.mp4",
+  "caption": "How to install Freefall: The open-source OpenAI Skydive alternative\n\nLearn how to get Freefall running on your Mac to control your computer with voice and screen AI agents. This open-source tool works with any model including GPT, Claude, and Gemini. Follow AI Quantum for daily AI tutorials!\n\n#tutorial #opensource #howto #aiagent #freefall #productivity #macos #artificialintelligence",
+  "source_link": "https://github.com/walidboulanouar/freefall",
+  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+  "thumb": "renders/output/2027-01-02-012554-2.jpg",
+  "added": "2027-01-02 01:27",
+  "status": "pending",
+  "attempts": 0,
+  "asset_id": 986936159
  }
 ]

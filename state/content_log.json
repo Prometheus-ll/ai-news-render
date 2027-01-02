@@ -6612,5 +6612,32 @@
   "caption": "Stop Guessing: Find the Perfect Local LLM for Your Hardware with llmfit\n\nFind exactly which open-source models run on your machine with llmfit. This MIT-licensed tool benchmarks your CPU and GPU to find the perfect fit. Follow for more open-source AI tools.\n\n#ai #opensource #github #llm #localai #rust #coding #developer",
   "thumb": "renders/output/2027-01-02-012309-1.jpg",
   "status": "queued"
+ },
+ {
+  "video": "renders/output/2027-01-02-012554-2.mp4",
+  "ts": "2027-01-02 01:27",
+  "kind": "tutorial",
+  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+  "title": "How to install Freefall: The open-source OpenAI Skydive alternative",
+  "source_link": "https://github.com/walidboulanouar/freefall",
+  "theme": "ember",
+  "angle": "tutorial",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "example",
+   "stats",
+   "cta"
+  ],
+  "words": 143,
+  "caption": "How to install Freefall: The open-source OpenAI Skydive alternative\n\nLearn how to get Freefall running on your Mac to control your computer with voice and screen AI agents. This open-source tool works with any model including GPT, Claude, and Gemini. Follow AI Quantum for daily AI tutorials!\n\n#tutorial #opensource #howto #aiagent #freefall #productivity #macos #artificialintelligence",
+  "thumb": "renders/output/2027-01-02-012554-2.jpg",
+  "status": "queued"
  }
 ]

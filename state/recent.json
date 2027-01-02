@@ -1,32 +1,5 @@
 [
  {
-  "ts": "2026-12-19 23:06",
-  "pack": "Alert Room",
-  "theme": "neon",
-  "transition": "zoom",
-  "angle": "solution",
-  "hook": null,
-  "scenes": [
-   "repohook",
-   "reveal",
-   "bignumber",
-   "custom",
-   "custom",
-   "cta"
-  ],
-  "kind": "repo",
-  "headline": "agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, ",
-  "link": "https://github.com/sickn33/agentic-awesome-skills",
-  "motion_refs": [
-   "daniel-mac8-306214",
-   "deedydas-407965",
-   "imryven-495965",
-   "deedydas-407965",
-   "imryven-495965",
-   "daniel-mac8-306214"
-  ]
- },
- {
   "ts": "2026-12-19 23:13",
   "pack": "Explainer",
   "theme": "mint",
@@ -956,5 +929,29 @@
   "headline": "llmfit: Hundreds of models & providers. One command to find what runs on your ha",
   "link": "https://github.com/AlexsJones/llmfit",
   "motion_refs": []
+ },
+ {
+  "ts": "2027-01-02 01:25",
+  "pack": "Explainer",
+  "theme": "ember",
+  "transition": "sweep",
+  "angle": "tutorial",
+  "hook": "",
+  "scenes": [
+   "hook",
+   "meet",
+   "shot",
+   "grid",
+   "path",
+   "step",
+   "step",
+   "step",
+   "example",
+   "stats",
+   "cta"
+  ],
+  "kind": "tutorial",
+  "headline": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi",
+  "link": "https://github.com/walidboulanouar/freefall"
  }
 ]
